@@ -54,7 +54,7 @@ var DAYS = [
     "晚上：Via dei Tribunali 吃正宗窯烤披薩！"],
   stay: { city: "拿坡里（1 晚）", status: "confirmed", name: "Dimora Neapolis Deluxe",
     booking: { room: "官網直訂（不走 OTA）", people: 3, nights: 1, total: 108, board: "約 €108，含早與否以確認信為準" },
-    note: "<b>✅ 可免費取消至約 2027/5/30</b>（入住前約 5 天，確切日期以確認信為準）。金額 €108 為概數。\n明早要搭 Circumvesuviana 去龐貝，出發前先查一下從住處走到 Napoli Centrale／Porta Nolana 要多久，行李可寄車站。" },
+    note: "<b>✅ 可免費取消至約 2027/5/30</b>（入住前約 5 天，確切日期以確認信為準）。金額 €108 為概數。\n\n<b>🔴 待辦：寫信告訴對方 12:45 抵達、要求提早寄行李。</b>\n班機改早之後約 <b>13:05 就進市區</b>。Booking 上同名物件「Dimora Neapolis」顯示 <b>入住 14:00 起、退房 10:30 前</b>，而且<b>沒有 24 小時櫃台</b>——這種民宿是約時間開門的，不能直接拖著行李上門。有列行李寄存服務，但沒寫入住前能不能寄、要不要錢。\n⚠️ <b>以上是 Booking 同名物件的資料，不一定就是你訂的那間。</b>你訂的是官網的「Dimora Neapolis <b>Deluxe</b>」，而 Booking 那筆地址在 <b>Via Egiziaca a Pizzofalcone 97（Pizzofalcone 山丘，Plebiscito 廣場西側 531 公尺）</b>，不在「Neapolis」通常指的古城區。拿坡里同名民宿很多，<b>一切以你的確認信為準</b>。\n\n若真的在 Pizzofalcone：下午行程（公民投票廣場、蛋堡、海濱大道）就在腳邊，很順；但<b>隔天早上去龐貝要先下山到 Napoli Centrale／Porta Nolana 搭 Circumvesuviana，約 2.5 公里</b>，拖行李要搭地鐵 1 號線或計程車，別用走的。建議行李直接寄在中央車站。" },
   warn: ["<b>真正的死線是約 09:15 行李託運關櫃</b>（約 07:55 開櫃），不是 09:55 起飛。07:00 出門 → 約 07:32 到站 → 轉到 Orly 1 約 07:47，剛好開櫃，到關櫃還有 88 分鐘緩衝",
     "<b>登機門在 ORY1</b>，但 14 號線停在 Orly 3／4 側，下車後要再移動一段",
     "<b>早餐一定要前一晚先買好</b>——07:00 出門，巴黎的旅館與麵包店多半還沒開",
