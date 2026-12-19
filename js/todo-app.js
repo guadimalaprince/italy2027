@@ -18,8 +18,21 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   }
   // 資料裡允許 <b> <strong> 與換行，其餘轉義
+  // 把已轉義文字裡的 http(s) 網址變成可點連結。
+  // 一定要在 esc() 之後跑：此時字串裡沒有真正的 < > " '，比對字元集又排除了這四個，
+  // 所以網址不可能跳出 href 屬性。只放行 &amp;，因此遇到 &lt; 會停住，
+  // 不會把後面的 <b> 吞進連結裡。開頭限定 https?:// ，javascript: 之類進不來。
+  function linkify(escaped) {
+    return escaped.replace(/https?:\/\/(?:[^\s<>"'&]|&amp;)+/g, function (u) {
+      var tail = "";
+      var m = /[.,;:!?)）」，。、]+$/.exec(u); // 句尾標點不算網址的一部分
+      if (m) { tail = m[0]; u = u.slice(0, -tail.length); }
+      if (!u) return tail;
+      return '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + u + "</a>" + tail;
+    });
+  }
   function rich(s) {
-    return esc(s).replace(/&lt;(\/?(?:b|strong))&gt;/g, "<$1>").replace(/\n/g, "<br>");
+    return linkify(esc(s)).replace(/&lt;(\/?(?:b|strong))&gt;/g, "<$1>").replace(/\n/g, "<br>");
   }
 
   var today = new Date();

@@ -146,7 +146,7 @@ var DAYS = [
 
 { day: 9, date: "6/11 週五", phase: "🥾 Alta Via 1", title: "AV1 第一天：布萊耶斯湖 → Sennes 山屋", areas: ["Alta Via 1"],
   transport: [
-    { icon: "🚌", route: "Dobbiaco → Lago di Braies（442 號巴士）", time: "約 20 分", gm: ["Dobbiaco", "Lago di Braies"], note: "<b>2026 年首班 06:00，之後每半小時一班</b>（2027 年出發前再確認）。\n<b>搭 06:00 或 06:30 那班</b>：06:20 到湖邊，日歸遊客還沒上來，5 小時／爬升 1,000m 的行程也有充裕時間。旺季 09:30–16:00 管制自駕，巴士最單純" },
+    { icon: "🚌", route: "Dobbiaco → Lago di Braies（442 號巴士）", time: "約 20 分", gm: ["Dobbiaco", "Lago di Braies"], note: "<b>2026 年首班 06:00，之後每半小時一班</b>（<b>2027 班表春天才出，出發前務必重查</b>——整天的行程建立在這班車上）。營運商 SAD：https://www.sad.it/it/\n<b>搭 06:00 或 06:30 那班</b>：06:20 到湖邊，日歸遊客還沒上來，5 小時／爬升 1,000m 的行程也有充裕時間。旺季 09:30–16:00 管制自駕，巴士最單純" },
     { icon: "🥾", route: "Lago di Braies → Forcella Sora Forno → Biella → Sennes", time: "約 5 小時，爬升 1,000m" }
   ],
   plan: ["首班巴士到湖邊，<b>清晨的湖面最平靜、人最少</b>——這就是你們看布萊耶斯湖的時段",
@@ -180,7 +180,7 @@ var DAYS = [
 { day: 12, date: "6/14 週一", phase: "🥾 Alta Via 1 → Cortina", title: "AV1 第四天：一戰隧道下山 → 進 Cortina", areas: ["Alta Via 1", "Cortina"],
   transport: [
     { icon: "🥾", route: "Lagazuoi → 一戰隧道 → Passo Falzarego", time: "隧道下切約 1 小時（或搭纜車 3 分鐘）" },
-    { icon: "🚌", route: "Passo Falzarego → Cortina（Dolomitibus 466）", time: "約 25 分", gm: ["Passo Falzarego", "Cortina d'Ampezzo"] }
+    { icon: "🚌", route: "Passo Falzarego → Cortina（Dolomitibus 466）", time: "約 25 分", gm: ["Passo Falzarego", "Cortina d'Ampezzo"], note: "<b>這裡開始換系統：Cortina 在威尼托省，巴士換成 Dolomitibus</b>，南提洛的 Guest Pass 從這段起不能用。\n班表 https://dolomitibus.it/" }
   ],
   plan: ["穿越 Lagazuoi 一戰隧道下山（頭燈必備！義軍在岩壁裡挖出的坑道）", "馬蒂尼岩棚、女巫石：一戰前線遺跡", "Falzarego 隘口：特雷薩西要塞博物館", "順路上五塔峰露天博物館，Averau 山屋吃午餐", "下午進 Cortina：洗澡、吃一頓好的、把登山鞋晾乾"],
   stay: { city: "Cortina（3 晚）", status: "suggested", name: "Hotel Montana（市中心，CP 值高）或 Hotel de la Poste",
@@ -205,8 +205,8 @@ var DAYS = [
 
 { day: 15, date: "6/17 週四", phase: "🏔 Dobbiaco", title: "移動到 Dobbiaco → Tre Cime 三尖峰環線", areas: ["Dobbiaco / Tre Cime"],
   transport: [
-    { icon: "🚌", route: "Cortina → Dobbiaco（Cortina Express／445 號巴士）", time: "約 1 小時", gm: ["Cortina d'Ampezzo", "Dobbiaco"], note: "Cortina 沒有火車站，北上 Dobbiaco 接鐵路是唯一出口——順路不繞" },
-    { icon: "🚌", route: "Dobbiaco → Auronzo 山屋（Tre Cime 接駁，444 號）", time: "約 50 分", gm: ["Dobbiaco", "Rifugio Auronzo"], note: "⚠️ <b>2026 年整季接駁巴士與 Auronzo 停車場都要線上預約</b>，2027 年極可能比照——<b>出發前先訂</b>，不要當天碰運氣。\n另有 Misurina Genzianella ↔ Auronzo 的接駁（經 Antorno 湖），約 €10／人／日，首班約 07:40，車上只收感應支付不收現金。各來源的路線編號說法不一（31／50／444），以當地公告為準" }
+    { icon: "🚌", route: "Cortina → Dobbiaco（Cortina Express／445 號巴士）", time: "約 1 小時", gm: ["Cortina d'Ampezzo", "Dobbiaco"], note: "Cortina 沒有火車站，北上 Dobbiaco 接鐵路是唯一出口——順路不繞。\n班表 https://www.cortinaexpress.it/en/\n💡 Cortina Express 另有威尼斯／特雷維索機場的長途線，<b>這趟用不到，但要臨時脫離多洛米蒂時這是最直接的路線</b>。" },
+    { icon: "🚌", route: "Dobbiaco → Auronzo 山屋（Tre Cime 接駁，444 號）", time: "約 50 分", gm: ["Dobbiaco", "Rifugio Auronzo"], note: "⚠️ <b>2026 年整季接駁巴士與 Auronzo 停車場都要線上預約</b>，2027 年極可能比照——<b>出發前先訂</b>，不要當天碰運氣。\n另有 Misurina Genzianella ↔ Auronzo 的接駁（經 Antorno 湖），約 €10／人／日，首班約 07:40，車上只收感應支付不收現金。各來源的路線編號說法不一（31／50／444），以當地公告為準。\n營運商 SAD：https://www.sad.it/it/" }
   ],
   plan: ["上午移動並 check-in、寄放行李", "下午 Tre Cime 環線（10 公里，約 4 小時，順時針走）", "Lavaredo 埡口看三尖峰經典角度 → Locatelli 山屋看北壁", "夕陽時三座岩塔會燒成橘紅色"],
   stay: { city: "Dobbiaco（2 晚）", status: "suggested", name: "Hotel Santer 或 Hotel Laurin（同 6/10 那間）",
