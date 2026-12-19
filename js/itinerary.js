@@ -1,6 +1,8 @@
 /* 22 天行程資料（2027/6/3 抵達巴黎 – 6/24 慕尼黑出發）
- * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14–15) → 米蘇里納(6/16) → Dobbiaco(6/17–18) → Ortisei
+ * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14–15) → 米蘇里納(6/16) → Auronzo 山屋(6/17) → Dobbiaco(6/18) → Ortisei
  *   （6/16 取消 Tofana、改走 Sorapis 續住米蘇里納；五塔峰從 6/14 移到 6/15）
+ *   （6/17 住山屋是為了 Cadini 夕陽：日落約 21:00、末班接駁 19:15，當天來回看不到。
+ *    山屋未確認，訂不到就退回「6/18 從米蘇里納搭首班上去，先 Cadini 再環線」）
  * stay.status: "confirmed"（已訂）/ "suggested"（建議，未訂）/ "hut"（山屋，需預約）/ "none"
  * transport: from/to 給 Google Maps 路線連結用（gm: 交通模式，省略則不給連結）
  * pois: 對應 pois.js 的景點 id 前綴或 id 清單，用來抓當天照片
@@ -221,34 +223,38 @@ var DAYS = [
   warn: ["湖區禁止戲水與露營；Sorapis 步道後段有暴露感，懼高者注意",
     "<b>❌ Tofana di Mezzo（天空之箭纜車）已取消</b>——走完 AV1 四天高海拔大景之後，再上一個 3,244m 展望台邊際效益有限，而且那段纜車不便宜。\n<b>但先別忘記它：如果 6/15 或 6/16 遇到壞天氣、或是走完 AV1 膝蓋不行了，Tofana 是最省力又抗天候的備案</b>（起點站就在 Cortina 鎮上，三段纜車約 20 分鐘直上）。"] },
 
-{ day: 15, date: "6/17 週四", phase: "🏔 Tre Cime", title: "Cadini 魔戒之路 ＋ 三尖峰環線（從米蘇里納出發）", areas: ["Misurina", "Dobbiaco / Tre Cime"],
+{ day: 15, date: "6/17 週四", phase: "🏔 Tre Cime", title: "上 Auronzo 山屋 → Cadini 夕陽（魔戒之路）", areas: ["Misurina", "Tre Cime"],
   transport: [
-    { icon: "🚌", route: "米蘇里納 Genzianella → Auronzo 山屋（接駁，經 Antorno 湖）", time: "約 20 分，首班約 07:40", gm: ["Misurina", "Rifugio Auronzo"], note: "<b>⭐ 住米蘇里納最大的好處就是這一段：首班約 07:40，只要搭一趟就到登山口。</b>約 €10／人／日，<b>車上只收感應支付、不收現金</b>。\n（從 Dobbiaco 出發要搭 444、約 50 分鐘，得更早起。）\n⚠️ <b>2026 年整季接駁與 Auronzo 停車場都要線上預約（trecime.it），2027 極可能比照——出發前先訂。</b>各來源路線編號說法不一（31／50／444），以當地公告為準。" },
-    { icon: "🚌", route: "傍晚：米蘇里納 → Dobbiaco", time: "約 40 分", gm: ["Misurina", "Dobbiaco"], note: "回 Dobbiaco 拿 6/10 寄放的大行李。<b>若 Rifugio Auronzo 訂到了，這段改成明天下山後再走</b>（見下）。" }
+    { icon: "🚌", route: "米蘇里納 Genzianella → Auronzo 山屋（接駁，經 Antorno 湖）", time: "約 20 分", gm: ["Misurina", "Rifugio Auronzo"], note: "住米蘇里納的好處：只要搭一趟、20 分鐘就到登山口。約 €10／人／日，<b>車上只收感應支付、不收現金</b>，首班約 07:40、末班約 19:15。\n<b>今天不必趕首班</b>——重點在傍晚，中午前後上去即可，把體力留給夕陽那段。\n⚠️ <b>接駁與停車 2026 整季都要線上預約，2027 預計 4 月底開放預約、停車場 5 月底開放</b>（trecime.it／auronzo.info）。各來源路線編號說法不一（31／50／444），以當地公告為準。" }
   ],
-  plan: ["<b>⭐ 這天是整個改法最大的獲利：Cadini 與三尖峰環線同一個登山口，一趟接駁全解決。</b>",
-    "07:40 首班接駁上 Auronzo 山屋（2,320m）",
-    "<b>先走 Cadini：117 號步道往南，單程 30–45 分</b>，就是那個「魔戒」鋸齒岩峰的經典觀景台。<b>早上八點多到，人還很少</b>",
-    "回到 Auronzo 約 10:00 → <b>接三尖峰環線（10 公里、約 4 小時，順時針）</b>",
-    "Lavaredo 埡口看三尖峰經典角度 → Locatelli 山屋看北壁",
-    "下午搭接駁下山 → 傍晚巴士回 Dobbiaco 拿大行李"],
-  stay: { city: "Dobbiaco（1 晚）", status: "suggested", name: "Hotel Santer 或 Hotel Laurin（同 6/10 那間）",
-    note: "<b>⚠️ 這個區塊的住宿已重排：Cortina 2 晚（6/14–15）→ 米蘇里納 1 晚（6/16）→ Dobbiaco（6/17–18）。</b>加上 6/10 那晚，Dobbiaco 總共 3 晚但分成兩段，訂房時要講清楚、並確認大行李可以從 6/10 一路寄放到 6/17。\n\n<b>🔥 若 Rifugio Auronzo 6/17 訂得到，這天改成：</b>\n上午接駁上山 → <b>下午走三尖峰環線 → 夜宿 Auronzo 山屋</b> → <b>6/18 日出走 Cadini</b>（住山上才站得到日出的那一刻）→ 下山回 Dobbiaco。\n這樣 Cadini 從「早上八點人少」升級成「日出無人」，而 Dobbiaco 只住 6/18 一晚。\n<b>山屋 12/07 已寄信詢問，等回覆中——先確認訂得到再動旅館。</b>" },
-  warn: ["Tre Cime 接駁與停車需預約（trecime.it），旺季名額有限",
-    "環線海拔 2,300–2,450m，午後易起霧，<b>早點上山</b>——這也是先走 Cadini 再走環線的另一個理由",
-    "<b>Cadini 觀景岩台沒有護欄，拍照請退後一步</b>",
-    "117 號步道有來源形容「狹窄、多碎石、局部有暴露感」"] },
+  plan: ["<b>⭐ 今天的目的只有一個：站在 Cadini 觀景台看夕陽。這件事只有住在山上才做得到。</b>",
+    "六月中旬當地日落約 <b>21:00</b>，而<b>末班接駁約 19:15 就收了</b>——當天來回的人不可能在場。",
+    "中午前後搭接駁上 Auronzo 山屋（2,320m），check-in、放行李、休息",
+    "下午可先在山屋周邊晃、或往 Lavaredo 埡口方向走一小段熱身",
+    "<b>傍晚走 117 號步道往南，單程 30–45 分</b>到 Cadini 觀景台，等夕陽",
+    "<b>🔦 回程摸黑，頭燈必備</b>——AV1 帶的那支正好派上用場。步道有來源形容「狹窄、多碎石、局部有暴露感」，<b>天亮時先走一次記路，回程會安心很多</b>",
+    "夜宿山屋：傍晚之後整個 Tre Cime 區只剩住宿的人"],
+  stay: { city: "Rifugio Auronzo（山屋 1 晚）", status: "hut", name: "Rifugio Auronzo（2,320m，Tre Cime 登山口）",
+    note: "<b>🔥 尚未確認——12/07 已寄信詢問，等回覆中。這是目前全程最高優先的未決事項。</b>\n官網送出的表格只是「預訂申請」不是確認，而且來源說它經常客滿。通鋪每人約 €90–100。\n\n<b>⭐ 為什麼非住不可：六月中旬日落約 21:00，末班接駁 19:15。夕陽的 Cadini 沒有第二條路。</b>（租車也不行——見待辦頁，收費道路多數來源寫 06:00–20:00，夜間通行無法確認。）\n\n<b>❌ 若訂不到，退回這個版本：</b>\n6/17 留在米蘇里納第二晚 → <b>6/18 搭 07:40 首班接駁，先走 Cadini（八點多到，人還很少）再接三尖峰環線</b> → 下午下山回 Dobbiaco。\n差別只在「早晨人少」與「夕陽無人」，<b>行程本身仍然成立</b>，不用重排。" },
+  warn: ["<b>山屋六月中旬開不開門仍未查證</b>——它在停車場邊、車行可達，通常比深山山屋早開，但一定要問到書面確認",
+    "<b>Cadini 觀景岩台沒有護欄</b>，而且你們是傍晚去、回程天色漸暗，<b>拍照請退後一步</b>",
+    "<b>Auronzo 在三尖峰南側，不是北壁角度。</b>北壁夕照要到 Locatelli（從 Auronzo 走 1.5–2 小時），今天二選一，<b>別想兩個都要</b>",
+    "山屋的晚餐與熱水時段通常很固定，check-in 時先問清楚"] },
 
-{ day: 16, date: "6/18 週五", phase: "🏔 Dobbiaco", title: "Dobbiaco 緩衝日（待定）", areas: ["Dobbiaco"],
-  transport: [],
-  plan: ["<b>🆕 這天空出來了</b>——Cadini 已經在昨天早上走掉，原本排在今天的米蘇里納湖也變成前晚住過了。",
-    "<b>而且這是必要的緩衝</b>：6/11 起連走七天，明天又是大移動日（Dobbiaco → Bressanone → Val di Funes → Ortisei）。",
-    "<b>選項 A：休息日</b>——多比亞科湖環湖散步（平緩、就在鎮邊）、洗衣、把登山裝備整理打包、好好吃一頓",
-    "<b>選項 B：Val Fiscalina／Sesto</b>——普斯特里亞線往東一小段，Sesto 的「日晷山群」與 Fischleintal 谷地，景深和三尖峰完全不同（<b>交通與時間未查證，要排再查</b>）",
-    "<b>選項 C：補上 Tofana</b>——若前幾天被天氣吃掉了，今天回 Cortina 搭天空之箭纜車（但來回車程約 2 小時，要衡量）",
-    "<b>建議選 A。</b>走了七天，明天又是整天移動，排空比再塞一個景點划算。"],
-  stay: { city: "Dobbiaco", status: "suggested", name: "同前晚", note: "" },
-  warn: ["<b>今晚一定要把行李整理完</b>——明天 Dobbiaco → Bressanone → Val di Funes → Ortisei 是全程最碎的移動日，行李要在 Bressanone 寄物櫃進出一次"] },
+{ day: 16, date: "6/18 週五", phase: "🏔 Tre Cime → Dobbiaco", title: "三尖峰環線（晨光）→ 下山回 Dobbiaco", areas: ["Tre Cime", "Dobbiaco"],
+  transport: [
+    { icon: "🚌", route: "Auronzo 山屋 → 米蘇里納 → Dobbiaco", time: "接駁 20 分 ＋ 巴士約 40 分", gm: ["Rifugio Auronzo", "Dobbiaco"], note: "下午下山，回 Dobbiaco 拿 6/10 寄放的大行李。" }
+  ],
+  plan: ["<b>⭐ 住山屋的第二個紅利：環線從門口起步，不必等接駁。</b>",
+    "<b>早餐後直接走三尖峰環線</b>（10 公里、約 4 小時，順時針）——上午光線最好、午後才起霧，而且日歸遊客要等 07:40 之後才陸續上來",
+    "Lavaredo 埡口看三尖峰經典角度 → Locatelli 山屋看北壁（昨天沒看到的那一面，今天補上）",
+    "回山屋取行李 → 下午接駁下山 → 米蘇里納 → Dobbiaco",
+    "傍晚 Dobbiaco：拿回大行李、洗衣、把登山裝備整理打包",
+    "<b>（若山屋沒訂到：今天改成從米蘇里納搭 07:40 首班上去，先 Cadini 再環線，再下山回 Dobbiaco——同一天塞得下，只是比較趕。）</b>"],
+  stay: { city: "Dobbiaco（1 晚）", status: "suggested", name: "Hotel Santer 或 Hotel Laurin（同 6/10 那間）",
+    note: "<b>⚠️ 住宿晚數已重排：Cortina 2 晚（6/14–15）→ 米蘇里納 1 晚（6/16）→ Auronzo 山屋（6/17）→ Dobbiaco（6/18）。</b>\n加上 6/10 那晚，<b>Dobbiaco 共 2 晚、分兩段（6/10 與 6/18）</b>，訂房時要講清楚，並確認<b>大行李可從 6/10 一路寄放到 6/18</b>（共 8 晚）。\n<b>⚠️ 若 Auronzo 山屋訂不到，Dobbiaco 要加訂 6/17</b>——所以<b>先等山屋回覆，或訂可免費取消的</b>。" },
+  warn: ["環線海拔 2,300–2,450m，<b>午後易起霧，上午走完是對的</b>",
+    "<b>今晚一定要把行李整理完</b>——明天 Dobbiaco → Bressanone → Val di Funes → Ortisei 是全程最碎的移動日，行李還要在 Bressanone 寄物櫃進出一次"] },
 
 { day: 17, date: "6/19 週六", phase: "🏔 西多洛米蒂", title: "移動日：順道 Val di Funes → 進駐 Ortisei", areas: ["Val di Funes", "Val Gardena"],
   transport: [
