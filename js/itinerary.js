@@ -1,6 +1,8 @@
 /* 22 天行程資料（2027/6/3 抵達巴黎 – 6/24 慕尼黑出發）
  * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14–15) → 米蘇里納(6/16) → Auronzo 山屋(6/17) → Dobbiaco(6/18) → Ortisei
- *   （6/16 取消 Tofana、改走 Sorapis 續住米蘇里納；五塔峰從 6/14 移到 6/15）
+ *   （取消 Tofana 換來一天；6/15 輕裝走 Sorapis、6/16 上午五塔峰後搬去米蘇里納）
+ *   行李：Sorapis 當天來回所以留 Cortina；6/16 五塔峰在西、米蘇里納在東、Cortina 夾中間，
+ *        回程順路取行李，不必繞路。30/31 班次很少，這兩天都要照班表倒推。
  *   （6/17 住山屋是為了 Cadini 夕陽：日落約 21:00、末班接駁 19:15，當天來回看不到。
  *    山屋未確認，訂不到就退回「6/18 從米蘇里納搭首班上去，先 Cadini 再環線」）
  * stay.status: "confirmed"（已訂）/ "suggested"（建議，未訂）/ "hut"（山屋，需預約）/ "none"
@@ -186,42 +188,46 @@ var DAYS = [
     { icon: "🚌", route: "Passo Falzarego → Cortina（Dolomitibus 466）", time: "約 25 分", gm: ["Passo Falzarego", "Cortina d'Ampezzo"], note: "<b>這裡開始換系統：Cortina 在威尼托省，巴士換成 Dolomitibus</b>，南提洛的 Guest Pass 從這段起不能用。\n班表 https://dolomitibus.it/" }
   ],
   plan: ["穿越 Lagazuoi 一戰隧道下山（頭燈必備！義軍在岩壁裡挖出的坑道）", "馬蒂尼岩棚、女巫石：一戰前線遺跡", "Falzarego 隘口：特雷薩西要塞博物館",
-    "<b>✅ 五塔峰已移到明天（6/15）。</b>原本排在今天「順路」，但今天是 AV1 第四天、背著包、剛鑽完隧道——再加一個露天博物館太滿。五塔峰值得一個完整的半天。",
+    "<b>✅ 五塔峰已移到 6/16 上午。</b>原本排在今天「順路」，但今天是 AV1 第四天、背著包、剛鑽完隧道——再加一個露天博物館太滿。",
     "下午進 Cortina：洗澡、吃一頓好的、把登山鞋晾乾"],
   stay: { city: "Cortina（2 晚）", status: "suggested", name: "Hotel Montana（市中心，CP 值高）或 Hotel de la Poste",
-    note: "<b>⚠️ 從 3 晚改成 2 晚</b>（6/14、6/15）——取消 Tofana、把一晚移到米蘇里納湖之後的結果。訂房時注意。\n今晚純休息，明天走五塔峰，後天往 Sorapis 再續往米蘇里納。" },
+    note: "<b>⚠️ 從 3 晚改成 2 晚</b>（6/14、6/15）——取消 Tofana、把一晚移到米蘇里納湖之後的結果。訂房時注意。\n今晚純休息，<b>明天輕裝走 Sorapis（行李留旅館）、後天上午五塔峰再搬去米蘇里納</b>。\n<b>🧳 訂房時先講好 6/16 退房後要寄放行李到下午</b>——那天的動線靠這個。" },
   warn: ["隧道內濕滑陰暗，頭燈與手套必備；不想走隧道可直接搭纜車下 Falzarego"] },
 
-{ day: 13, date: "6/15 週二", phase: "🏔 Cortina", title: "五塔峰 Cinque Torri：一戰露天博物館", areas: ["Cortina"],
+{ day: 13, date: "6/15 週二", phase: "🏔 Cortina", title: "Lago di Sorapis 翡翠湖（輕裝往返）", areas: ["Cortina"],
   transport: [
-    { icon: "🚌", route: "Cortina → Bai de Dones（Dolomitibus 30/31，往 Passo Falzarego 方向）", time: "約 20 分", gm: ["Cortina d'Ampezzo", "Bai de Dones"], note: "<b>30/31 這條線是「Passo Falzarego–Cortina–Misurina–Tre Cime」同一條</b>，後天往米蘇里納也是搭它。班表 https://dolomitibus.it/" },
-    { icon: "🚡", route: "Bai de Dones → 五塔峰（Seggiovia 5 Torri 纜椅）", time: "約 10 分" }
+    { icon: "🚌", route: "Cortina → 三十字隘口 Passo Tre Croci（Dolomitibus 30/31）", time: "約 20 分", gm: ["Cortina d'Ampezzo", "Passo Tre Croci"], note: "<b>⚠️ 這條線班次很少</b>——查到的樣本一天只有約 4 班到 Passo Tre Croci。<b>出發前一定要查到當天的去回時刻</b>，錯過一班可能要等兩小時。\n<b>2027 班表春天才出。</b>https://dolomitibus.it/" }
   ],
-  plan: ["<b>⭐ 這是把 Tofana 取消換來的一天——五塔峰終於不用「順路」趕完。</b>",
-    "五塔峰露天博物館：一戰義軍陣地、戰壕與砲位原址保存，<b>走一圈約 1–1.5 小時</b>",
-    "Averau 或 Nuvolau 山屋午餐——Nuvolau 是全多洛米蒂視野最好的山屋之一（從五塔峰再走約 1 小時上去）",
-    "回望昨天走下來的 Lagazuoi 與 Falzarego，角度完全不同",
-    "下午回 Cortina：Corso Italia 散步、買伴手禮、採買後天的行動糧"],
-  stay: { city: "Cortina", status: "suggested", name: "同前晚", note: "" },
-  warn: ["體力若還沒恢復，<b>只走五塔峰環圈就好，不要硬上 Nuvolau</b>——明天還有 Sorapis",
-    "<b>這天也是天氣的緩衝</b>：若 6/16 預報差，可以和 Sorapis 對調（但對調後米蘇里納那晚的行李動線要重想）"] },
-
-{ day: 14, date: "6/16 週三", phase: "🏔 Cortina → 米蘇里納", title: "Sorapis 翡翠湖 → 續往米蘇里納湖", areas: ["Cortina", "Misurina"],
-  transport: [
-    { icon: "🚌", route: "Cortina → 三十字隘口 Passo Tre Croci（Dolomitibus 30/31）", time: "約 20 分", gm: ["Cortina d'Ampezzo", "Passo Tre Croci"], note: "<b>⭐ 整個改法的關鍵就在這裡：Sorapis 的登山口 Passo Tre Croci 本來就在 Cortina 往米蘇里納的路上</b>，同一條 30/31 線。走完湖回到隘口，<b>繼續搭同一條線往米蘇里納，等於免費移動</b>，不必回 Cortina 再出發。\n⚠️ 早班車出發避開人潮；<b>2027 班表春天才出，務必重查</b>。https://dolomitibus.it/" },
-    { icon: "🚌", route: "Passo Tre Croci → 米蘇里納湖（同 30/31 線，續往東）", time: "約 10–15 分", gm: ["Passo Tre Croci", "Misurina"] }
-  ],
-  plan: ["<b>⚠️ 大行李仍寄在 Dobbiaco（6/10 起），今天只帶登山包移動——這也是這個改法可行的原因。</b>",
-    "早班巴士到 Passo Tre Croci，215 號步道往 Sorapis 湖（單程 2 小時，有鐵索與棧道路段）",
+  plan: ["<b>⭐ Sorapis 改到今天，是為了解決行李問題——今天從 Cortina 來回，<b>登山包留在旅館</b>，只帶水和午餐輕裝上山。</b>",
+    "早班巴士到 Passo Tre Croci，215 號步道往 Sorapis 湖（<b>單程 2 小時，有鐵索與棧道路段</b>）",
     "冰河粉末造就的螢光藍綠湖水，背景是 Dito di Dio 上帝之指",
-    "Vandelli 山屋午餐 → 原路折返回 Passo Tre Croci",
-    "<b>下午搭同一條線續往米蘇里納湖</b>，check-in",
+    "Vandelli 山屋午餐 → 原路折返回 Passo Tre Croci → 巴士回 Cortina",
+    "傍晚 Corso Italia 散步、買伴手禮、<b>採買明後天的行動糧（山屋不一定買得到）</b>"],
+  stay: { city: "Cortina", status: "suggested", name: "同前晚", note: "" },
+  warn: ["湖區禁止戲水與露營；<b>步道後段有鐵索與暴露感，懼高者注意</b>",
+    "熱門路線，<b>搭早班巴士出發避開人潮</b>，而且要留足回程班次的時間",
+    "<b>這天是剛走完 AV1 的隔天</b>，4 小時來回不算輕鬆——但輕裝、且比明天帶著全部家當走好太多"] },
+
+{ day: 14, date: "6/16 週三", phase: "🏔 Cortina → 米蘇里納", title: "五塔峰（上午）→ 取行李 → 移動到米蘇里納", areas: ["Cortina", "Misurina"],
+  transport: [
+    { icon: "🚌", route: "Cortina → Bai de Dones（Dolomitibus 30/31，往西）", time: "約 20 分", gm: ["Cortina d'Ampezzo", "Bai de Dones"], note: "<b>⭐ 行李問題的解法就在這條線的形狀：30/31 是「Passo Falzarego–Cortina–米蘇里納–Tre Cime」同一條，Cortina 剛好在中間。</b>\n五塔峰在西邊、米蘇里納在東邊，<b>從五塔峰回來本來就會經過 Cortina</b>——順路把行李拿了再往東，<b>完全不必繞路</b>。" },
+    { icon: "🚡", route: "Bai de Dones → 五塔峰（Seggiovia 5 Torri 纜椅）", time: "約 10 分" },
+    { icon: "🚌", route: "Cortina（取行李）→ 米蘇里納湖（同 30/31 線，續往東）", time: "約 35–40 分", gm: ["Cortina d'Ampezzo", "Misurina"], note: "⚠️ <b>班次很少，這天的時間軸要照實際班表倒推</b>：先確定「Cortina → 米蘇里納」下午那一班幾點，再決定早上幾點出發去五塔峰。" }
+  ],
+  plan: ["<b>⚠️ 今天要帶著登山包移動，所以行程排成「上午玩、下午搬」。</b>",
+    "早上退房，<b>行李寄放在 Cortina 旅館</b>（退房後寄放是常態，前一晚先講）",
+    "搭 30/31 往西到 Bai de Dones → 纜椅上五塔峰",
+    "<b>五塔峰露天博物館：一戰義軍陣地、戰壕與砲位原址保存，走一圈約 1–1.5 小時</b>",
+    "Averau 山屋午餐，回望前天走下來的 Lagazuoi 與 Falzarego",
+    "<b>下午回 Cortina 取行李 → 搭同一條線往東到米蘇里納</b>，check-in",
     "<b>⭐ 傍晚是住這裡才有的：米蘇里納湖黃昏倒映 Sorapis 岩壁，日歸遊客與遊覽車都走了</b>",
-    "體力有餘可搭 Col de Varda 纜椅上去看 Cadini 岩群（另一個角度，不是明早那個經典點）"],
+    "體力有餘可搭 Col de Varda 纜椅看 Cadini 岩群（另一個角度，不是明晚那個經典觀景台）"],
   stay: { city: "米蘇里納湖（1 晚）", status: "suggested", name: "米蘇里納湖畔旅館（尚未選定）",
-    note: "<b>🆕 這一晚是取消 Tofana 換來的。</b>\n<b>為什麼值得：</b>明早可以搭<b>首班接駁（約 07:40）</b>直接上 Auronzo 山屋登山口，Cadini 與三尖峰環線都從那裡起步——從 Dobbiaco 出發要多花約 40 分鐘車程、而且得更早起。傍晚與清晨的湖也只有住這裡看得到。\n\n<b>⚠️ 要注意的：</b>\n① <b>米蘇里納在威尼托省，Südtirol Guest Pass 不適用</b>（Dobbiaco 有、這裡沒有）\n② <b>村子很小，旅館選擇少、三人房更少，要早訂</b>\n③ 壞天氣沒有備案，整天會很無聊\n④ 大行李不在身上（寄 Dobbiaco），只帶登山包——這點反而是優勢\n\n<b>候補名單待查：</b>Grand Hotel Misurina、Hotel Lavaredo、Hotel Sorapiss 等湖畔旅館。" },
-  warn: ["湖區禁止戲水與露營；Sorapis 步道後段有暴露感，懼高者注意",
-    "<b>❌ Tofana di Mezzo（天空之箭纜車）已取消</b>——走完 AV1 四天高海拔大景之後，再上一個 3,244m 展望台邊際效益有限，而且那段纜車不便宜。\n<b>但先別忘記它：如果 6/15 或 6/16 遇到壞天氣、或是走完 AV1 膝蓋不行了，Tofana 是最省力又抗天候的備案</b>（起點站就在 Cortina 鎮上，三段纜車約 20 分鐘直上）。"] },
+    note: "<b>🆕 這一晚是取消 Tofana 換來的。</b>\n<b>為什麼值得：</b>明天只要搭一趟 20 分鐘的接駁就到 Auronzo 山屋登山口（從 Dobbiaco 要 50 分鐘）。傍晚與清晨的湖也只有住這裡看得到。\n\n<b>⚠️ 要注意的：</b>\n① <b>米蘇里納在威尼托省，Südtirol Guest Pass 不適用</b>（Dobbiaco 有、這裡沒有）\n② <b>村子很小，旅館選擇少、三人房更少，要早訂</b>\n③ 壞天氣沒有備案，整天會很無聊\n④ <b>訂房時確認下午 4 點前能寄放行李</b>——你們是下午帶著登山包從 Cortina 過來的\n⑤ 大行李仍在 Dobbiaco（6/10 寄到 6/18），身上只有登山包\n\n<b>候補名單待查：</b>Grand Hotel Misurina、Hotel Lavaredo、Hotel Sorapiss 等湖畔旅館。" },
+  warn: ["<b>🧳 行李動線就是今天的重點</b>：早上退房寄在 Cortina 旅館 → 上午輕裝玩五塔峰 → 下午回 Cortina 取了再往東。<b>五塔峰在西、米蘇里納在東，Cortina 夾在中間，所以回程本來就會經過——這是唯一不用繞路的排法。</b>",
+    "<b>⚠️ 這天完全受制於班表。</b>30/31 班次很少，<b>先查「Cortina → 米蘇里納」下午那一班幾點，再倒推早上幾點出發</b>。查不到就把五塔峰縮短，不要賭最後一班。",
+    "體力若還沒恢復，<b>只走五塔峰環圈就好</b>——Nuvolau 山屋（再上去約 1 小時）這次放棄，今天要留時間搬家",
+    "<b>❌ Tofana di Mezzo（天空之箭纜車）已取消</b>——走完 AV1 四天高海拔大景之後，再上一個 3,244m 展望台邊際效益有限，而且那段纜車不便宜。\n<b>但先別忘記它：如果 6/15 遇到壞天氣、或是走完 AV1 膝蓋不行了，Tofana 是最省力又抗天候的備案</b>（起點站就在 Cortina 鎮上，三段纜車約 20 分鐘直上）。"] },
 
 { day: 15, date: "6/17 週四", phase: "🏔 Tre Cime", title: "上 Auronzo 山屋 → Cadini 夕陽（魔戒之路）", areas: ["Misurina", "Tre Cime"],
   transport: [
