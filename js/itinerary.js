@@ -125,8 +125,8 @@ var DAYS = [
     { icon: "🚄", route: "佛羅倫斯 SMN → 波爾扎諾（經 Bologna 轉車）", time: "約 3.5 小時，13:30 前後出發", gm: ["Firenze Santa Maria Novella", "Bolzano"], note: "Frecciarossa 到 Bologna 轉 EC/RV 直上 Bolzano" }
   ],
   plan: ["09:00 學院美術館：大衛像本尊（約 1.5 小時）", "11:00 烏菲茲美術館：波提切利『維納斯的誕生』（約 2.5 小時）", "下午火車北上", "傍晚逛波爾扎諾義德雙語老城：瓦爾特廣場、柱廊街、草藥廣場"],
-  stay: { city: "波爾扎諾", status: "suggested", name: "Stadt Hotel Città（瓦爾特廣場上）或 Hotel Greif",
-    note: "住老城中心，車站步行 5 分鐘，明早搭巴士方便" },
+  stay: { city: "波爾扎諾", status: "suggested", name: "Stay Cooper（官網直訂 my.stay-cooper.com）",
+    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n⚠️ <b>訂的時候主動問有沒有附 Südtirol Guest Pass</b>——免費、含南提洛全境大眾運輸，<b>只能由住宿發放、不能自己買</b>，不問就拿不到。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
   warn: ["兩館都要提前預約指定時段（b-ticket 官方系統），排 09:00＋11:00 剛好接得上"] },
 
 { day: 8, date: "6/10 週四", phase: "🏔 東多洛米蒂", title: "東行進駐 Dobbiaco（上山前的緩衝日）", areas: ["波爾扎諾", "Alta Via 1"],

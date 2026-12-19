@@ -29,7 +29,8 @@ var MUST_BOOK = [
     url: "https://www.agoda.com/" },
 
   { id: "bk-hotels-city", cat: "住宿", title: "城市住宿：巴黎／佛羅倫斯／波爾扎諾", opens: null,
-    note: "<b>已訂：巴黎（Hôtel Le Clément，6 區，€266.75）、羅馬（Comfort Hotel Bolivar）、拿坡里（Dimora Neapolis Deluxe，官網直訂約 €108）、慕尼黑（Downtown Vi Vadi）。</b>\n<b>⚠️ 現在只剩佛羅倫斯與波爾扎諾沒訂</b>，可用免費取消的訂單先卡位。\n⚠️ <b>巴黎以外的城市也要注意三人房稀少</b>——多數歐洲旅館最多雙人房，triple 房型數量少、很早被訂走。" },
+    note: "<b>已訂：巴黎（Hôtel Le Clément，6 區，€266.75）、羅馬（Comfort Hotel Bolivar）、拿坡里（Dimora Neapolis Deluxe，官網直訂約 €108）、慕尼黑（Downtown Vi Vadi）。</b>\n<b>⚠️ 現在只剩佛羅倫斯與波爾扎諾沒訂</b>，可用免費取消的訂單先卡位。\n\n<b>🎯 波爾扎諾（6/9）已選定：Stay Cooper，走官網直訂</b> → my.stay-cooper.com／search\n訂的時候<b>主動問 Südtirol Guest Pass</b>（免費、含南提洛全境大眾運輸，只能由住宿發放）。\n<b>佛羅倫斯（6/7–6/9，2 晚）還沒有口袋名單。</b>\n⚠️ <b>三人房稀少</b>——多數歐洲旅館最多雙人房，triple 房型數量少、很早被訂走。",
+    url: "https://my.stay-cooper.com/search" },
 
   { id: "bk-notredame", cat: "門票", title: "聖母院免費時段預約（改為 6/3 中午 11:50 場）", opens: "2027-05-31", prio: 20,
     note: "<b>⚠️ 已從 6/4 早上改到 6/3 中午</b>——easyJet 把 6/4 的班機改成 09:55 起飛，07:00 就得出門，原本 07:50 開門第一批已經不可能。改排在聖禮拜堂之後，兩者相距 3 分鐘路程。\n<b>入內免費</b>，週四 07:50–22:00（延長日）、其餘平日到 19:00，末班入場閉館前 30 分。\n<b>⭐ 這次預約的重要性比原本高很多。</b>原本 07:50 第一批幾乎不用排，現在改成中午進場，<b>正是人最多的時段</b>——沒預約現場要排 20–40 分，而 6/3 中午那一段行程已經被壓縮了。\n<b>開放窗口只有出發前 48–72 小時</b>（約 5/31–6/1），人還在台北或飛機上，<b>手機一定要設鬧鐘</b>。\n鐘樓是另外付費 €16，走 CMN 官網，<b>現場不售票</b>。",
