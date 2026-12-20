@@ -1,7 +1,7 @@
 /* 22 天行程資料（2027/6/3 抵達巴黎 – 6/24 慕尼黑出發）
  * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14) → 米蘇里納(6/15–16) → Auronzo 山屋(6/17) → Bressanone(6/18) → Ortisei
- *   行李：6/10 北上途中順路放在 Bressanone 的旅館（Bressanone 就在 Bolzano→Dobbiaco 線上），
- *        6/18 傍晚抵達時取回。Dobbiaco 6/18 不住（Savoia 客滿、全鎮只剩 3 間且貴約 €100）。
+ *   行李：✅ Hotel Savoia 已同意代管 2 件大行李 6/10–6/18；6/18 下山經 Dobbiaco 時取回。
+ *        6/18 不住 Dobbiaco（Savoia 客滿、全鎮只剩 3 間且貴約 €100），改住 Bressanone。
  *   （取消 Tofana 換來一天；6/15 上午五塔峰後搬去米蘇里納、6/16 從米蘇里納輕裝走 Sorapis）
  *   行李：6/15 五塔峰在西、米蘇里納在東、Cortina 夾中間，回程順路取行李，不必繞路。
  *        Sorapis 登山口離米蘇里納只有 10–15 分，比從 Cortina 還近。
@@ -149,9 +149,9 @@ var DAYS = [
   stay: { city: "Dobbiaco（1 晚）", status: "confirmed", name: "Hotel Savoia（Via Pusteria 5, Dobbiaco）",
     booking: { room: "Loft Infrared（四人房、有露台，房內 2 張床，上限 3 人）", people: 3, nights: 1, total: 318.7, paid: 0,
       board: "✅ 含早餐與晚餐（半食宿）。房費 €309.10 ＋ 城市稅 €9.60（€3.20／人／晚，現場付）" },
-    note: "<b>✅ 已訂（Booking.com）。可免費取消至 2027/5/26 23:59，目前零預付。</b>電話 +390474976311。訂位代號與 PIN 見確認信。\n<b>⭐ 含早餐＋晚餐</b>——上山前一晚能好好補碳水，不用出門找餐廳，三人 €318.70 含兩餐其實划算。<b>不收現金，刷卡。</b>免費停車、免費 WiFi。\n\n<b>🔴🔴 兩個要馬上處理的衝突：</b>\n\n<b>① 退房時間 07:00–10:00，但明早要搭 06:00 的 442 號巴士。</b>\n也就是說<b>你們得在退房櫃台開門前就離開</b>。要先寫信安排：前一晚結清帳款、鑰匙放哪裡、<b>以及能不能準備「早餐外帶包」</b>——早餐已經付過錢了，而且 6/11 當天要走 5 小時、爬升 1,000 公尺，不能空腹出發。\n談不成的話就改搭 07:00 那班（之後每半小時一班），抵達湖邊約 07:20，仍比日歸遊客早。\n\n<b>② 房間寫「2 beds」但上限 3 人。</b>四人房配 2 張床，很可能是兩張雙人床，但<b>要跟飯店確認三個大人實際怎麼睡</b>。\n\n<b>🧳 行李改放 Bressanone，不放這裡。</b>\n寄放請求雖然已寫在 Savoia 的訂房備註裡，但你們 6/18 不住這裡（當天客滿），等於要他們替「只住一晚的客人」保管 8 天，請求偏重。\n<b>✅ 更好的做法：6/10 北上時在 Bressanone 下車，把 2 件大行李放在「6/18 要住的那間」，再繼續搭到 Dobbiaco。</b>Bressanone 本來就在這條鐵路線上，<b>不必繞路</b>，而且對那間旅館來說是「客人提早送行李」——請求輕得多。\n<b>→ 所以今天上車前要先在 Bressanone 停一站。見 6/18 那天的備註。</b>\n\n✅ 布萊耶斯湖的住宿不用訂——6/11 一早搭 442 首班上山即可。" },
+    note: "<b>✅ 已訂（Booking.com）。可免費取消至 2027/5/26 23:59，目前零預付。</b>電話 +390474976311。訂位代號與 PIN 見確認信。\n<b>⭐ 含早餐＋晚餐</b>——上山前一晚能好好補碳水，不用出門找餐廳，三人 €318.70 含兩餐其實划算。<b>不收現金，刷卡。</b>免費停車、免費 WiFi。\n\n<b>🔴🔴 兩個要馬上處理的衝突：</b>\n\n<b>① 退房時間 07:00–10:00，但明早要搭 06:00 的 442 號巴士。</b>\n也就是說<b>你們得在退房櫃台開門前就離開</b>。要先寫信安排：前一晚結清帳款、鑰匙放哪裡、<b>以及能不能準備「早餐外帶包」</b>——早餐已經付過錢了，而且 6/11 當天要走 5 小時、爬升 1,000 公尺，不能空腹出發。\n談不成的話就改搭 07:00 那班（之後每半小時一班），抵達湖邊約 07:20，仍比日歸遊客早。\n\n<b>② 房間寫「2 beds」但上限 3 人。</b>四人房配 2 張床，很可能是兩張雙人床，但<b>要跟飯店確認三個大人實際怎麼睡</b>。\n\n<b>✅✅ 行李問題已解決——Savoia 的 Marco 回覆「Yes, you can leave your suitcases with us」。</b>\n2 件大行李從 6/10 寄放到 6/18，<b>人家一口答應，而且你們當晚就是房客，這是最單純的安排</b>。不必再繞去 Bressanone 放行李。\n\n<b>✅ Guest Pass 可以提前寄給你們。</b>Marco：「We can send you the guest pass in advance, but we'll be in touch later to arrange this.」\n<b>⚠️ 先前我判斷「大概寄不到台灣、要自己買 Bolzano→Dobbiaco 的車票」——這個判斷錯了。</b>能提前拿到的話，<b>6/10 從 Bolzano 北上那段火車就能用</b>，三個人省下來不少。\n<b>🔔 但 Marco 說「還早，之後再聯絡安排」——所以這件事要自己記得追，別等他。約 2027/4 主動寫信。</b>\n\n✅ 布萊耶斯湖的住宿不用訂——6/11 一早搭 442 首班上山即可。" },
   warn: ["<b>今天刻意排得很鬆</b>——原本安排下午去布萊耶斯湖，但改住 Dobbiaco 後那會變成多餘的一趟來回。湖明早上山時本來就會走到，而且是從湖東岸一路走到南岸登山口，看得比觀光客還久",
-    "明天起連走四天：<b>大行李今天已經放在 Bressanone 了</b>，只帶上山必需品（山屋有寢具，需自備睡袋內襯）",
+    "明天起連走四天：<b>大行李寄在 Savoia（已獲同意，6/10–6/18）</b>，只帶上山必需品（山屋有寢具，需自備睡袋內襯）",
     "山屋多半只收現金，今天在 Dobbiaco 把現金領足——Fanes 現場待付 €249.50、Lagazuoi €180，加上 Sennes 的費用"] },
 
 { day: 9, date: "6/11 週五", phase: "🥾 Alta Via 1", title: "AV1 第一天：布萊耶斯湖 → Sennes 山屋", areas: ["Alta Via 1"],
@@ -258,17 +258,17 @@ var DAYS = [
 { day: 16, date: "6/18 週五", phase: "🏔 Tre Cime → Bressanone", title: "三尖峰環線（晨光）→ 下山 → 西行進 Bressanone", areas: ["Tre Cime", "Bressanone"],
   transport: [
     { icon: "🚌", route: "Auronzo 山屋 → 米蘇里納 → Dobbiaco", time: "接駁 20 分 ＋ 巴士約 40 分", gm: ["Rifugio Auronzo", "Dobbiaco"], note: "約 13:00 下山，<b>約 14:30 到 Dobbiaco</b>。今天只是路過轉火車，不住這裡。" },
-    { icon: "🚆", route: "Dobbiaco → Fortezza → Bressanone", time: "約 1.5 小時", gm: ["Dobbiaco", "Bressanone"], note: "<b>⭐ 這段從 6/19 早上搬到今天傍晚</b>，明天就不必再跑一次。約 16:30–17:00 抵達。\n<b>大行李 6/10 就已經寄在 Bressanone 的旅館了</b>（Bressanone 本來就在 Bolzano→Dobbiaco 的線上，順路放的），今天到了直接取。" }
+    { icon: "🚆", route: "Dobbiaco → Fortezza → Bressanone", time: "約 1.5 小時", gm: ["Dobbiaco", "Bressanone"], note: "<b>⭐ 這段從 6/19 早上搬到今天傍晚</b>，明天就不必再跑一次。約 16:30–17:00 抵達。\n<b>⚠️ 到 Dobbiaco 後先去 Savoia 取回 6/10 寄放的 2 件大行李，再上火車。</b>要留取件與走到車站的時間。" }
   ],
   plan: ["<b>⭐ 住山屋的第二個紅利：環線從門口起步，不必等接駁。</b>",
     "<b>早餐後直接走三尖峰環線</b>（10 公里、約 4 小時，順時針）——上午光線最好、午後才起霧，而且日歸遊客要等 07:40 之後才陸續上來",
     "Lavaredo 埡口看三尖峰經典角度 → Locatelli 山屋看北壁（昨天沒看到的那一面，今天補上）",
-    "回山屋取行李 → 約 13:00 接駁下山 → 米蘇里納 → 約 14:30 Dobbiaco 轉火車",
-    "<b>約 16:30–17:00 抵達 Bressanone</b>，check-in、<b>取回 6/10 寄放的大行李</b>",
+    "回山屋取行李 → 約 13:00 接駁下山 → 米蘇里納 → <b>約 14:30 Dobbiaco：先到 Savoia 取回大行李</b> → 轉火車",
+    "<b>約 16:30–17:00 抵達 Bressanone</b>，check-in",
     "傍晚：洗衣、把登山裝備收進行李箱、逛 Bressanone 老城與主教座堂迴廊——<b>連走 8 天後的第一個「正常城鎮的晚上」</b>",
     "<b>（若山屋沒訂到：今天改成從米蘇里納搭 07:40 首班上去，先 Cadini 再環線，再下山——那樣會趕很多，Bressanone 可能要晚上才到。）</b>"],
   stay: { city: "Bressanone（1 晚）", status: "none", name: "🔴 尚未訂——建議改住 Bressanone，不要 Dobbiaco",
-    note: "<b>⭐ 關鍵發現：Bressanone 就在 6/10「Bolzano → Dobbiaco」的鐵路線上（Bolzano → 布列瑟農 → Fortezza → Dobbiaco）。</b>\n所以 6/10 北上時<b>順路下車把兩件大行李放在這間、再繼續去 Dobbiaco</b>——<b>繞路成本是零</b>，只花等下一班車的時間。先前評估過的「繞去 Cortina」要多花兩小時，這個不用。\n\n<b>💰 而且比 Dobbiaco 便宜、選擇多很多（2026/12 實查 6/18 三人一晚，含稅）：</b>\n<b>Bressanone</b>──Plose Appartements €232／White Tower of Love €252／<b>Residence Isarcus €258（8.8 分、1,005 則，樣本最扎實）</b>／Goldene Krone €327（4 星飯店，有列行李寄存）／Grüner Baum €334（8.4 分、1,800 則，有泳池）\n<b>Dobbiaco</b>──<b>整個鎮只剩 3 間</b>：The Post Mountain Residence €353／Gustav Mahler €362／The Post Apartments €363\n<b>→ Bressanone 約便宜 €100，而且 Dobbiaco 6/18 本來就快訂滿了（Savoia 已滿不是偶然）。</b>\n\n<b>✅ 連帶把 6/19 變輕鬆：</b>原本 6/19 要先搭 1.5 小時火車 Dobbiaco → Bressanone、行李丟車站寄物櫃，再去 Val di Funes。住這裡的話<b>一覺醒來就在 Bressanone，行李在旅館不在寄物櫃</b>，直接出發去 Funes。<b>等於把那 1.5 小時從 6/19 早上挪到 6/18 傍晚。</b>\n<b>✅ Bressanone 在南提洛，Guest Pass 適用</b>，上面標示的多數都含——<b>而且 6/19 去 Funes（330/331）與去 Ortisei（350）正好都是南提洛的巴士。</b>\n\n<b>⚠️ 代價：6/18 傍晚多花約 2 小時車程。</b>推算：環線上午走完 → 約 13:00 下山 → 米蘇里納 → Dobbiaco 約 14:30 → 火車 → <b>Bressanone 約 16:30–17:00 到</b>。不算晚，而且 Bressanone 是有主教座堂與老城的正經城鎮，傍晚有地方逛。\n\n<b>🔴 訂之前先問，把這題當篩選條件：</b>\n① <b>能否 6/10 先寄放 2 件大行李、6/18 入住時再取（共 8 天）</b>\n② 確認附 Südtirol Guest Pass、怎麼領\n③ 三人房床型\n<b>⚠️ 公寓型（Isarcus、White Tower、Plose）可能是密碼鎖自助入住、沒有櫃台，8 天寄放不一定做得到。</b>真的需要寄放的話，<b>有櫃台的 Goldene Krone 或 Grüner Baum 成功率高得多</b>，貴約 €70–80 但仍不比 Dobbiaco 貴。\n<b>→ 多問幾間，誰答應收行李就訂誰。</b>" },
+    note: "<b>✅ 行李已不再是選擇條件——Savoia 答應代管 6/10–6/18，6/18 下山經過 Dobbiaco 時取回就好。</b>\n所以這一晚可以<b>純粹比價格與動線，不必再管哪間肯收行李</b>，也不必挑貴的有櫃台飯店。\n\n<b>💰 2026/12 實查，6/18 三人一晚（含稅）：</b>\n<b>Bressanone</b>──<b>Plose Appartements €232</b>／<b>White Tower of Love €252</b>（老城、有空調）／<b>Residence Isarcus €258（8.8 分、1,005 則，樣本最扎實）</b>／Goldene Krone €327／Grüner Baum €334（8.4 分、1,800 則，有泳池）\n<b>Dobbiaco</b>──<b>整個鎮只剩 3 間</b>：The Post Mountain Residence €353／Gustav Mahler €362／The Post Apartments €363\n<b>→ Bressanone 便宜約 €100–130，選擇也多很多。</b>\n\n<b>✅ 而且把 6/19 變輕鬆：</b>原本 6/19 要先搭 1.5 小時火車 Dobbiaco → Bressanone、行李丟車站寄物櫃，再去 Val di Funes。住這裡的話<b>一覺醒來就在 Bressanone</b>，直接出發。<b>等於把那 1.5 小時從 6/19 早上挪到 6/18 傍晚</b>，而且不必依賴「車站有寄物櫃」這個未查證的假設。\n<b>✅ Bressanone 在南提洛，Guest Pass 適用</b>——6/19 去 Funes（330/331）與去 Ortisei（350）都在範圍內。\n\n<b>⚠️ 代價：6/18 傍晚多約 2 小時車程。</b>環線上午走完 → 約 13:00 下山 → <b>14:30 Dobbiaco，在 Savoia 取回大行李</b> → 火車 → <b>約 16:30–17:00 到 Bressanone</b>。不算晚，而且 Bressanone 有主教座堂與老城，是連走 8 天後第一個像樣的晚上。\n\n<b>🧳 唯一要查的小事：Savoia（Via Pusteria 5）走到 Dobbiaco 火車站多遠。</b>拖兩個行李箱加三個登山包，距離太長就搭當地巴士或叫車。\n\n<b>💡 想省事的話也可以選 Dobbiaco 那 3 間之一</b>——6/18 只要走 1.5 小時、當晚輕鬆，但<b>多花 €100–130，而且 6/19 要原封不動扛回那段火車</b>。我建議 Bressanone，但這是可以你決定的取捨。\n\n<b>訂的時候仍要問：</b>① 三人房床型 ② Guest Pass 怎麼領（6/19 的巴士靠它）。" },
   warn: ["環線海拔 2,300–2,450m，<b>午後易起霧，上午走完是對的</b>",
     "<b>⚠️ 今天的時間軸很長：上午 4 小時環線 ＋ 下午 3 小時多的車程。</b>環線一定要早走，拖到中午出發就會卡到火車",
     "<b>今晚把登山裝備整理進行李箱</b>——明天還是有三段移動（Funes 來回 ＋ 進 Ortisei），但<b>比原本少掉 Dobbiaco→Bressanone 那 1.5 小時</b>"] },
