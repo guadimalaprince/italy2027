@@ -135,12 +135,12 @@ var DAYS = [
   ],
   plan: ["09:00 學院美術館：大衛像本尊（約 1.5 小時）", "11:00 烏菲茲美術館：波提切利『維納斯的誕生』（約 2.5 小時）", "下午火車北上", "傍晚逛波爾扎諾義德雙語老城：瓦爾特廣場、柱廊街、草藥廣場"],
   stay: { city: "波爾扎諾", status: "suggested", name: "Stay Cooper（官網直訂 my.stay-cooper.com）",
-    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n🔴 <b>訂的時候一定要問有沒有附 Südtirol Guest Pass</b>——免費、含南提洛全境大眾運輸，<b>只能由住宿發放、不能自己買</b>，不問就拿不到。\n<b>⭐ 這張卡在 6/10 早上直接有用：Ritten 纜車與山上窄軌電車都免費</b>（見 6/10）。退房日通常仍有效，但入住時先確認涵蓋到哪一天。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
+    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n💡 <b>訂的時候順口問有沒有附 Südtirol Guest Pass——當備援就好，不是必要。</b>\n<b>6/10 早上的 Ritten 纜車其實是靠 Savoia 那張</b>：Guest Pass 的效期就是住宿期間，Savoia 是 6/10–6/11，<b>本來就涵蓋 6/10 整天</b>，而且 Marco 已答應提前寄。\n<b>但 Savoia 說的是「之後再聯絡安排」，是軟性承諾不是確認。</b>Stay Cooper 這張免費、問一句就有，<b>萬一那邊沒寄到，6/10 早上還有東西可用</b>（退房日通常仍有效，入住時確認涵蓋到哪天）。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
   warn: ["兩館都要提前預約指定時段（b-ticket 官方系統），排 09:00＋11:00 剛好接得上"] },
 
 { day: 8, date: "6/10 週四", phase: "🏔 東多洛米蒂", title: "上午 Ritten 纜車看多洛米蒂 → 東行進駐 Dobbiaco", areas: ["波爾扎諾", "Renon / Ritten", "Alta Via 1"],
   transport: [
-    { icon: "🚡", route: "<b>Rittner Seilbahn</b>：波爾扎諾 → Soprabolzano／Oberbozen", time: "約 12 分鐘，爬升 265m → 1,220m", gm: ["Bolzano", "Soprabolzano"], note: "<b>⭐ Guest Pass 免費。</b>已查證：<b>Rittner Seilbahn 與山上的 Rittner Bahn 窄軌電車都明列在 Guest Pass 範圍內</b>。\n⚠️ <b>但其他登山纜車（Seceda、Col de Varda 那種）不含</b>——Guest Pass 只涵蓋被歸類為「大眾運輸」的幾條，別弄混。\n⚠️ <b>每一趟上車前都要打票驗證</b>，火車是在月台前的機器。\n纜車站就在波爾扎諾車站旁，<b>行李可先寄 Stay Cooper 或車站</b>。" },
+    { icon: "🚡", route: "<b>Rittner Seilbahn</b>：波爾扎諾 → Soprabolzano／Oberbozen", time: "約 12 分鐘，爬升 265m → 1,220m", gm: ["Bolzano", "Soprabolzano"], note: "<b>⭐ Guest Pass 免費。</b>已查證：<b>Rittner Seilbahn 與山上的 Rittner Bahn 窄軌電車都明列在 Guest Pass 範圍內</b>。\n⚠️ <b>但其他登山纜車（Seceda、Col de Varda 那種）不含</b>——Guest Pass 只涵蓋被歸類為「大眾運輸」的幾條，別弄混。\n⚠️ <b>每一趟上車前都要打票驗證</b>，火車是在月台前的機器。\n纜車站就在波爾扎諾車站旁，<b>行李可先寄 Stay Cooper 或車站</b>。\n<b>🎫 今天用的是 Savoia 那張 Guest Pass</b>——效期即住宿期間（6/10–6/11），涵蓋今天整天，Marco 已答應提前寄。<b>Stay Cooper 若也給一張，就當備援。</b>三個人要三張。" },
     { icon: "🚋", route: "（可選）Soprabolzano → Collalbo（Rittner Bahn 窄軌電車）", time: "約 18 分鐘", gm: ["Soprabolzano", "Collalbo"], note: "一樣 Guest Pass 免費。Collalbo 下車可走<b>土柱（Erdpyramiden／Piramidi di Terra）</b>，來回約 30–40 分。\n時間不夠就只搭纜車上去看景再下來，<b>約 1.5 小時可來回</b>。" },
     { icon: "🚆", route: "波爾扎諾 → Fortezza → Dobbiaco（普斯特里亞線）", time: "約 2–2.5 小時", gm: ["Bolzano", "Dobbiaco"], note: "Fortezza 轉車。<b>Guest Pass 可用</b>（Savoia 若提前寄到就省下三張票）。" }
   ],
