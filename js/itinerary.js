@@ -1,5 +1,7 @@
 /* 22 天行程資料（2027/6/3 抵達巴黎 – 6/24 慕尼黑出發）
- * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14) → 米蘇里納(6/15–16) → Auronzo 山屋(6/17) → Dobbiaco(6/18) → Ortisei
+ * 多洛米蒂段順序：AV1(6/11–14) → Cortina(6/14) → 米蘇里納(6/15–16) → Auronzo 山屋(6/17) → Bressanone(6/18) → Ortisei
+ *   行李：6/10 北上途中順路放在 Bressanone 的旅館（Bressanone 就在 Bolzano→Dobbiaco 線上），
+ *        6/18 傍晚抵達時取回。Dobbiaco 6/18 不住（Savoia 客滿、全鎮只剩 3 間且貴約 €100）。
  *   （取消 Tofana 換來一天；6/15 上午五塔峰後搬去米蘇里納、6/16 從米蘇里納輕裝走 Sorapis）
  *   行李：6/15 五塔峰在西、米蘇里納在東、Cortina 夾中間，回程順路取行李，不必繞路。
  *        Sorapis 登山口離米蘇里納只有 10–15 分，比從 Cortina 還近。
@@ -147,9 +149,9 @@ var DAYS = [
   stay: { city: "Dobbiaco（1 晚）", status: "confirmed", name: "Hotel Savoia（Via Pusteria 5, Dobbiaco）",
     booking: { room: "Loft Infrared（四人房、有露台，房內 2 張床，上限 3 人）", people: 3, nights: 1, total: 318.7, paid: 0,
       board: "✅ 含早餐與晚餐（半食宿）。房費 €309.10 ＋ 城市稅 €9.60（€3.20／人／晚，現場付）" },
-    note: "<b>✅ 已訂（Booking.com）。可免費取消至 2027/5/26 23:59，目前零預付。</b>電話 +390474976311。訂位代號與 PIN 見確認信。\n<b>⭐ 含早餐＋晚餐</b>——上山前一晚能好好補碳水，不用出門找餐廳，三人 €318.70 含兩餐其實划算。<b>不收現金，刷卡。</b>免費停車、免費 WiFi。\n\n<b>🔴🔴 兩個要馬上處理的衝突：</b>\n\n<b>① 退房時間 07:00–10:00，但明早要搭 06:00 的 442 號巴士。</b>\n也就是說<b>你們得在退房櫃台開門前就離開</b>。要先寫信安排：前一晚結清帳款、鑰匙放哪裡、<b>以及能不能準備「早餐外帶包」</b>——早餐已經付過錢了，而且 6/11 當天要走 5 小時、爬升 1,000 公尺，不能空腹出發。\n談不成的話就改搭 07:00 那班（之後每半小時一班），抵達湖邊約 07:20，仍比日歸遊客早。\n\n<b>② 房間寫「2 beds」但上限 3 人。</b>四人房配 2 張床，很可能是兩張雙人床，但<b>要跟飯店確認三個大人實際怎麼睡</b>。\n\n<b>🧳 行李寄放已在訂房時備註（2 件、6/10–6/18）——等回覆。</b>\n⚠️ <b>但現在這個請求比原本弱</b>：你們 6/18 不住這裡（Savoia 當天已滿），等於要他們替「只住一晚的客人」保管 8 天。<b>見 6/18 那天的備註，有更好的 B 方案。</b>\n\n✅ 布萊耶斯湖的住宿不用訂——6/11 一早搭 442 首班上山即可。" },
+    note: "<b>✅ 已訂（Booking.com）。可免費取消至 2027/5/26 23:59，目前零預付。</b>電話 +390474976311。訂位代號與 PIN 見確認信。\n<b>⭐ 含早餐＋晚餐</b>——上山前一晚能好好補碳水，不用出門找餐廳，三人 €318.70 含兩餐其實划算。<b>不收現金，刷卡。</b>免費停車、免費 WiFi。\n\n<b>🔴🔴 兩個要馬上處理的衝突：</b>\n\n<b>① 退房時間 07:00–10:00，但明早要搭 06:00 的 442 號巴士。</b>\n也就是說<b>你們得在退房櫃台開門前就離開</b>。要先寫信安排：前一晚結清帳款、鑰匙放哪裡、<b>以及能不能準備「早餐外帶包」</b>——早餐已經付過錢了，而且 6/11 當天要走 5 小時、爬升 1,000 公尺，不能空腹出發。\n談不成的話就改搭 07:00 那班（之後每半小時一班），抵達湖邊約 07:20，仍比日歸遊客早。\n\n<b>② 房間寫「2 beds」但上限 3 人。</b>四人房配 2 張床，很可能是兩張雙人床，但<b>要跟飯店確認三個大人實際怎麼睡</b>。\n\n<b>🧳 行李改放 Bressanone，不放這裡。</b>\n寄放請求雖然已寫在 Savoia 的訂房備註裡，但你們 6/18 不住這裡（當天客滿），等於要他們替「只住一晚的客人」保管 8 天，請求偏重。\n<b>✅ 更好的做法：6/10 北上時在 Bressanone 下車，把 2 件大行李放在「6/18 要住的那間」，再繼續搭到 Dobbiaco。</b>Bressanone 本來就在這條鐵路線上，<b>不必繞路</b>，而且對那間旅館來說是「客人提早送行李」——請求輕得多。\n<b>→ 所以今天上車前要先在 Bressanone 停一站。見 6/18 那天的備註。</b>\n\n✅ 布萊耶斯湖的住宿不用訂——6/11 一早搭 442 首班上山即可。" },
   warn: ["<b>今天刻意排得很鬆</b>——原本安排下午去布萊耶斯湖，但改住 Dobbiaco 後那會變成多餘的一趟來回。湖明早上山時本來就會走到，而且是從湖東岸一路走到南岸登山口，看得比觀光客還久",
-    "明天起連走四天：<b>大行李寄放 Dobbiaco 旅館</b>，只帶上山必需品（山屋有寢具，需自備睡袋內襯）",
+    "明天起連走四天：<b>大行李今天已經放在 Bressanone 了</b>，只帶上山必需品（山屋有寢具，需自備睡袋內襯）",
     "山屋多半只收現金，今天在 Dobbiaco 把現金領足——Fanes 現場待付 €249.50、Lagazuoi €180，加上 Sennes 的費用"] },
 
 { day: 9, date: "6/11 週五", phase: "🥾 Alta Via 1", title: "AV1 第一天：布萊耶斯湖 → Sennes 山屋", areas: ["Alta Via 1"],
@@ -253,31 +255,40 @@ var DAYS = [
     "<b>Auronzo 在三尖峰南側，不是北壁角度。</b>北壁夕照要到 Locatelli（從 Auronzo 走 1.5–2 小時），今天二選一，<b>別想兩個都要</b>",
     "山屋的晚餐與熱水時段通常很固定，check-in 時先問清楚"] },
 
-{ day: 16, date: "6/18 週五", phase: "🏔 Tre Cime → Dobbiaco", title: "三尖峰環線（晨光）→ 下山回 Dobbiaco", areas: ["Tre Cime", "Dobbiaco"],
+{ day: 16, date: "6/18 週五", phase: "🏔 Tre Cime → Bressanone", title: "三尖峰環線（晨光）→ 下山 → 西行進 Bressanone", areas: ["Tre Cime", "Bressanone"],
   transport: [
-    { icon: "🚌", route: "Auronzo 山屋 → 米蘇里納 → Dobbiaco", time: "接駁 20 分 ＋ 巴士約 40 分", gm: ["Rifugio Auronzo", "Dobbiaco"], note: "下午下山，回 Dobbiaco 拿 6/10 寄放的大行李。" }
+    { icon: "🚌", route: "Auronzo 山屋 → 米蘇里納 → Dobbiaco", time: "接駁 20 分 ＋ 巴士約 40 分", gm: ["Rifugio Auronzo", "Dobbiaco"], note: "約 13:00 下山，<b>約 14:30 到 Dobbiaco</b>。今天只是路過轉火車，不住這裡。" },
+    { icon: "🚆", route: "Dobbiaco → Fortezza → Bressanone", time: "約 1.5 小時", gm: ["Dobbiaco", "Bressanone"], note: "<b>⭐ 這段從 6/19 早上搬到今天傍晚</b>，明天就不必再跑一次。約 16:30–17:00 抵達。\n<b>大行李 6/10 就已經寄在 Bressanone 的旅館了</b>（Bressanone 本來就在 Bolzano→Dobbiaco 的線上，順路放的），今天到了直接取。" }
   ],
   plan: ["<b>⭐ 住山屋的第二個紅利：環線從門口起步，不必等接駁。</b>",
     "<b>早餐後直接走三尖峰環線</b>（10 公里、約 4 小時，順時針）——上午光線最好、午後才起霧，而且日歸遊客要等 07:40 之後才陸續上來",
     "Lavaredo 埡口看三尖峰經典角度 → Locatelli 山屋看北壁（昨天沒看到的那一面，今天補上）",
-    "回山屋取行李 → 下午接駁下山 → 米蘇里納 → Dobbiaco",
-    "傍晚 Dobbiaco：拿回大行李、洗衣、把登山裝備整理打包",
-    "<b>（若山屋沒訂到：今天改成從米蘇里納搭 07:40 首班上去，先 Cadini 再環線，再下山回 Dobbiaco——同一天塞得下，只是比較趕。）</b>"],
-  stay: { city: "Dobbiaco（1 晚）", status: "none", name: "🔴 尚未訂——而且不能訂 Hotel Savoia（當天已滿）",
-    note: "<b>🔴 這是目前最該處理的訂房缺口。</b>6/10 那晚訂的 Hotel Savoia <b>6/18 已經客滿</b>，所以這晚必須找別間。\n\n<b>⭐ 而這件事剛好有個更好的解法——把行李問題一起解決。</b>\n原本的計畫是「請 Savoia 保管行李 6/10–6/18」，但你們 6/18 不住那裡，等於要人家替只住一晚的客人保管 8 天，<b>這個請求偏重</b>。\n\n<b>✅ B 方案（建議）：改請「6/18 這間」收行李。</b>\n對他們來說這是<b>「客人提早送行李過來」</b>，不是「幫非住客保管」——<b>是輕得多的請求，而且旅館常接受</b>。\n做法：6/10 抵達 Dobbiaco 時先把兩件大行李送到這間，再去 Savoia 住一晚。Dobbiaco 是小鎮，兩間大概走得到。\n\n<b>🔴 所以訂 6/18 這間的時候，信裡就要問：</b>\n① <b>能否在 6/10 先把 2 件大行李寄放，到 6/18 入住時再取</b>（共 8 晚）\n② 有沒有附 <b>Südtirol Guest Pass</b>\n③ 三人房的床型\n<b>→ 誰答應收行李，就訂誰。</b>把這個當成篩選條件，不是訂完才問。\n\n⚠️ 兩邊都不收的話，再查 Dobbiaco 車站或鎮上的付費寄物（<b>未查證是否存在</b>），或回頭考慮先前的「Cortina 寄放」方案。" },
+    "回山屋取行李 → 約 13:00 接駁下山 → 米蘇里納 → 約 14:30 Dobbiaco 轉火車",
+    "<b>約 16:30–17:00 抵達 Bressanone</b>，check-in、<b>取回 6/10 寄放的大行李</b>",
+    "傍晚：洗衣、把登山裝備收進行李箱、逛 Bressanone 老城與主教座堂迴廊——<b>連走 8 天後的第一個「正常城鎮的晚上」</b>",
+    "<b>（若山屋沒訂到：今天改成從米蘇里納搭 07:40 首班上去，先 Cadini 再環線，再下山——那樣會趕很多，Bressanone 可能要晚上才到。）</b>"],
+  stay: { city: "Bressanone（1 晚）", status: "none", name: "🔴 尚未訂——建議改住 Bressanone，不要 Dobbiaco",
+    note: "<b>⭐ 關鍵發現：Bressanone 就在 6/10「Bolzano → Dobbiaco」的鐵路線上（Bolzano → 布列瑟農 → Fortezza → Dobbiaco）。</b>\n所以 6/10 北上時<b>順路下車把兩件大行李放在這間、再繼續去 Dobbiaco</b>——<b>繞路成本是零</b>，只花等下一班車的時間。先前評估過的「繞去 Cortina」要多花兩小時，這個不用。\n\n<b>💰 而且比 Dobbiaco 便宜、選擇多很多（2026/12 實查 6/18 三人一晚，含稅）：</b>\n<b>Bressanone</b>──Plose Appartements €232／White Tower of Love €252／<b>Residence Isarcus €258（8.8 分、1,005 則，樣本最扎實）</b>／Goldene Krone €327（4 星飯店，有列行李寄存）／Grüner Baum €334（8.4 分、1,800 則，有泳池）\n<b>Dobbiaco</b>──<b>整個鎮只剩 3 間</b>：The Post Mountain Residence €353／Gustav Mahler €362／The Post Apartments €363\n<b>→ Bressanone 約便宜 €100，而且 Dobbiaco 6/18 本來就快訂滿了（Savoia 已滿不是偶然）。</b>\n\n<b>✅ 連帶把 6/19 變輕鬆：</b>原本 6/19 要先搭 1.5 小時火車 Dobbiaco → Bressanone、行李丟車站寄物櫃，再去 Val di Funes。住這裡的話<b>一覺醒來就在 Bressanone，行李在旅館不在寄物櫃</b>，直接出發去 Funes。<b>等於把那 1.5 小時從 6/19 早上挪到 6/18 傍晚。</b>\n<b>✅ Bressanone 在南提洛，Guest Pass 適用</b>，上面標示的多數都含——<b>而且 6/19 去 Funes（330/331）與去 Ortisei（350）正好都是南提洛的巴士。</b>\n\n<b>⚠️ 代價：6/18 傍晚多花約 2 小時車程。</b>推算：環線上午走完 → 約 13:00 下山 → 米蘇里納 → Dobbiaco 約 14:30 → 火車 → <b>Bressanone 約 16:30–17:00 到</b>。不算晚，而且 Bressanone 是有主教座堂與老城的正經城鎮，傍晚有地方逛。\n\n<b>🔴 訂之前先問，把這題當篩選條件：</b>\n① <b>能否 6/10 先寄放 2 件大行李、6/18 入住時再取（共 8 天）</b>\n② 確認附 Südtirol Guest Pass、怎麼領\n③ 三人房床型\n<b>⚠️ 公寓型（Isarcus、White Tower、Plose）可能是密碼鎖自助入住、沒有櫃台，8 天寄放不一定做得到。</b>真的需要寄放的話，<b>有櫃台的 Goldene Krone 或 Grüner Baum 成功率高得多</b>，貴約 €70–80 但仍不比 Dobbiaco 貴。\n<b>→ 多問幾間，誰答應收行李就訂誰。</b>" },
   warn: ["環線海拔 2,300–2,450m，<b>午後易起霧，上午走完是對的</b>",
-    "<b>今晚一定要把行李整理完</b>——明天 Dobbiaco → Bressanone → Val di Funes → Ortisei 是全程最碎的移動日，行李還要在 Bressanone 寄物櫃進出一次"] },
+    "<b>⚠️ 今天的時間軸很長：上午 4 小時環線 ＋ 下午 3 小時多的車程。</b>環線一定要早走，拖到中午出發就會卡到火車",
+    "<b>今晚把登山裝備整理進行李箱</b>——明天還是有三段移動（Funes 來回 ＋ 進 Ortisei），但<b>比原本少掉 Dobbiaco→Bressanone 那 1.5 小時</b>"] },
 
 { day: 17, date: "6/19 週六", phase: "🏔 西多洛米蒂", title: "移動日：順道 Val di Funes → 進駐 Ortisei", areas: ["Val di Funes", "Val Gardena"],
   transport: [
-    { icon: "🚆", route: "Dobbiaco → Fortezza → Bressanone", time: "約 1.5 小時", gm: ["Dobbiaco", "Bressanone"], note: "Bressanone 車站有寄物櫃——大行李丟著再去 Funes" },
-    { icon: "🚌", route: "Bressanone → 聖瑪達肋納（Val di Funes，330/331 號巴士）", time: "約 40 分", gm: ["Bressanone", "Santa Maddalena, Funes"] },
-    { icon: "🚌", route: "Bressanone → Ponte Gardena → Ortisei（350 號巴士）", time: "約 1.5 小時", gm: ["Bressanone", "Ortisei"] }
+    { icon: "🚌", route: "Bressanone → 聖瑪達肋納（Val di Funes，330/331 號巴士）", time: "約 40 分", gm: ["Bressanone", "Santa Maddalena, Funes"], note: "<b>⭐ 改住 Bressanone 之後，今天一早就從這裡直接出發</b>——原本要先搭 1.5 小時火車從 Dobbiaco 過來，那段昨天傍晚已經走掉了。\n<b>大行李留在旅館，不必用車站寄物櫃。</b>\n南提洛巴士，<b>Guest Pass 可用</b>。" },
+    { icon: "🚌", route: "Bressanone → Ponte Gardena → Ortisei（350 號巴士）", time: "約 1.5 小時", gm: ["Bressanone", "Ortisei"], note: "下午回 Bressanone 取行李後搭這班進 Val Gardena。南提洛巴士，<b>Guest Pass 可用</b>。" }
   ],
-  plan: ["把 Val di Funes 塞進移動日：反正 Bressanone 本來就是必經的轉車點", "聖瑪達肋納觀景點——多洛米蒂最知名的那張構圖", "Ranui 聖若望小教堂（私人土地，觀景平台需付小額門票）", "時間夠可走一段 Adolf Munkel 步道（平緩人少）", "傍晚回 Bressanone 取行李 → 進駐 Ortisei，晚上逛木雕小鎮"],
+  plan: ["<b>⭐ 今天比原本輕鬆很多：人已經在 Bressanone，行李也在旅館，不用先跑一趟火車、也不用寄物櫃。</b>",
+    "早上退房、行李寄旅館 → 搭 330/331 進 Val di Funes",
+    "聖瑪達肋納觀景點——多洛米蒂最知名的那張構圖",
+    "Ranui 聖若望小教堂（私人土地，觀景平台需付小額門票）",
+    "時間夠可走一段 Adolf Munkel 步道（平緩人少）",
+    "下午回 Bressanone 取行李 → 搭 350 進駐 Ortisei，晚上逛木雕小鎮"],
   stay: { city: "Ortisei（4 晚）", status: "suggested", name: "Apartments Salares／Garni Rumanc（St. Sneton 53，Family Moroder）",
     note: "<b>🎯 房東已回覆報價，尚未下訂。這個價格非常好，建議訂。</b>\n\n<b>💰 總額試算：</b>每晚 €180 × 4 晚 ＝ €720　＋　城市稅 €3／人／晚 × 3 人 × 4 晚 ＝ €36　＋　<b>清潔費 €100（一次性）</b>　→ <b>合計約 €856</b>（每人每晚約 €71）。\n⚠️ <b>城市稅是不是「每人每晚」要跟房東確認</b>——信上只寫「tax 3,00 a person」。\n\n<b>📊 和 Booking 同期比價（4 晚 3 人，含稅費）：</b>\n・<b>同一條街的 Residence Villa Stella（Via Sneton 46）要 €1,694</b>——<b>這間只要一半</b>\n・Residence Cesa Sassela €1,440／Alpinflair €1,900／Prapoz €2,916／Mirabel €2,619\n・最便宜的 Pension Sonnalp €775，但<b>沒有廚房、評分 7.8</b>，只省 €80\n\n<b>✅ 內容（房東信上列的）：</b>2 間臥室（可加一張小床）＋ 客廳 ＋ <b>全套廚房含洗碗機</b> ＋ 衛浴 ＋ <b>洗衣機</b>，附床單毛巾、衛星電視、WiFi、停車位。\n<b>✅ 免費使用 Ortisei 室內外游泳池</b>、<b>免費進 Ortisei 博物館</b>、<b>含 Mobilitycard／Guest Pass</b>（區內巴士免費——這正是之前交代要主動問的那張卡）。\n<b>✅ 位置：Rasciesa 纜車與 Seceda 纜車都很近，走到鎮中心 3–5 分鐘。</b>6/20 正好是 Seceda 日。\n\n<b>⭐ 廚房與洗衣機在這個行程裡特別值錢：</b>走完 AV1 與三尖峰共 8 天，到這裡剛好洗衣服、自己煮幾餐（Val Gardena 餐廳很貴）。\n\n<b>🔴 回信要問清楚的六件事：</b>\n① <b>確認總額</b>是不是 €856，城市稅是否每人每晚\n② <b>訂金多少、怎麼付、期限</b>（從台灣匯款慢又貴，問能不能刷卡）\n③ <b>取消政策</b>——目前完全沒有書面\n④ <b>三個大人怎麼睡</b>：兩間臥室的床型、那張「small bed」實際是什麼\n⑤ <b>入住時間與鑰匙怎麼交接</b>（公寓通常沒有櫃台）\n⑥ Mobilitycard 怎麼領" },
-  warn: ["今天轉乘多、行李重，建議一早出發；不想折騰的話 Funes 可捨棄，Dobbiaco 直達 Ortisei 約 3 小時", "抵達後到遊客中心買 Gardena Card（3 天 €124）"] },
+  warn: ["<b>✅ 改住 Bressanone 讓今天少掉 1.5 小時火車</b>；仍要一早出發，Funes 是來回同一條路線",
+    "抵達後到遊客中心買 Gardena Card（3 天 €124）",
+    "<b>Bressanone 的 Guest Pass 到退房日通常仍有效</b>——今天的 330/331 與 350 都在範圍內，離開前問清楚怎麼用"] },
 
 { day: 18, date: "6/20 週日", phase: "🏔 Val Gardena", title: "Seceda 刀鋒稜線", areas: ["Val Gardena"],
   transport: [
