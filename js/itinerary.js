@@ -328,8 +328,8 @@ var DAYS = [
     "Ranui 聖若望小教堂（私人土地，觀景平台需付小額門票）",
     "時間夠可走一段 Adolf Munkel 步道（平緩人少）",
     "下午回 Bressanone 取行李 → 搭 350 進駐 Ortisei，晚上逛木雕小鎮"],
-  stay: { city: "Ortisei（4 晚）", status: "suggested", name: "Apartments Salares／Garni Rumanc（St. Sneton 53，Family Moroder）",
-    note: "<b>🎯 房東已回覆報價，尚未下訂。這個價格非常好，建議訂。</b>\n\n<b>💰 總額試算：</b>每晚 €180 × 4 晚 ＝ €720　＋　城市稅 €3／人／晚 × 3 人 × 4 晚 ＝ €36　＋　<b>清潔費 €100（一次性）</b>　→ <b>合計約 €856</b>（每人每晚約 €71）。\n⚠️ <b>城市稅是不是「每人每晚」要跟房東確認</b>——信上只寫「tax 3,00 a person」。\n\n<b>📊 和 Booking 同期比價（4 晚 3 人，含稅費）：</b>\n・<b>同一條街的 Residence Villa Stella（Via Sneton 46）要 €1,694</b>——<b>這間只要一半</b>\n・Residence Cesa Sassela €1,440／Alpinflair €1,900／Prapoz €2,916／Mirabel €2,619\n・最便宜的 Pension Sonnalp €775，但<b>沒有廚房、評分 7.8</b>，只省 €80\n\n<b>✅ 內容（房東信上列的）：</b>2 間臥室（可加一張小床）＋ 客廳 ＋ <b>全套廚房含洗碗機</b> ＋ 衛浴 ＋ <b>洗衣機</b>，附床單毛巾、衛星電視、WiFi、停車位。\n<b>✅ 免費使用 Ortisei 室內外游泳池</b>、<b>免費進 Ortisei 博物館</b>、<b>含 Mobilitycard／Guest Pass</b>（區內巴士免費——這正是之前交代要主動問的那張卡）。\n<b>✅ 位置：Rasciesa 纜車與 Seceda 纜車都很近，走到鎮中心 3–5 分鐘。</b>6/20 正好是 Seceda 日。\n\n<b>⭐ 廚房與洗衣機在這個行程裡特別值錢：</b>走完 AV1 與三尖峰共 8 天，到這裡剛好洗衣服、自己煮幾餐（Val Gardena 餐廳很貴）。\n\n<b>🔴 回信要問清楚的六件事：</b>\n① <b>確認總額</b>是不是 €856，城市稅是否每人每晚\n② <b>訂金多少、怎麼付、期限</b>（從台灣匯款慢又貴，問能不能刷卡）\n③ <b>取消政策</b>——目前完全沒有書面\n④ <b>三個大人怎麼睡</b>：兩間臥室的床型、那張「small bed」實際是什麼\n⑤ <b>入住時間與鑰匙怎麼交接</b>（公寓通常沒有櫃台）\n⑥ Mobilitycard 怎麼領" },
+  stay: { city: "Ortisei（4 晚）", status: "confirmed", name: "Apartments Salares／Garni Rumanc（St. Sneton 53，Family Moroder）",
+    note: "<b>✅ 房東已保留房間（Family Moroder 回信：I reserved you the apartment 19.06–23.06）。</b>\n<b>🔴 但要匯 €300 訂金才算數——這是目前唯一還沒完成的動作。</b>\n\n<b>💰 總額已確認，和我試算的完全一樣：</b>每晚 €180 × 4 晚 ＝ €720　＋　<b>城市稅 €36</b>　＋　<b>清潔費 €100（一次性）</b>　→ <b>合計 €856</b>（每人每晚約 €71）。\n<b>✅ 城市稅確認是「每人每晚」</b>——€3 × 3 人 × 4 晚 剛好 €36，之前的疑問解決了。\n\n<b>🕐 入住 12:00 之後／退房 09:30</b>（退房時間偏早，但 6/23 本來就要在 08:00 前出門趕 350 號巴士，不衝突——<b>只是鑰匙怎麼還要先講好</b>）。\n\n<b>📋 取消政策（這次有書面了）：</b>\n・<b>～2027/5/8（入住前 6 週）：免費取消</b>\n・<b>2027/5/8–5/22（6→4 週）：沒收訂金 €300</b>\n・<b>2027/5/22 之後（4 週內）：賠總額的 50%，也就是 €428</b>\n<b>⭐ 以公寓來說這個政策算寬鬆</b>——五月初之前都還能無痛反悔。\n\n<b>💸 訂金 €300 要國際匯款。</b>收款人、IBAN 與 SWIFT 都在房東來信裡，<b>這個頁面是公開的，所以不抄在這裡</b>——匯款時直接從信裡複製，不要手打。\n<b>🔴 房東沒有講匯款期限</b>——但房間只是「保留」，拖久了不保險。<b>而且這是第二筆要匯到義大利的錢（第一筆是 Auronzo 山屋的 €180，12/26 到期）</b>，Wise 設定一次、兩筆一起處理最省。\n\n<b>📊 和 Booking 同期比價（4 晚 3 人，含稅費）：</b>\n・<b>同一條街的 Residence Villa Stella（Via Sneton 46）要 €1,694</b>——<b>這間只要一半</b>\n・Residence Cesa Sassela €1,440／Alpinflair €1,900／Prapoz €2,916／Mirabel €2,619\n・最便宜的 Pension Sonnalp €775，但<b>沒有廚房、評分 7.8</b>，只省 €80\n\n<b>✅ 內容（房東信上列的）：</b>2 間臥室（可加一張小床）＋ 客廳 ＋ <b>全套廚房含洗碗機</b> ＋ 衛浴 ＋ <b>洗衣機</b>，附床單毛巾、衛星電視、WiFi、停車位。\n<b>✅ 免費使用 Ortisei 室內外游泳池</b>、<b>免費進 Ortisei 博物館</b>、<b>含 Mobilitycard／Guest Pass</b>（區內巴士免費——這正是之前交代要主動問的那張卡）。\n<b>✅ 位置：Rasciesa 纜車與 Seceda 纜車都很近，走到鎮中心 3–5 分鐘。</b>6/20 正好是 Seceda 日。\n\n<b>⭐ 廚房與洗衣機在這個行程裡特別值錢：</b>走完 AV1 與三尖峰共 8 天，到這裡剛好洗衣服、自己煮幾餐（Val Gardena 餐廳很貴）。\n\n<b>✅ 原本要問的六件事，完整解決兩件、各半兩件：</b>\n・① 總額與城市稅 ✅ 完全確認　・③ 取消政策 ✅ 有書面了\n・② 訂金 ◐ 金額（€300）與方式（匯款）有了，<b>但沒講期限</b>　・⑤ 入住退房 ◐ 時間有了（12:00／09:30），<b>但鑰匙交接沒講</b>\n\n<b>🔴 還沒回答的四件事（回信付訂金時一起問）：</b>\n① <b>三個大人怎麼睡</b>——兩間臥室的床型、那張「small bed」實際是什麼。這件事問了兩次還沒答\n② <b>Mobilitycard 怎麼領</b>（含在房價裡，但沒說怎麼拿）\n③ <b>鑰匙怎麼交接</b>——6/23 要在退房時間（09:30）之前就離開，鑰匙放哪裡？6/19 傍晚才到，誰來開門？\n④ <b>尾款 €556 怎麼付</b>——現場現金還是可以刷卡？順便問訂金能不能改成刷卡（省掉一筆國際匯款）" },
   warn: ["<b>✅ 改住 Bressanone 讓今天少掉 1.5 小時火車</b>；仍要一早出發，Funes 是來回同一條路線",
     "抵達後到遊客中心買 Gardena Card（3 天 €124）",
     "<b>Bressanone 的 Guest Pass 到退房日通常仍有效</b>——今天的 330/331 與 350 都在範圍內，離開前問清楚怎麼用"] },
@@ -339,7 +339,7 @@ var DAYS = [
     { icon: "🚡", route: "Ortisei → Furnes → Seceda 纜車（兩段）", time: "約 15 分直上 2,500m", note: "Gardena Card Day 1" }
   ],
   plan: ["Seceda 稜線步道：Odle 峰群 45 度斜切大景", "山頂十字架 → 沿稜線散步，山屋午餐", "下午原路纜車下山，或走步道下到中站"],
-  stay: { city: "Ortisei", status: "suggested", name: "同前晚", note: "" },
+  stay: { city: "Ortisei", status: "confirmed", name: "同前晚", note: "" },
   warn: ["2026 起新規：Seceda 纜車需在 seceda.it 提前預約時段！", "山頂比山下低 10 度，帶風衣"] },
 
 { day: 19, date: "6/21 週一", phase: "🏔 Val Gardena", title: "Alpe di Siusi 修斯高原", areas: ["Val Gardena"],
@@ -347,7 +347,7 @@ var DAYS = [
     { icon: "🚡", route: "Ortisei → Mont Sëuc 纜車（直上高原）", time: "約 10 分", note: "Gardena Card Day 2" }
   ],
   plan: ["歐洲最大高山草原漫步（可租電動登山車）", "正面遠望 Sassolungo 山群", "傍晚看草原染金再下山"],
-  stay: { city: "Ortisei", status: "suggested", name: "同前晚", note: "" },
+  stay: { city: "Ortisei", status: "confirmed", name: "同前晚", note: "" },
   warn: [] },
 
 { day: 20, date: "6/22 週二", phase: "🏔 Val Gardena", title: "Sassolungo 棺材纜車（或 Rosengarten 鐵索）", areas: ["Val Gardena", "Rosengarten"],
@@ -359,14 +359,14 @@ var DAYS = [
     "<b>主案：Forcella del Sassolungo（2,681m）</b>——Ortisei 搭巴士到 Passo Sella 約 40 分，再搭兩人一籃的復古『棺材纜車』上去，三面峭壁壓頂 → Toni Demetz 小屋。<b>交通最短，景觀最震撼，就選這個</b>",
     "<b>備案：Rosengarten 薔薇園 Santner Pass 鐵索</b>——經波爾扎諾轉車<b>單程約 2 小時</b>，而且<b>需要吊帶＋確保組</b>。真的要去的話，這天就只能做這一件事",
     "<b>下午一定要回 Ortisei 打包</b>——明天 08:00 前就要出發去慕尼黑，而且今晚要清冰箱、用完洗衣機"],
-  stay: { city: "Ortisei", status: "suggested", name: "同前晚", note: "" },
+  stay: { city: "Ortisei", status: "confirmed", name: "同前晚", note: "" },
   warn: ["吊籃纜車無預約制、<b>風大會停駛</b>，早上出發最穩",
     "<b>⚠️ Rosengarten 在波爾扎諾那一側，從 Ortisei 來回約 4 小時車程</b>，會吃掉整天，<b>而今天還要打包</b>。它原本排在 6/10，改成 AV1 先行後只剩當天來回這條路——<b>當備案就好</b>",
     "<b>交通費用：Ortisei 住宿附的 Mobilcard／Guest Pass 涵蓋這些巴士</b>，兩個方案都不額外花車錢"] },
 
 { day: 21, date: "6/23 週三", phase: "🇩🇪 慕尼黑", title: "Ortisei → 慕尼黑", areas: ["慕尼黑"],
   transport: [
-    { icon: "🚌", route: "Ortisei → Ponte Gardena/Chiusa（350 號巴士）", time: "約 35 分，08:00 前出發", gm: ["Ortisei", "Ponte Gardena"] },
+    { icon: "🚌", route: "Ortisei → Ponte Gardena/Chiusa（350 號巴士）", time: "約 35 分，08:00 前出發，退房 09:30", gm: ["Ortisei", "Ponte Gardena"] },
     { icon: "🚄", route: "Ponte Gardena／波爾扎諾 → 慕尼黑中央車站（EC 直達，經布倫納）", time: "約 4.5 小時", gm: ["Bolzano", "München Hbf"], note: "比原本從 Cortina 出發少一次轉車、快約 1 小時" }
   ],
   plan: ["中午前後抵達：瑪麗恩廣場（看整點音樂鐘）、聖母教堂魔鬼腳印", "穀物市場吃白香腸配椒鹽捲餅",
