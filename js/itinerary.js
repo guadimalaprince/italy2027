@@ -129,14 +129,28 @@ var DAYS = [
   stay: { city: "佛羅倫斯", status: "suggested", name: "同前晚", note: "" },
   warn: ["想爬斜塔要事先在 opapisa.it 訂時段票"] },
 
-{ day: 7, date: "6/9 週三", phase: "🇮🇹 佛羅倫斯 → 波爾扎諾", title: "兩大美術館 → 北上多洛米蒂門戶", areas: ["佛羅倫斯", "波爾扎諾"],
+{ day: 7, date: "6/9 週三", phase: "🇮🇹 佛羅倫斯 → 波爾扎諾", title: "大衛像 → 北上波爾扎諾 → 傍晚卡雷扎湖", areas: ["佛羅倫斯", "波爾扎諾", "卡雷扎湖"],
   transport: [
-    { icon: "🚄", route: "佛羅倫斯 SMN → 波爾扎諾（經 Bologna 轉車）", time: "約 3.5 小時，13:30 前後出發", gm: ["Firenze Santa Maria Novella", "Bolzano"], note: "Frecciarossa 到 Bologna 轉 EC/RV 直上 Bolzano" }
+    { icon: "🚄", route: "佛羅倫斯 SMN → 波爾扎諾（直達或經 Bologna 轉車）", time: "約 3.5 小時，10:30 前後出發", gm: ["Firenze Santa Maria Novella", "Bolzano"], note: "<b>⚠️ 出發時間從 13:30 提前到 10:30——這是砍掉烏菲茲換來的。</b>有直達班次（最快約 3 小時 12 分），也可以 Frecciarossa 到 Bologna 轉 EC/RV。\n<b>⚠️ Bologna→波爾扎諾那一段班次稀疏</b>，不像佛羅倫斯→Bologna 那樣十幾分鐘一班。<b>訂票時先確認 10:00–11:00 之間真的有好接的班次</b>，不要假設一定有。\n午餐在車上吃，或 SMN 車站買 panini 帶上車。" },
+    { icon: "🚌", route: "波爾扎諾巴士總站 → <b>卡雷扎湖（Lago di Carezza／Karersee）</b>（180 號巴士）", time: "約 50 分", gm: ["Bolzano Autostazione", "Lago di Carezza"], note: "<b>⭐ 這是把卡雷扎湖搬到今天的全部理由：從波爾扎諾只要 50 分鐘，從 Ortisei 要 2 小時。</b>\n路線：波爾扎諾巴士總站 → Cardano → Ponte Nova → Nova Levante（Welschnofen）→ Karersee。<b>巴士總站就在火車站旁。</b>\n⚠️ <b>2027 班表要再查</b>（南提洛每年 12 月換版、夏季另有版本）：現有資料大致每小時一班。suedtirolmobil.info 或 fahrplan.it。" },
+    { icon: "🚌", route: "卡雷扎湖 → 波爾扎諾（180 號回程）", time: "約 50 分", gm: ["Lago di Carezza", "Bolzano"], note: "<b>🔴 回程班次是今天的硬限制，先把時刻抄下來。</b>2026 年夏季版本<b>最晚一班從山上回波爾扎諾約 19:57</b>，但<b>不要押在末班車上</b>——今晚還要趕在超市關門前採買。\n<b>抓 17:30 前後的班次，約 18:20 回到波爾扎諾。</b>" }
   ],
-  plan: ["09:00 學院美術館：大衛像本尊（約 1.5 小時）", "11:00 烏菲茲美術館：波提切利『維納斯的誕生』（約 2.5 小時）", "下午火車北上", "傍晚逛波爾扎諾義德雙語老城：瓦爾特廣場、柱廊街、草藥廣場"],
+  plan: ["<b>⚠️ 今天的關鍵是把上午壓到最短——學院美術館訂 08:15 第一場。</b>砍掉烏菲茲省下的不只是那 2.5 小時，而是讓整個下午多出一趟卡雷扎湖。",
+    "<b>08:15 學院美術館第一場：大衛像本尊</b>（約 1–1.5 小時）。開館即入場人最少，週三又是相對冷門的平日",
+    "<b>09:45 出館 → 步行約 10 分鐘到 SMN 車站 → 10:30 前後的火車北上</b>",
+    "<b>約 14:00 抵達波爾扎諾</b>：先到 Stay Cooper 放行李（車站步行 5 分鐘），只放行李、不要開始整理",
+    "<b>⭐ 15:00 前後搭 180 號巴士 → 16:00 前後抵達卡雷扎湖</b>",
+    "<b>環湖木棧道一圈約 30 分鐘</b>，加上拉特馬爾倒影觀景台——湖面正對一整排白色岩塔，是多洛米蒂被印上最多明信片的畫面之一。<b>初夏雪融水位最滿、顏色最漂亮</b>，湖區禁止下水，純觀景",
+    "<b>17:30 前後搭回程巴士 → 約 18:20 回到波爾扎諾</b>",
+    "<b>🔴 下車直奔超市</b>——今晚自煮、明早也自煮，義大利超市多半 19:30–20:00 關門。<b>不要先回住處</b>",
+    "晚餐後散步老城：瓦爾特廣場、柱廊街、草藥廣場。<b>都在住宿步行範圍，不必另外排時間</b>——這裡開始是義德雙語區，菜色也從義大利轉向提洛風"],
   stay: { city: "波爾扎諾", status: "suggested", name: "Stay Cooper（有廚房；官網直訂 my.stay-cooper.com）",
-    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n<b>🍳 有廚房——6/9 晚餐與 6/10 早餐都自煮</b>，所以<b>抵達當天傍晚要先採買</b>（義大利超市多半 19:30–20:00 關）。\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n<b>❌ 已確認：Stay Cooper 不附 Südtirol Guest Card。</b>\n所以 <b>6/10 早上的 Ritten 纜車與下午的火車，就只剩 Savoia 那張 Guest Pass 可用</b>——而 Marco 說的是「之後再聯絡安排」，軟性承諾。<b>原本留的備援沒有了，那條追蹤待辦變得更重要。</b>\n<b>💡 但不會卡死：Mobilcard 是可以買的</b>，1 日 €22／成人（官方 südtirolmobil 報價，部分旅遊網站寫 €20，<b>2027 價格待查</b>），涵蓋同一個網路——含 Rittner Seilbahn、窄軌電車與火車。三人一天約 <b>€66</b>。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
-  warn: ["兩館都要提前預約指定時段（b-ticket 官方系統），排 09:00＋11:00 剛好接得上"] },
+    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n<b>🍳 有廚房——6/9 晚餐與 6/10 早餐都自煮。</b>\n<b>🔴 但採買時間被卡雷扎湖壓縮了</b>：巴士約 18:20 才回到波爾扎諾，而義大利超市多半 19:30–20:00 關門——<b>下車就直接去超市，不要先回住處放東西</b>。\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n<b>❌ 已確認：Stay Cooper 不附 Südtirol Guest Card。</b>\n所以 <b>6/10 早上的 Ritten 纜車與下午的火車，就只剩 Savoia 那張 Guest Pass 可用</b>——而 Marco 說的是「之後再聯絡安排」，軟性承諾。<b>原本留的備援沒有了，那條追蹤待辦變得更重要。</b>\n<b>💡 但不會卡死，而且 6/9 這天本來就要買票</b>（下午要搭 180 號巴士去卡雷扎湖）。\n<b>⭐ 所以直接算 3 日 Mobilcard：€32／成人、三人 €96</b>，一張涵蓋 <b>6/9 卡雷扎湖 ＋ 6/10 Ritten 纜車與窄軌電車與 Bolzano→Dobbiaco 火車 ＋ 6/11 布萊耶斯湖 442 巴士</b>——<b>等於把「Savoia 到底寄不寄」整件事繞過去</b>，只比 1 日版（€22／成人）貴 €10／人。\n（€22／€32／€52 為官方 2026/4/1 起價格，部分旅遊網站仍寫 €20／€30／€50，<b>2027 待查</b>。）\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
+  warn: ["<b>⚠️ 今天最大的風險是火車，不是巴士。</b>佛羅倫斯→波爾扎諾最快約 3 小時 12 分，但<b>把人送上去的 Bologna→波爾扎諾那一段班次稀疏</b>。<b>10:30 前後到底有沒有好接的班次，要用 Trenitalia 查實際日期</b>——萬一只能搭 12:00 以後的車，卡雷扎湖就來不及，當天就改成老城散步＋從容採買，不要硬趕",
+    "<b>⚠️ 學院美術館 08:15 第一場的票要搶。</b>官方 b-ticket 系統約 3 個月前開賣（2027/3/9 前後），<b>第一場最熱門</b>；旺季沒預約現場要排 2–3 小時。門票 2026 年 2 月起約 €20／人（含預約費）。<b>週一休館，6/9 是週三，沒問題</b>",
+    "<b>🎫 今天的車票要自己買，沒有免費的。</b>Stay Cooper 已確認不附 Guest Card，Savoia 那張要 6/10 才生效。三個選項：\n・<b>單程票</b>——波爾扎諾到卡雷扎湖約 25 公里，南提洛按里程計費，<b>只跑這一趟來回的話很可能比日票便宜</b>，到車站售票機或 südtirolmobil App 比一下\n・<b>1 日 Mobilcard €22／成人</b>（三人 €66）\n・<b>⭐ 3 日 Mobilcard €32／成人（三人 €96）——這個最值得算</b>：一張涵蓋 6/9 卡雷扎湖 ＋ 6/10 Ritten 纜車與窄軌電車與 Bolzano→Dobbiaco 火車 ＋ 6/11 去布萊耶斯湖的 442 巴士，<b>等於把「Savoia 到底寄不寄 Guest Pass」整件事繞過去</b>，只比 1 日版貴 €10／人\n（€22／€32／€52 是官方 2026/4/1 起的價格，部分旅遊網站仍寫 €20／€30／€50，<b>2027 待查</b>）",
+    "<b>🍝 烏菲茲就這樣放掉了。</b>之後若反悔想補，唯一的空檔是 <b>6/8 從比薩回佛羅倫斯的下午</b>——但那天下午原本排了中央市場與領主廣場，要自己取捨。別想塞回 6/9，塞回來卡雷扎湖就沒了",
+    "<b>⚠️ 180 號巴士末班回程約 19:57（2026 夏季版）——但別押末班車。</b>今晚的超市比湖更關鍵：沒買到東西，自煮的晚餐跟明天的早餐一起泡湯"] },
 
 { day: 8, date: "6/10 週四", phase: "🏔 東多洛米蒂", title: "上午 Ritten 纜車看多洛米蒂 → 東行進駐 Dobbiaco", areas: ["波爾扎諾", "Renon / Ritten", "Alta Via 1"],
   transport: [
@@ -336,21 +350,19 @@ var DAYS = [
   stay: { city: "Ortisei", status: "suggested", name: "同前晚", note: "" },
   warn: [] },
 
-{ day: 20, date: "6/22 週二", phase: "🏔 Val Gardena", title: "Sassolungo 棺材纜車（或 Rosengarten 鐵索）", areas: ["Val Gardena", "卡雷扎湖 / Rosengarten"],
+{ day: 20, date: "6/22 週二", phase: "🏔 Val Gardena", title: "Sassolungo 棺材纜車（或 Rosengarten 鐵索）", areas: ["Val Gardena", "Rosengarten"],
   transport: [
     { icon: "🚌", route: "Ortisei → Passo Sella（巴士）", time: "約 40 分", gm: ["Ortisei", "Passo Sella"], note: "Gardena Card Day 3（最後一天）" },
     { icon: "🚡", route: "Passo Sella → Forcella del Sassolungo（立式吊籃纜車）", time: "約 10 分", note: "兩人一籃的復古『棺材纜車』，邊走邊跳上車！" }
   ],
-  plan: ["<b>今天是 Val Gardena 最後一天，三個方案擇一——差別主要在「要花多少交通時間」。</b>",
-    "<b>主案：Forcella del Sassolungo（2,681m）</b>——Ortisei 搭巴士到 Passo Sella 約 40 分，再搭兩人一籃的復古『棺材纜車』上去，三面峭壁壓頂 → Toni Demetz 小屋。<b>交通最短，景觀最震撼</b>",
-    "<b>替代案：Rosengarten 薔薇園 Santner Pass 鐵索</b>——經波爾扎諾轉車<b>單程約 2 小時</b>，而且<b>需要吊帶＋確保組</b>。當備案就好",
-    "<b>輕鬆案：卡雷扎湖（彩虹湖）環湖</b>——拉登語的『彩虹湖』，湖面映著 Latemar 峰群，環湖木棧道約 30 分鐘。<b>⚠️ 但它在波爾扎諾西南的 Val d'Ega，從 Ortisei 要先下山到波爾扎諾再轉巴士，單程約 2 小時、來回 4 小時</b>——<b>「輕鬆」是指走路輕鬆，不是當天輕鬆</b>",
+  plan: ["<b>Val Gardena 最後一天，兩個方案擇一。</b>（<b>卡雷扎湖已經移到 6/9</b>——從波爾扎諾過去只要 50 分鐘，從這裡要 2 小時，排在這天不划算。）",
+    "<b>主案：Forcella del Sassolungo（2,681m）</b>——Ortisei 搭巴士到 Passo Sella 約 40 分，再搭兩人一籃的復古『棺材纜車』上去，三面峭壁壓頂 → Toni Demetz 小屋。<b>交通最短，景觀最震撼，就選這個</b>",
+    "<b>備案：Rosengarten 薔薇園 Santner Pass 鐵索</b>——經波爾扎諾轉車<b>單程約 2 小時</b>，而且<b>需要吊帶＋確保組</b>。真的要去的話，這天就只能做這一件事",
     "<b>下午一定要回 Ortisei 打包</b>——明天 08:00 前就要出發去慕尼黑，而且今晚要清冰箱、用完洗衣機"],
   stay: { city: "Ortisei", status: "suggested", name: "同前晚", note: "" },
   warn: ["吊籃纜車無預約制、<b>風大會停駛</b>，早上出發最穩",
-    "<b>⚠️ 卡雷扎湖與 Rosengarten 都在波爾扎諾那一側，從 Ortisei 來回都是 4 小時車程。</b>排哪一個都會吃掉整天，<b>而今天還要打包</b>——真的想去卡雷扎湖的話，<b>要有「這天就只做這件事」的心理準備</b>",
-    "<b>交通費用：Ortisei 住宿附的 Mobilcard／Guest Pass 涵蓋這些巴士</b>，所以去哪個方案都不額外花車錢",
-    "Rosengarten 原本排在 6/10，改成 AV1 先行後只能從 Ortisei 當天來回——當作備案即可"] },
+    "<b>⚠️ Rosengarten 在波爾扎諾那一側，從 Ortisei 來回約 4 小時車程</b>，會吃掉整天，<b>而今天還要打包</b>。它原本排在 6/10，改成 AV1 先行後只剩當天來回這條路——<b>當備案就好</b>",
+    "<b>交通費用：Ortisei 住宿附的 Mobilcard／Guest Pass 涵蓋這些巴士</b>，兩個方案都不額外花車錢"] },
 
 { day: 21, date: "6/23 週三", phase: "🇩🇪 慕尼黑", title: "Ortisei → 慕尼黑", areas: ["慕尼黑"],
   transport: [

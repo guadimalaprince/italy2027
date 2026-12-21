@@ -325,8 +325,8 @@ var POIS = [
 { id: "flo-loggia", name: "傭兵涼廊", en: "Loggia dei Lanzi", lat: 43.7694, lng: 11.2554, day: 6, area: "佛羅倫斯", wiki: "Loggia dei Lanzi",
   text: "這座開放式的涼廊是全世界最奢侈的免費雕塑館。切利尼的青銅傑作『帕修斯高舉美杜莎頭顱』就站在這裡，還有詹波隆那的『強擄薩賓婦女』，用一整塊大理石雕出三個扭轉交纏的人體，繞著走一圈，每個角度都是完美構圖。" },
 
-{ id: "flo-uffizi", name: "烏菲茲美術館", en: "Galleria degli Uffizi", lat: 43.7678, lng: 11.2553, day: 7, area: "佛羅倫斯", wiki: "Uffizi",
-  text: "歡迎來到烏菲茲美術館，全世界文藝復興繪畫收藏最豐富的地方！烏菲茲原意是『辦公室』，本來是梅迪奇家族的政務廳。必看清單：波提切利的『維納斯的誕生』與『春』、達文西的『天使報喜』、米開朗基羅的『聖家族』，還有提香的『烏爾比諾的維納斯』。建議至少留三個小時，慢慢欣賞。" },
+{ id: "flo-uffizi", name: "烏菲茲美術館（外觀）", en: "Galleria degli Uffizi", lat: 43.7678, lng: 11.2553, day: 6, area: "佛羅倫斯", wiki: "Uffizi",
+  text: "眼前這棟長長的 U 字形建築就是烏菲茲美術館，全世界文藝復興繪畫收藏最豐富的地方。烏菲茲原意是『辦公室』，本來是梅迪奇家族的政務廳，後來才變成美術館。裡面有波提切利的『維納斯的誕生』與『春』、達文西的『天使報喜』、米開朗基羅的『聖家族』。這趟行程把烏菲茲讓給了六月九號下午的卡雷扎湖，所以今天我們走它的中庭就好——兩排石柱之間一路望向阿諾河，盡頭就是老橋。中庭的壁龕裡立著但丁、達文西、伽利略、米開朗基羅這些托斯卡尼名人的雕像，不用買票也看得到。" },
 
 { id: "flo-accademia", name: "學院美術館（大衛像）", en: "Galleria dell'Accademia", lat: 43.7767, lng: 11.2593, day: 7, area: "佛羅倫斯", wiki: "David (Michelangelo)",
   text: "學院美術館的鎮館之寶，就是米開朗基羅的大衛像本尊！五點一七公尺高的大衛，是米開朗基羅二十六歲時用一塊被別人放棄的大理石雕成的。注意看大衛的眼神：他不是勝利者，而是正要迎戰巨人歌利亞前的緊繃瞬間，右手青筋浮起，全身肌肉蓄勢待發。走廊兩側未完成的『囚犯』系列也別錯過，可以看到人像正從石頭中掙脫出來。" },
@@ -439,24 +439,25 @@ var POIS = [
 
 
 // ============================================================
-// Day 20 卡雷扎湖 / Rosengarten（Val Gardena 替代方案）
+// Day 7 卡雷扎湖（6/9 傍晚，從波爾扎諾搭 180 號巴士）
+// ＋ Day 20 Rosengarten（Val Gardena 備案）
 // ============================================================
 
-{ id: "car-lake", name: "卡雷扎湖（彩虹湖）", en: "Lago di Carezza / Karersee", lat: 46.4106, lng: 11.5744, day: 20, area: "卡雷扎湖 / Rosengarten", wiki: "Lake Carezza",
+{ id: "car-lake", name: "卡雷扎湖（彩虹湖）", en: "Lago di Carezza / Karersee", lat: 46.4106, lng: 11.5744, day: 7, area: "卡雷扎湖", wiki: "Lake Carezza",
   text: "歡迎來到卡雷扎湖，拉登語叫『彩虹湖』！傳說巫師為了追求住在湖裡的人魚公主翁蒂娜，在湖上造了一道彩虹，求愛失敗後憤而把彩虹砸碎沉入湖底——從此湖水便有了從翡翠綠到寶藍的漸層。湖水來自地下湧泉，水位隨季節變化，初夏雪融時最滿最美。沿環湖木棧道走一圈約三十分鐘，湖區禁止下水，請用眼睛好好收藏。" },
 
-{ id: "car-latemar-view", name: "拉特馬爾倒影觀景台", en: "Latemar Viewpoint", lat: 46.4113, lng: 11.5757, day: 20, area: "卡雷扎湖 / Rosengarten", wiki: "Latemar",
-  text: "湖畔這個觀景平台正對拉特馬爾峰群——一整排白色岩塔映在湖面上的倒影，是多洛米蒂被印上最多明信片的畫面之一，清晨無風時倒影最完整。十九世紀末這裡曾有豪華的卡雷扎大飯店，邱吉爾和推理女王阿嘉莎·克莉絲蒂都是座上賓。看完湖，搭巴士回波爾扎諾，轉往加爾迪納山谷！" },
+{ id: "car-latemar-view", name: "拉特馬爾倒影觀景台", en: "Latemar Viewpoint", lat: 46.4113, lng: 11.5757, day: 7, area: "卡雷扎湖", wiki: "Latemar",
+  text: "湖畔這個觀景平台正對拉特馬爾峰群——一整排白色岩塔映在湖面上的倒影，是多洛米蒂被印上最多明信片的畫面之一，清晨無風時倒影最完整。十九世紀末這裡曾有豪華的卡雷扎大飯店，邱吉爾和推理女王阿嘉莎·克莉絲蒂都是座上賓。看完湖，搭回程巴士下山回波爾扎諾——今晚住老城，記得先去超市，明天一早要上 Ritten 高原。" },
 
 
 
-{ id: "ros-fronza", name: "Fronza 山屋（纜車終點）", en: "Rifugio Fronza / Kölner Hütte 2337m", lat: 46.4266, lng: 11.6055, day: 20, area: "卡雷扎湖 / Rosengarten", wiki: "Rosengarten group",
+{ id: "ros-fronza", name: "Fronza 山屋（纜車終點）", en: "Rifugio Fronza / Kölner Hütte 2337m", lat: 46.4266, lng: 11.6055, day: 20, area: "Rosengarten", wiki: "Rosengarten group",
   text: "歡迎來到薔薇園山群的腳下！Rosengarten 意思是玫瑰園，名字來自矮人國王勞林的傳說：他的秘密玫瑰園被人類發現後，他詛咒玫瑰白天黑夜都不許開花——卻忘了黃昏。所以每到日落，整面石灰岩山壁會燒成玫瑰紅色，這就是多洛米蒂著名的 Enrosadira。Fronza 山屋是 Santner Pass 鐵索路線的起點，出發前在這裡確認裝備：吊帶、確保組、頭盔。" },
 
-{ id: "ros-santnerpass", name: "Santner Pass 鐵索路線與山屋", en: "Santnerpass Hütte 2734m (Via Ferrata)", lat: 46.4325, lng: 11.6095, day: 20, area: "卡雷扎湖 / Rosengarten", wiki: "Rosengarten group",
+{ id: "ros-santnerpass", name: "Santner Pass 鐵索路線與山屋", en: "Santnerpass Hütte 2734m (Via Ferrata)", lat: 46.4325, lng: 11.6095, day: 20, area: "Rosengarten", wiki: "Rosengarten group",
   text: "Santner 隘口以一八七八年首攀薔薇園主峰的登山家約翰·桑特納命名。這條鐵索路線難度中等（B/C），沿途鐵梯與鋼索穿過岩溝與峭壁，上行約一個半到兩小時，暴露感十足但風景驚人。卡在隘口岩縫間的 Santnerpass 山屋像鷹巢一樣，露台正對西多洛米蒂全景。六月中旬岩溝裡可能還有殘雪，出發前務必確認路況與山屋開放狀態，天氣不穩就果斷撤退——山永遠都在。" },
 
-{ id: "ros-vajolet-view", name: "瓦約雷特塔觀景點", en: "Vajolet Towers viewpoint", lat: 46.4360, lng: 11.6170, day: 20, area: "卡雷扎湖 / Rosengarten", wiki: "Vajolet Towers",
+{ id: "ros-vajolet-view", name: "瓦約雷特塔觀景點", en: "Vajolet Towers viewpoint", lat: 46.4360, lng: 11.6170, day: 20, area: "Rosengarten", wiki: "Vajolet Towers",
   text: "從 Santner 隘口望向另一側山谷：三根細長的岩塔並肩直立，就是攀岩史上的聖地瓦約雷特塔。中間的溫克勒塔在一八八七年被十七歲的少年溫克勒獨攀征服，開創了多洛米蒂攀岩的黃金年代。三塔在夕陽下像三根燃燒的手指，是薔薇園傳說中矮人國王的宮殿石柱。看完這一眼，就心滿意足地原路下山吧！" },
 
 // ============================================================
