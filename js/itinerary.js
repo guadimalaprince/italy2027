@@ -66,7 +66,7 @@ var DAYS = [
     "傍晚：蛋堡與海濱大道看維蘇威火山剪影",
     "晚上：Via dei Tribunali 吃正宗窯烤披薩！"],
   stay: { city: "拿坡里（1 晚）", status: "confirmed", name: "Dimora Neapolis Deluxe",
-    booking: { room: "官網直訂（不走 OTA）", people: 3, nights: 1, total: 108, board: "約 €108，含早與否以確認信為準" },
+    booking: { room: "官網直訂（不走 OTA）", people: 3, nights: 1, total: 108, board: "⚠️ 未含早餐。官網直訂約 €108" },
     note: "<b>Via Firenze 81, 80142 拿坡里</b>（中央車站區）。評分 7.3／10，但只有 16 則評價，樣本很少。\n<b>✅ 可免費取消至約 2027/5/30</b>（入住前約 5 天，確切日期以確認信為準）。金額 €108 為概數。\n\n<b>✅ 班機改早完全沒問題，這間剛好對上：</b>\n・<b>入住 13:00 起</b>——你們約 13:05 進市區，幾乎零等待\n・<b>退房 11:00 前</b>\n・<b>有 24 小時櫃台</b>，不是約時間開門的那種民宿\n・有電梯、空調、隔音窗\n・房型 <b>Deluxe Triple Room 約 18 m²，一張特大雙人床 ＋ 一張單人床</b>（三張真正的床位，不是加床）\n\n<b>✅ 位置對隔天去龐貝是最佳解：步行到 Napoli Centrale 僅 386 公尺</b>（Porta Nolana 684 公尺）。Circumvesuviana 就在中央車站地下層，行李直接寄車站，看完龐貝回來拿了就搭高鐵去羅馬。\n\n<b>📮 還是要寫一封信：</b>住宿要求事先告知抵達時間，<b>註明 6/4 約 13:00 到</b>。順便問行李寄存免不免費（有這項服務，但條件未寫）。\n⚠️ <b>入住與退房時間來自 Booking 的同一物件頁，不是你的官網確認信。</b>確認信到手後要再核對一次。\n\n⚠️ <b>夜間動線：</b>晚上在 Via dei Tribunali 吃完披薩走回來約 1.3 公里，會經過加里波底廣場一帶。<b>走 Corso Umberto I 這種寬亮主幹道，不要抄小巷</b>；太晚就叫車，這一段不值得省。" },
   warn: ["<b>真正的死線是約 09:15 行李託運關櫃</b>（約 07:55 開櫃），不是 09:55 起飛。07:00 上車 → 約 07:45 到 Orly 1，剛好開櫃，到關櫃還有 90 分鐘緩衝",
     "<b>🔴 計程車一定要前一晚請櫃台預約。</b>這是整段行程最不能臨場發揮的一次叫車——清晨七點、三個人、三件大行李",
@@ -134,8 +134,8 @@ var DAYS = [
     { icon: "🚄", route: "佛羅倫斯 SMN → 波爾扎諾（經 Bologna 轉車）", time: "約 3.5 小時，13:30 前後出發", gm: ["Firenze Santa Maria Novella", "Bolzano"], note: "Frecciarossa 到 Bologna 轉 EC/RV 直上 Bolzano" }
   ],
   plan: ["09:00 學院美術館：大衛像本尊（約 1.5 小時）", "11:00 烏菲茲美術館：波提切利『維納斯的誕生』（約 2.5 小時）", "下午火車北上", "傍晚逛波爾扎諾義德雙語老城：瓦爾特廣場、柱廊街、草藥廣場"],
-  stay: { city: "波爾扎諾", status: "suggested", name: "Stay Cooper（官網直訂 my.stay-cooper.com）",
-    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n💡 <b>訂的時候順口問有沒有附 Südtirol Guest Pass——當備援就好，不是必要。</b>\n<b>6/10 早上的 Ritten 纜車其實是靠 Savoia 那張</b>：Guest Pass 的效期就是住宿期間，Savoia 是 6/10–6/11，<b>本來就涵蓋 6/10 整天</b>，而且 Marco 已答應提前寄。\n<b>但 Savoia 說的是「之後再聯絡安排」，是軟性承諾不是確認。</b>Stay Cooper 這張免費、問一句就有，<b>萬一那邊沒寄到，6/10 早上還有東西可用</b>（退房日通常仍有效，入住時確認涵蓋到哪天）。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
+  stay: { city: "波爾扎諾", status: "suggested", name: "Stay Cooper（有廚房；官網直訂 my.stay-cooper.com）",
+    note: "<b>🎯 已決定訂這家，走官網 my.stay-cooper.com／search。尚未下訂。</b>\n<b>🍳 有廚房——6/9 晚餐與 6/10 早餐都自煮</b>，所以<b>抵達當天傍晚要先採買</b>（義大利超市多半 19:30–20:00 關）。\n住老城中心，車站步行 5 分鐘，隔天一早搭巴士進多洛米蒂方便。\n💡 <b>訂的時候順口問有沒有附 Südtirol Guest Pass——當備援就好，不是必要。</b>\n<b>6/10 早上的 Ritten 纜車其實是靠 Savoia 那張</b>：Guest Pass 的效期就是住宿期間，Savoia 是 6/10–6/11，<b>本來就涵蓋 6/10 整天</b>，而且 Marco 已答應提前寄。\n<b>但 Savoia 說的是「之後再聯絡安排」，是軟性承諾不是確認。</b>Stay Cooper 這張免費、問一句就有，<b>萬一那邊沒寄到，6/10 早上還有東西可用</b>（退房日通常仍有效，入住時確認涵蓋到哪天）。\n⚠️ 三人的床位配置要看清楚，歐洲三人房本來就少。\n（先前候補，若訂不到再回頭看：Stadt Hotel Città、Hotel Greif）" },
   warn: ["兩館都要提前預約指定時段（b-ticket 官方系統），排 09:00＋11:00 剛好接得上"] },
 
 { day: 8, date: "6/10 週四", phase: "🏔 東多洛米蒂", title: "上午 Ritten 纜車看多洛米蒂 → 東行進駐 Dobbiaco", areas: ["波爾扎諾", "Renon / Ritten", "Alta Via 1"],
