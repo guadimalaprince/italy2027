@@ -29,10 +29,10 @@ var POIS = [
 { id: "par-louvre", name: "羅浮宮（玻璃金字塔）", en: "Musée du Louvre", lat: 48.8611, lng: 2.3358, day: 1, area: "巴黎", wiki: "Louvre",
   text: "羅浮宮是全世界參觀人數最多的博物館，前身是八百年歷史的皇宮。中庭貝聿銘設計的玻璃金字塔在一九八九年落成時罵聲一片，如今卻成了巴黎的新地標。鎮館三寶：蒙娜麗莎、米洛的維納斯、勝利女神。就算不進館，傍晚在金字塔旁看夕陽映在玻璃上也非常值得。" },
 
-{ id: "par-pont-neuf", name: "新橋", en: "Pont Neuf", lat: 48.8567, lng: 2.3413, day: 2, area: "巴黎", wiki: "Pont Neuf",
+{ id: "par-pont-neuf", name: "新橋", en: "Pont Neuf", lat: 48.8567, lng: 2.3413, day: 1, area: "巴黎", wiki: "Pont Neuf",
   text: "新橋雖然名叫『新橋』，卻是巴黎現存最古老的橋，一六〇七年由亨利四世揭幕！它也是巴黎第一座橋上不蓋房子的石橋，當年市民第一次能站在橋上看塞納河，轟動全城。橋中央的亨利四世騎馬像與西堤島尖端的綠色小公園，是看河景的好地方。" },
 
-{ id: "par-notredame", name: "巴黎聖母院", en: "Cathédrale Notre-Dame", lat: 48.853, lng: 2.3499, day: 2, area: "巴黎", wiki: "Notre-Dame de Paris",
+{ id: "par-notredame", name: "巴黎聖母院", en: "Cathédrale Notre-Dame", lat: 48.853, lng: 2.3499, day: 1, area: "巴黎", wiki: "Notre-Dame de Paris",
   text: "巴黎聖母院——雨果筆下鐘樓怪人的家，八百五十年的哥德式傑作。二〇一九年那場大火讓全世界心碎，經過五年重建，二〇二四年底重新開放，橡木屋頂與尖塔完全依原樣重生。教堂前廣場地上有一顆銅星『法國零公里原點』，全法國的公路里程都從這裡起算，站上去踩一下，據說會再回巴黎！" },
 
 { id: "par-bouquinistes", name: "塞納河畔書報攤", en: "Bouquinistes de la Seine", lat: 48.8542, lng: 2.344, day: 1, area: "巴黎", wiki: "Bouquinistes",
