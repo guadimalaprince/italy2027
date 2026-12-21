@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1a3a5c">
+<title>三餐與採買 | Italy 2027</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/itinerary.css">
+<link rel="stylesheet" href="css/meals.css">
+</head>
+<body>
+
+<header id="topbar">
+  <h1>🇫🇷🇮🇹🇩🇪 義大利 2027</h1>
+  <nav>
+    <a href="index.html">🗺 導覽地圖</a>
+    <a href="itinerary.html">📅 行程總覽</a>
+    <a href="meals.html" class="active">🍽 三餐</a>
+    <a href="todo.html">✅ 待辦</a>
+  </nav>
+</header>
+
+<main id="meal-main">
+
+  <h2 class="msec-head">🍽 每日三餐概況</h2>
+  <p class="msec-intro">
+    住宿有廚房的日子就自己煮，其餘看是住宿含餐、山屋供餐，還是得外食。
+    <b>橘色的「先買好」是需要提早行動的</b>——通常是因為隔天太早出發，或山上買不到。
+  </p>
+  <div id="meal-summary"></div>
+
+  <h2 class="msec-head">🛒 採買時間表</h2>
+  <p class="msec-intro">
+    先看這張：<b>什麼時候非進超市不可</b>。紅色的兩次錯過就會很麻煩——
+    一次是上 AV1 前的四天行動糧，一次是 Ortisei 自煮四晚的食材（卡到週六關門早、週日公休）。
+  </p>
+  <div id="shop-plan"></div>
+
+  <h2 class="msec-head">📅 逐日明細</h2>
+  <p class="msec-intro">
+    綠色左邊框 ＝ 當晚住宿<b>有廚房</b>。標「住宿未訂」的，餐食安排還會變。
+  </p>
+  <div id="meal-days"></div>
+
+</main>
+
+<script src="js/meals.js"></script>
+<script src="js/meals-app.js"></script>
+<script src="js/offline.js"></script>
+</body>
+</html>
