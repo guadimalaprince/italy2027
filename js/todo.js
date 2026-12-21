@@ -120,16 +120,16 @@ var MUST_BOOK = [
 
 /* ---------- 交通規劃與罷工備案 ---------- */
 var LEGS = [
-  { id: "lg-tpe", date: "6/2–6/3", leg: "台北 TPE → 巴黎 CDG → 1 區旅館", mode: "✈️", risk: "low",
-    plan: "已訂。08:05 抵達，出關後到官方 Taxi 排班處，<b>計程車政府定額右岸 €56／車</b>（含行李，三人分攤每人約 €19），約 45–60 分到 39 Rue des Bourdonnais。\n剛下長途飛機又撞上早上尖峰，不建議拖三人行李擠 RER B。三人＋大行李可請調度員安排大車（van）。",
+  { id: "lg-tpe", date: "6/2–6/3", leg: "台北 TPE → 巴黎 CDG → 旅館（6 區）", mode: "✈️", risk: "low",
+    plan: "已訂。08:05 抵達第一航廈，出關後到官方 Taxi 排班處，<b>計程車政府定額左岸 €65／車</b>（含行李，三人分攤每人約 €22），約 45–60 分。\n剛下長途飛機又撞上早上尖峰，不建議拖三人行李擠 RER B。三人＋大行李可請調度員安排大車（van）。",
     fallback: "班機延誤就把 Day 1 的凱旋門／小皇宮壓縮，直接傍晚去鐵塔——鐵塔整點閃燈到晚上，晚到也看得到。" },
 
-  { id: "lg-orly14", date: "6/4 上午", leg: "1 區旅館 → Orly 機場（地鐵 14 號線）", mode: "🚇", risk: "low",
-    plan: "<b>最晚 09:20 出門</b>（12:10 起飛，行李託運約 11:30 關櫃）。旅館步行 3 分到 Châtelet，<b>14 號線直達 Orly，約 27 分、零轉乘</b>（2024 年 6 月通車）。往機場方向是逆尖峰，不會塞。",
-    fallback: "<b>這段刻意不搭計程車</b>：地鐵不受路況影響，時間可預測。\n14 號線若故障，改 RER B 到 Antony 轉 Orlyval，或在 Châtelet 叫車（右岸定額 €44／車）。\n抓 2 小時到機場，比正常多留 30 分緩衝。" },
+  { id: "lg-orly14", date: "6/4 清晨", leg: "旅館（6 區）→ Orly 1（計程車）", mode: "🚕", risk: "med",
+    plan: "<b>07:00 出門</b>（09:55 起飛，託運櫃台約 07:55 開、09:15 關）。<b>左岸定額 €36／車</b>，約 35–45 分，約 07:45 到 Orly 1，剛好第一批託運。\n<b>🔴 前一晚一定要請櫃台代叫車</b>——聖日耳曼清晨七點不一定攔得到。",
+    fallback: "<b>14 號線不到聖日耳曼，所以這段只能搭車。</b>\n備援：走到 Odéon 搭 4 號線 → Châtelet 轉 14 號線 → Orly 3／4 → 轉 Orly 1，全程約 65 分，要買機場票（約 €14.90／人）。<b>最晚 07:10 要發現計程車沒來才來得及。</b>" },
 
-  { id: "lg-orly", date: "6/4 中午", leg: "巴黎 Orly 12:10 → 拿坡里 NAP 14:25", mode: "✈️", risk: "high",
-    plan: "起飛前 2 小時到機場。中午班機比傍晚班機好：萬一取消，當天還有時間改簽。",
+  { id: "lg-orly", date: "6/4 上午", leg: "巴黎 Orly 09:55 → 拿坡里 NAP 12:10", mode: "✈️", risk: "high",
+    plan: "起飛前 2 小時到機場。<b>早班機的好處：萬一取消，當天還有整天可以改簽。</b>",
     fallback: "⚠️ 全程風險最高的一段：法國空管（ATC）罷工頻繁，且屬 EC261「特殊情況」不理賠。\n① 買可改期票種，別買最低價不可改的。\n② 手機先存好隔天早班替代航班。\n③ 真的取消：改飛羅馬（班次多很多）當晚住羅馬，6/5 改從羅馬南下龐貝當天來回（高鐵 1h10 到拿坡里），行程照走只是順序倒過來。\n④ 出發前一週查法國罷工公告。" },
 
   { id: "lg-circum", date: "6/5 上午", leg: "拿坡里 → 龐貝（Circumvesuviana）", mode: "🚆", risk: "high",
@@ -144,25 +144,25 @@ var LEGS = [
     plan: "Termini → SMN，1 小時 32 分，建議訂 15:00 或 16:00。",
     fallback: "同上：Italo ↔ Trenitalia 互為備案，或改到保障班次時段。Flixbus 約 3.5 小時。\n真的卡住就當晚住羅馬、隔天一早北上，把比薩那半天讓出來。" },
 
-  { id: "lg-bolzano", date: "6/9 下午", leg: "佛羅倫斯 → 波爾扎諾", mode: "🚄", risk: "med",
-    plan: "經 Bologna 轉 EC／RV 直上 Bolzano，約 3.5 小時。",
+  { id: "lg-bolzano", date: "6/9 上午", leg: "佛羅倫斯 → 波爾扎諾", mode: "🚄", risk: "med",
+    plan: "<b>10:30 前後出發</b>，直達或經 Bologna 轉 EC／RV，約 3.5 小時。<b>⚠️ Bologna→波爾扎諾那段班次稀疏，訂票時先確認接得上。</b>",
     fallback: "替代路線：Firenze → Verona → Bolzano（Verona 轉車班次多）。\n這段在義大利國鐵網內，罷工時走保障班次時段。\nFlixbus 有 Firenze→Bolzano 直達班次可備著。" },
 
-  { id: "lg-braies", date: "6/10", leg: "波爾扎諾 → Dobbiaco → 布萊耶斯湖", mode: "🚌", risk: "med",
-    plan: "普斯特里亞線火車到 Dobbiaco（約 2h，Fortezza 轉車）→ 442 號巴士到湖畔（約 20 分）。",
-    fallback: "南蒂羅爾區域交通（SAD／STA）罷工時，租車一天最實際：波爾扎諾車站有 Europcar／Hertz，開到 Braies 約 2 小時。\n⚠️ 6–9 月 09:30–16:00 管制自駕上湖，但<b>住湖畔旅館的房客可通行</b>，訂房確認信要印出來備查。" },
+  { id: "lg-braies", date: "6/10–6/11", leg: "波爾扎諾 → Dobbiaco，隔日清晨 → 布萊耶斯湖", mode: "🚌", risk: "med",
+    plan: "<b>6/10 下午</b>：普斯特里亞線火車到 Dobbiaco（約 2–2.5h，Fortezza 轉車），住 Savoia。\n<b>6/11 清晨</b>：442 號巴士首班 06:00 上湖畔（約 20 分），從湖東岸走到南岸登山口接 AV1。",
+    fallback: "南蒂羅爾區域交通（SAD／STA）罷工時，波爾扎諾車站有 Europcar／Hertz 可租一天。\n<b>⚠️ 6–9 月 09:30–16:00 管制自駕上湖</b>——但 06:00 首班巴士本來就在管制時段之前，影響不大。\n442 若停駛，從 Dobbiaco 叫車到湖畔約 30 分。" },
 
   { id: "lg-av1", date: "6/11–6/14", leg: "AV1 四天步行段", mode: "🥾", risk: "low",
     plan: "Braies → Sennes → Fanes → Lagazuoi → Falzarego，全程走路，不受罷工影響。",
     fallback: "這四天唯一的風險是天氣與殘雪，不是罷工。\n逃生點：Pederü（6/12 中途，有產業道路可叫車下山）、Lagazuoi 纜車（6/13–14 可直接下 Falzarego）。\n6/13 Forcella del Lago 若積雪過深，可從 Fanes 走 Pederü 下撤搭車到 Cortina，犧牲 Lagazuoi 但安全。" },
 
-  { id: "lg-cortina", date: "6/17 上午", leg: "Cortina → Dobbiaco", mode: "🚌", risk: "med",
-    plan: "Cortina Express 或 445 號巴士，約 1 小時。Cortina 沒有火車站，北上 Dobbiaco 接鐵路是唯一出口。",
-    fallback: "Cortina Express 與 Dolomitibus 是不同業者，一家停另一家常還在跑。\n計程車 Cortina→Dobbiaco 約 €80–100，三人分攤可接受。" },
+  { id: "lg-cortina", date: "6/15 下午", leg: "Pocol → Cortina → 米蘇里納湖（30／31）", mode: "🚌", risk: "high",
+    plan: "同一條線由西往東，中途在 Pocol 下車取行李。<b>⚠️ 班次極少（樣本一天約 4 班），先查下午那一班幾點再倒推早上的行程。</b>",
+    fallback: "Dolomitibus 停駛或接不上，就從 Cortina 叫車到米蘇里納（約 20 公里）。\n<b>6/18 下山那段（Auronzo → 米蘇里納 → Dobbiaco）同樣只有 30／31 與接駁</b>，Cortina Express 是另一個業者，一家停另一家常還在跑；計程車 Cortina→Dobbiaco 約 €80–100。" },
 
-  { id: "lg-ortisei", date: "6/19", leg: "Dobbiaco → Bressanone → Ortisei", mode: "🚆", risk: "med",
-    plan: "火車到 Bressanone（1.5h）→ 350 號巴士上 Val Gardena（1.5h）。中途順道 Val di Funes。",
-    fallback: "轉乘多，罷工影響大。備案是全程巴士（SAD 有 Dobbiaco→Brunico→Bressanone 路線）或直接放棄 Funes、拉計程車接駁。\n這天行程彈性大，晚到 Ortisei 只是少逛小鎮，不影響隔天纜車。" },
+  { id: "lg-ortisei", date: "6/19", leg: "Bressanone → Val di Funes → Ortisei", mode: "🚌", risk: "med",
+    plan: "<b>人已經在 Bressanone</b>（6/18 傍晚先搬完），今天一早就從這裡出發：330／331 進 Val di Funes 來回 → 回 Bressanone 取行李 → 350 號巴士上 Val Gardena（1.5h）。",
+    fallback: "都是南提洛巴士，罷工時會一起停。備案是放棄 Funes 直接進 Ortisei，或拉計程車接駁。\n這天行程彈性大，晚到 Ortisei 只是少逛小鎮，不影響隔天纜車。" },
 
   { id: "lg-munich", date: "6/23", leg: "Ortisei → 慕尼黑", mode: "🚄", risk: "high",
     plan: "350 號巴士到 Ponte Gardena（35 分）→ EC 直達慕尼黑（約 4.5 小時）。08:00 前出發。",
