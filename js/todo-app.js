@@ -96,7 +96,9 @@
 
       var head = el("div", "ti-head");
       head.appendChild(el("span", "ti-cat", esc(it.cat)));
-      if (it.prio !== undefined) head.appendChild(el("span", "ti-prio", "🔥 最優先"));
+      // prio 是排序用的權重（小的排前面），不是旗標——只有真正最前面的幾項才掛「最優先」，
+      // 否則連「已解決」的項目也會被標成最優先，標籤就失去意義。
+      if (it.prio !== undefined && it.prio <= 10) head.appendChild(el("span", "ti-prio", "🔥 最優先"));
 
       var n = daysUntil(it.opens);
       var chip;
