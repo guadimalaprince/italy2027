@@ -215,7 +215,8 @@
       box.appendChild(el("div", "st-sum",
         "已訂山屋小計：總額 €" + total + "　已付 €" + paid +
         '　<strong class="bk-due">現場待付 €' + (total - paid) +
-        "</strong>（每人約 €" + Math.round((total - paid) / people) + "）　— 山屋多半只收現金"));
+        "</strong>（每人約 €" + Math.round((total - paid) / people) +
+        "）　— <b>AV1 三間（€546.50）都能刷卡；只有 Auronzo 的 €180 要現金</b>"));
     }
   }
 

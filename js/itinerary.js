@@ -139,13 +139,13 @@ var DAYS = [
     "<b>入住 Savoia、把 2 件大行李交給櫃台寄放</b>——已獲同意，6/18 回來拿",
     "下午整裝：分裝上山四天的東西、確認睡袋內襯與頭燈、藥局補給",
     "還有餘力的話，Dobbiaco 湖（Lago di Dobbiaco）步行可達，環湖平緩約 1 小時",
-    "超市採買四天的行動糧與現金（山屋多半只收現金）", "<b>晚餐是房費含的</b>，吃飽早睡：明天開始揹包上山"],
+    "超市採買四天的行動糧", "<b>晚餐是房費含的</b>，吃飽早睡：明天開始揹包上山"],
   stay: { city: "Dobbiaco（1 晚）", status: "confirmed", name: "Hotel Savoia（Via Pusteria 5, Dobbiaco）",
     booking: { room: "Loft Infrared（四人房、有露台，房內 2 張床，上限 3 人）", people: 3, nights: 1, total: 318.7, paid: 0,
       board: "✅ 含早餐與晚餐（半食宿）。房費 €309.10 ＋ 城市稅 €9.60（€3.20／人／晚）",
       onsite: "⚠️ <b>這間不收現金</b>——€318.70 全額現場刷卡" },
     note: "<b>✅ 已訂（Booking.com），目前零預付。🗓 免費取消至 2027/5/26 23:59。</b>電話 +390474976311。訂位代號與 PIN 見確認信。\n<b>⭐ 含早餐＋晚餐</b>——上山前一晚能好好補碳水，不用出門找餐廳，三人 €318.70 含兩餐其實划算。<b>不收現金，刷卡。</b>免費停車、免費 WiFi。\n\n<b>🔴🔴 兩個要馬上處理的衝突：</b>\n\n<b>① 退房時間 07:00–10:00，但明早要搭 06:00 的 442 號巴士。</b>\n也就是說<b>你們得在退房櫃台開門前就離開</b>。要先寫信安排：前一晚結清帳款、鑰匙放哪裡、<b>以及能不能準備「早餐外帶包」</b>——早餐已經付過錢了，而且 6/11 當天要走 5 小時、爬升 1,000 公尺，不能空腹出發。\n談不成的話就改搭 07:00 那班（之後每半小時一班），抵達湖邊約 07:20，仍比日歸遊客早。\n\n<b>② 房間寫「2 beds」但上限 3 人。</b>四人房配 2 張床，很可能是兩張雙人床，但<b>要跟飯店確認三個大人實際怎麼睡</b>。\n\n<b>✅ 行李已確認：Marco 回覆「Yes, you can leave your suitcases with us」</b>，2 件大行李 6/10 放到 6/18。\n\n<b>✅ Guest Pass 可以提前寄給你們。</b>Marco：「We can send you the guest pass in advance, but we'll be in touch later to arrange this.」\n能提前拿到的話，<b>6/10 從 Bolzano 北上那段火車就能用</b>，三個人省下不少。\n<b>🔔 但 Marco 說「還早，之後再聯絡安排」——所以這件事要自己記得追，別等他。約 2027/4 主動寫信。</b>" },
-  warn: ["山屋多半只收現金，今天在 Dobbiaco 把現金領足——Fanes 現場待付 €249.50、Lagazuoi €180，加上 Sennes 的費用"] },
+  warn: ["<b>✅ AV1 三間山屋都能刷卡（已確認）</b>——Sennes €117、Fanes €249.50、Lagazuoi €180 不必帶現金。<b>唯一要現金的是 6/17 Auronzo 的 €180</b>，那筆在 Cortina（6/14–15）領就好，今天不必特地領一大筆"] },
 
 { day: 9, date: "6/11 週五", phase: "🥾 Alta Via 1", title: "AV1 第一天：布萊耶斯湖 → Sennes 山屋", areas: ["Alta Via 1"],
   transport: [
@@ -157,7 +157,7 @@ var DAYS = [
     "之字坡陡上 Forcella Sora Forno 埡口（全天最硬的一段）", "Biella 山屋休息、補水（2,327m）", "續行穿越 Sennes 高原：喀斯特地形與放牧草原，平緩好走", "午後抵 Sennes 山屋（2,126m）"],
   stay: { city: "Rifugio Sennes（2,126m）", status: "confirmed", name: "Rifugio Sennes / Senneshütte",
     booking: { room: "山屋床位", people: 3, nights: 1, total: 207, paid: 90, board: "含早餐（每人每晚 €69）", hut: true },
-    note: "<b>⚠️ 這間只含早餐，不是半食宿</b>——Fanes 與 Lagazuoi 都含晚餐，這晚的晚餐要另外在山屋點。\n現場待付 €117，山屋多半只收現金。" },
+    note: "<b>⚠️ 這間只含早餐，不是半食宿</b>——Fanes 與 Lagazuoi 都含晚餐，這晚的晚餐要另外在山屋點。\n<b>現場待付 €117，可以刷卡（已確認）。</b>" },
   warn: ["山屋需自備睡袋內襯；部分山屋不收信用卡，帶現金",
     "Biella 之前沒有水源，出發前在湖畔把水裝滿"] },
 
@@ -168,7 +168,7 @@ var DAYS = [
   plan: ["今天路程短，可以睡飽再走", "Fodara Vedla 百年木造山屋喝一杯", "陡下 Pederü 谷底（落差 500m，護膝／登山杖）再緩上 Fanes", "Fanes 高原是 Ladin 傳說的核心舞台——今晚就住在傳說中的銀色王國"],
   stay: { city: "Rifugio Fanes（2,060m）", status: "confirmed", name: "Rifugio Fanes",
     booking: { room: "Stöa de Dolasilla – Piz Stiga（大床或分床，附私人衛浴）", people: 3, nights: 1, total: 499.5, paid: 250, board: "含早餐＋晚餐（半食宿）", ref: "Offer 4270/2026", hut: true },
-    note: "已訂房，抵達後直接報名字即可。\n<b>💵 現場待付 €249.50</b>（總額 €499.50，訂金 €250 已付）。<b>⚠️ 收不收卡沒有書面確認過</b>——山屋多半只收現金，出發前一個月寫信問清楚。" },
+    note: "已訂房，抵達後直接報名字即可。\n<b>💵 現場待付 €249.50</b>（總額 €499.50，訂金 €250 已付）。<b>✅ 可以刷卡（已確認）</b>，不必為這筆準備現金。" },
   warn: [] },
 
 { day: 11, date: "6/13 週日", phase: "🥾 Alta Via 1", title: "AV1 第三天：全程最硬 → Lagazuoi 2,752m", areas: ["Alta Via 1"],
@@ -178,7 +178,7 @@ var DAYS = [
   plan: ["清晨出發：今天路長，下午容易起雷雨", "Limo 湖與 Limo 埡口 → 翻過 Forcella del Lago（2,486m）", "接皇家獵兵之路 Kaiserjägersteig 陡上 Lagazuoi", "傍晚在山屋露台看夕陽染紅 Tofane 與 Marmolada——這是全程最好的一晚"],
   stay: { city: "Rifugio Lagazuoi（2,752m）", status: "confirmed", name: "Rifugio Lagazuoi",
     booking: { room: "通鋪上下舖 3 床，共用衛浴", people: 3, nights: 1, total: 360, paid: 180, board: "含早餐＋晚餐（半食宿）", ref: "Lag-2026-09-16-46937", hut: true },
-    note: "已訂房。全多洛米蒂景觀最好的山屋之一，露台正對日落。\n<b>💵 現場待付 €180</b>（總額 €360，訂金 €180 已付）。<b>⚠️ 收不收卡沒有書面確認過</b>——山屋多半只收現金，出發前一個月寫信問清楚。" },
+    note: "已訂房。全多洛米蒂景觀最好的山屋之一，露台正對日落。\n<b>💵 現場待付 €180</b>（總額 €360，訂金 €180 已付）。<b>✅ 可以刷卡（已確認）</b>，不必為這筆準備現金。" },
   warn: ["Forcella del Lago 是北向高繞，六月中殘雪機率高——出發前向 Fanes 山屋確認雪況，必要時帶微型冰爪",
     "今天沒有中途補給點，水與行動糧要帶足"] },
 
@@ -252,7 +252,7 @@ var DAYS = [
     "<b>🔦 回程全程摸黑，頭燈是必需品不是備品。</b>步道有來源形容「狹窄、多碎石、局部有暴露感」——<b>所以下午那趟探路很值得走</b>",
     "夜宿山屋：傍晚之後整個 Tre Cime 區只剩住宿的人"],
   stay: { city: "Rifugio Auronzo（山屋 1 晚）", status: "confirmed", name: "Rifugio Auronzo（2,320m，Tre Cime 登山口）",
-    booking: { room: "Triple room 三人房（不是通鋪）", people: 3, nights: 1, total: 360, paid: 180,
+    booking: { room: "Triple room 三人房（不是通鋪）", people: 3, nights: 1, total: 360, paid: 180, hut: true,
       board: "✅ 含晚餐（兩道菜，飲料另計）＋ 隔天早餐。訂金 €180，餘額 €180 現場付、對方希望付現" },
     hut: true,
     note: "<b>✅ 訂金 €180 已到帳（2026/12）——房間確定了，Cadini 夕陽也定案。</b>\n<b>💵 剩下的 €180 現場付現</b>，記得帶匯款證明（能加快 check-in）。\n6/17 中午上山、傍晚走 117 號步道看夕陽、隔天早上從門口起步走三尖峰環線。" },
