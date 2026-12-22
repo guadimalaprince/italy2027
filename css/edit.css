@@ -175,3 +175,14 @@ li:hover > .ed-pen,
   .ed-btn { padding: .4em .8em; }
   .is-edited { padding-left: .4em; }
 }
+
+/* 編輯框裡的公開警告（網站是公開的，寫進來的東西等同公開） */
+.ed-warn {
+  margin: .3em 0 .1em;
+  padding: .3em .45em;
+  border-radius: 5px;
+  background: #fdf0ed;
+  color: #9c3a23;
+  font-size: .69rem;
+  line-height: 1.5;
+}
