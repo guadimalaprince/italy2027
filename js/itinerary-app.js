@@ -46,6 +46,13 @@
 
   var STAY_TAG = { confirmed: "✅ 已確認", suggested: "💡 建議（尚未預訂）", hut: "🛖 山屋（需預約）" };
 
+  var E = window.TripEdit;
+  function redraw() {
+    container.innerHTML = "";
+    render();
+    fillPhotos();
+  }
+
   function render() {
     var lastPhase = null;
     DAYS.forEach(function (d) {
@@ -60,21 +67,39 @@
       head.appendChild(el("span", "day-num", "Day " + d.day));
       if (d.date) head.appendChild(el("span", "day-date", esc(d.date)));
       if (d.day === tripDay) head.appendChild(el("span", "today-chip", "今天"));
-      head.appendChild(el("span", "day-title", esc(d.title)));
+      var titleEl = el("span", "day-title");
+      head.appendChild(titleEl);
+      E.bind(titleEl, "d" + d.day + ".title", d.title, esc, { label: "當日標題", oneline: true });
       card.appendChild(head);
 
       // 交通
       if (d.transport && d.transport.length) {
         var ts = el("div", "day-section");
         ts.appendChild(el("h4", null, "🚏 交通"));
-        d.transport.forEach(function (t) {
+        d.transport.forEach(function (t, ti) {
+          var kb = "d" + d.day + ".tr[" + ti + "]";
           var leg = el("div", "leg");
           leg.appendChild(el("span", "icon", t.icon || "🚌"));
           var body = el("div", "body");
-          var line = '<span class="route">' + rich(t.route) + '</span>' +
-                     (t.time ? '<span class="time">' + esc(t.time) + '</span>' : "");
-          if (t.gm) line += '<a class="gmap" target="_blank" rel="noopener" href="' + gmapLink(t.gm) + '">📍 路線</a>';
-          body.innerHTML = line + (t.note ? '<div class="note">' + rich(t.note) + "</div>" : "");
+
+          var routeEl = el("span", "route");
+          body.appendChild(routeEl);
+          E.bind(routeEl, kb + ".route", t.route, rich, { label: "路線", oneline: true });
+
+          var timeEl = el("span", "time");
+          body.appendChild(timeEl);
+          E.bind(timeEl, kb + ".time", t.time || "", esc, { label: "時間", oneline: true });
+
+          if (t.gm) {
+            var gl = el("a", "gmap", "📍 路線");
+            gl.href = gmapLink(t.gm); gl.target = "_blank"; gl.rel = "noopener";
+            body.appendChild(gl);
+          }
+
+          var noteEl = el("div", "note");
+          body.appendChild(noteEl);
+          E.bind(noteEl, kb + ".note", t.note || "", rich, { label: "交通備註" });
+
           leg.appendChild(body);
           ts.appendChild(leg);
         });
@@ -86,7 +111,11 @@
         var ps = el("div", "day-section");
         ps.appendChild(el("h4", null, "🗓 行程"));
         var ul = el("ul", "plan");
-        d.plan.forEach(function (p) { ul.appendChild(el("li", null, rich(p))); });
+        d.plan.forEach(function (p, pi) {
+          var li = el("li");
+          ul.appendChild(li);
+          E.bind(li, "d" + d.day + ".plan[" + pi + "]", p, rich, { label: "行程第 " + (pi + 1) + " 條" });
+        });
         ps.appendChild(ul);
         card.appendChild(ps);
       }
@@ -96,18 +125,38 @@
         var ss = el("div", "day-section");
         ss.appendChild(el("h4", null, "🏨 住宿：" + esc(d.stay.city)));
         var box = el("div", "stay " + d.stay.status);
-        box.innerHTML = '<span class="tag">' + STAY_TAG[d.stay.status] + "</span>" + esc(d.stay.name) +
-                        (d.stay.note ? '<span class="note">' + rich(d.stay.note) + "</span>" : "");
+        box.appendChild(el("span", "tag", STAY_TAG[d.stay.status]));
+
+        var nameEl = el("span", "stay-name");
+        box.appendChild(nameEl);
+        E.bind(nameEl, "d" + d.day + ".stay.name", d.stay.name, esc, { label: "住宿名稱", oneline: true });
+
+        var stayNoteEl = el("span", "note");
+        box.appendChild(stayNoteEl);
+        E.bind(stayNoteEl, "d" + d.day + ".stay.note", d.stay.note || "", rich, { label: "住宿備註" });
         // 已訂房的訂單明細
         if (d.stay.booking) {
           var b = d.stay.booking;
           var who = [b.people ? b.people + " 人" : "", b.nights ? b.nights + " 晚" : ""]
                       .filter(Boolean).join("・");
           var bk = el("div", "booking");
-          var rows =
-            '<div class="bk-row"><span class="bk-k">房型</span><span class="bk-v">' + esc(b.room) +
-              (who ? '　<span class="bk-who">' + who + "</span>" : "") + "</div>" +
-            '<div class="bk-row"><span class="bk-k">方案</span><span class="bk-v">' + esc(b.board) + "</span></div>";
+          var kbk = "d" + d.day + ".bk";
+
+          function bkRow(label, cls) {
+            var row = el("div", "bk-row");
+            row.appendChild(el("span", "bk-k", label));
+            var v = el("span", "bk-v" + (cls ? " " + cls : ""));
+            row.appendChild(v);
+            bk.appendChild(row);
+            return v;
+          }
+
+          E.bind(bkRow("房型"), kbk + ".room", b.room, function (v) {
+            return esc(v) + (who ? '　<span class="bk-who">' + who + "</span>" : "");
+          }, { label: "房型", oneline: true });
+
+          E.bind(bkRow("方案"), kbk + ".board", b.board || "", esc, { label: "方案／含餐" });
+
           // 有些訂房確認單上沒有金額（例如 Agoda 的那一張），這時就不要印出 €undefined
           if (typeof b.total === "number") {
             var perHead = b.people ? "（每人 €" + Math.round(b.total / b.people) + "）" : "";
@@ -116,17 +165,17 @@
             if (typeof b.paid === "number") {
               money += "　已付 €" + b.paid + '　<strong class="bk-due">現場待付 €' + (b.total - b.paid) + "</strong>";
             }
-            rows += '<div class="bk-row"><span class="bk-k">費用</span><span class="bk-v">' + money + "</span></div>";
+            bkRow("費用").innerHTML = money;
           }
           // 房費以外、一定要在現場付的錢（例如點數兌換仍須自付的城市稅）
           if (b.onsite) {
-            rows += '<div class="bk-row"><span class="bk-k">現場付</span><span class="bk-v"><strong class="bk-due">' +
-              rich(b.onsite) + "</strong></span></div>";
+            E.bind(bkRow("現場付"), kbk + ".onsite", b.onsite,
+              function (v) { return '<strong class="bk-due">' + rich(v) + "</strong>"; },
+              { label: "現場要付的錢" });
           }
           if (b.ref) {
-            rows += '<div class="bk-row"><span class="bk-k">訂房編號</span><span class="bk-v">' + esc(b.ref) + "</span></div>";
+            E.bind(bkRow("訂房編號"), kbk + ".ref", b.ref, esc, { label: "訂房編號", oneline: true });
           }
-          bk.innerHTML = rows;
           box.appendChild(bk);
         }
         ss.appendChild(box);
@@ -138,7 +187,12 @@
         var ws = el("div", "day-section");
         var wb = el("div", "warn-box");
         var wul = el("ul");
-        d.warn.forEach(function (w) { wul.appendChild(el("li", null, "⚠️ " + rich(w))); });
+        d.warn.forEach(function (w, wi) {
+          var li = el("li");
+          wul.appendChild(li);
+          E.bind(li, "d" + d.day + ".warn[" + wi + "]", w,
+            function (v) { return "⚠️ " + rich(v); }, { label: "注意事項第 " + (wi + 1) + " 條" });
+        });
         wb.appendChild(wul);
         ws.appendChild(wb);
         card.appendChild(ws);
@@ -187,6 +241,8 @@
       container.appendChild(card);
     });
   }
+
+  E.mountBar(container.parentNode, redraw);
 
   function fillPhotos() {
     var slots = document.querySelectorAll(".ph[data-wiki]");

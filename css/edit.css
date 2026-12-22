@@ -1,0 +1,177 @@
+/* 就地編輯層的樣式（行程／待辦／三餐共用） */
+
+/* ---------- 鉛筆 ---------- */
+.ed-pen {
+  margin-left: .35em;
+  padding: 0 .15em;
+  border: 0;
+  background: none;
+  font-size: .82em;
+  line-height: 1;
+  cursor: pointer;
+  opacity: .28;
+  vertical-align: baseline;
+  transition: opacity .12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.ed-pen:hover,
+.ed-pen:focus-visible { opacity: 1; }
+/* 滑鼠在整行上時才淡淡浮現，不要讓滿頁都是鉛筆 */
+li:hover > .ed-pen,
+.note:hover > .ed-pen,
+.route:hover > .ed-pen,
+.bk-v:hover > .ed-pen,
+.stay-name:hover > .ed-pen,
+.ti-title:hover > .ed-pen,
+.ti-note:hover > .ed-pen,
+.mk-t:hover > .ed-pen,
+.day-title:hover > .ed-pen { opacity: .6; }
+
+/* 觸控裝置沒有 hover，直接常駐顯示 */
+@media (hover: none) {
+  .ed-pen { opacity: .5; font-size: .95em; padding: .1em .25em; }
+}
+
+/* 被改過的欄位留一條淡淡的左邊線 */
+.is-edited {
+  border-left: 2px solid #e0a400;
+  padding-left: .5em;
+}
+
+/* ---------- 編輯框 ---------- */
+.ed-box {
+  display: block;
+  margin: .3em 0;
+  padding: .55em .6em .5em;
+  border: 1px solid #c9ced6;
+  border-radius: 8px;
+  background: #fbfcfd;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .06);
+}
+.ed-label {
+  font-size: .72rem;
+  font-weight: 700;
+  color: #5a636e;
+  margin-bottom: .3em;
+  letter-spacing: .02em;
+}
+.ed-ta,
+.ed-input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: .5em .55em;
+  border: 1px solid #b9c0c9;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+  font-size: .88rem;
+  line-height: 1.6;
+  color: #1d2126;
+  resize: vertical;
+}
+.ed-ta:focus,
+.ed-input:focus {
+  outline: none;
+  border-color: #3f7fd0;
+  box-shadow: 0 0 0 2px rgba(63, 127, 208, .18);
+}
+.ed-hint {
+  margin: .4em 0 .1em;
+  font-size: .7rem;
+  line-height: 1.5;
+  color: #78818c;
+}
+.ed-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4em;
+  margin-top: .5em;
+}
+.ed-btn {
+  padding: .35em .85em;
+  border: 1px solid #b9c0c9;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+  font-size: .8rem;
+  color: #2b3138;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.ed-btn:hover { background: #eef1f5; }
+.ed-save {
+  border-color: #2e7d6b;
+  background: #2e7d6b;
+  color: #fff;
+  font-weight: 700;
+}
+.ed-save:hover { background: #276b5b; }
+.ed-revert { color: #a1341f; border-color: #d9b4ab; }
+.ed-revert:hover { background: #fbeeea; }
+
+/* ---------- 刪除鈕 ---------- */
+.ed-del {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  margin-left: .35em;
+  padding: .2em .4em;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font-size: .9em;
+  line-height: 1;
+  cursor: pointer;
+  opacity: .3;
+  transition: opacity .12s ease, background .12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.ed-del:hover,
+.ed-del:focus-visible { opacity: 1; background: #fbeeea; }
+@media (hover: none) { .ed-del { opacity: .55; } }
+
+/* 已刪除、等待復原的那一列 */
+.is-removed {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  padding: .5em .7em;
+  margin: .35em 0;
+  border: 1px dashed #c9ced6;
+  border-radius: 8px;
+  background: #f6f7f9;
+  color: #6d7681;
+  font-size: .82rem;
+}
+.is-removed .ed-btn { font-size: .75rem; padding: .25em .7em; }
+.is-removed-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-decoration: line-through;
+}
+
+/* ---------- 頁首狀態列 ---------- */
+.ed-bar { display: none; }
+.ed-bar.is-on {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5em;
+  margin: .5em 0 .2em;
+  padding: .45em .7em;
+  border: 1px solid #e3cf9a;
+  border-radius: 8px;
+  background: #fdf7e6;
+  font-size: .78rem;
+  color: #6b5620;
+}
+.ed-bar-txt { flex: 1 1 14em; min-width: 0; }
+
+@media (max-width: 420px) {
+  .ed-box { padding: .5em .45em; }
+  .ed-btn { padding: .4em .8em; }
+  .is-edited { padding-left: .4em; }
+}

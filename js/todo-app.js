@@ -90,6 +90,17 @@
     });
 
     list.forEach(function (it) {
+      // 已刪除的項目收成一條可復原的細列，不直接消失——免得誤刪救不回來
+      if (E.isDeleted("t." + it.id)) {
+        var rm = el("div", "is-removed");
+        rm.appendChild(el("span", "is-removed-name", esc(E.get("t." + it.id + ".title", it.title))));
+        var undo = el("button", "ed-btn", "復原");
+        undo.type = "button";
+        undo.addEventListener("click", function () { E.undelete("t." + it.id); renderBook(); renderProgress(); });
+        rm.appendChild(undo);
+        box.appendChild(rm);
+        return;
+      }
       var r = checkRow(it.id, "todo-item");
       var body = el("label", "ti-body");
       body.setAttribute("for", "cb-" + it.id);
@@ -113,8 +124,17 @@
       head.appendChild(chip);
       body.appendChild(head);
 
-      body.appendChild(el("div", "ti-title", esc(it.title) + (it.who ? ' <span class="ti-who">' + esc(it.who) + "</span>" : "")));
-      if (it.note) body.appendChild(el("div", "ti-note", rich(it.note)));
+      var tEl = el("div", "ti-title");
+      body.appendChild(tEl);
+      E.bind(tEl, "t." + it.id + ".title", it.title, function (v) {
+        return esc(v) + (it.who ? ' <span class="ti-who">' + esc(it.who) + "</span>" : "");
+      }, { label: "待辦標題", oneline: true });
+
+      // 原本沒有說明的項目也給一個空欄位，這樣要補筆記時有地方可以點
+      var nEl = el("div", "ti-note");
+      body.appendChild(nEl);
+      E.bind(nEl, "t." + it.id + ".note", it.note || "", rich, { label: "待辦說明" });
+
       r.row.appendChild(body);
 
       if (it.url) {
@@ -123,6 +143,9 @@
         a.setAttribute("aria-label", "開啟 " + it.title + " 官網");
         r.row.appendChild(a);
       }
+      r.row.appendChild(E.delButton("t." + it.id, r.row, it.title, function () {
+        renderBook(); renderProgress();
+      }));
       box.appendChild(r.row);
     });
   }
@@ -149,7 +172,11 @@
       head.appendChild(el("span", "st-city", esc(d.stay.city)));
       body.appendChild(head);
 
-      if (!isSame) body.appendChild(el("div", "ti-title", esc(d.stay.name)));
+      if (!isSame) {
+        var snEl = el("div", "ti-title");
+        body.appendChild(snEl);
+        E.bind(snEl, "d" + d.day + ".stay.name", d.stay.name, esc, { label: "住宿名稱", oneline: true });
+      }
 
       var b = d.stay.booking;
       if (b && typeof b.total === "number") {
@@ -165,7 +192,9 @@
           (b.onsite ? '　<strong class="bk-due">現場付 ' + rich(b.onsite) + "</strong>" : "") +
           (b.ref ? "　" + esc(b.ref) : "")));
       } else if (d.stay.note) {
-        body.appendChild(el("div", "ti-note", rich(d.stay.note)));
+        var snoteEl = el("div", "ti-note");
+        body.appendChild(snoteEl);
+        E.bind(snoteEl, "d" + d.day + ".stay.note", d.stay.note, rich, { label: "住宿備註" });
       }
       r.row.appendChild(body);
       box.appendChild(r.row);
@@ -203,8 +232,15 @@
       head.appendChild(el("span", "lc-leg", lg.mode + " " + esc(lg.leg)));
       head.appendChild(el("span", "lc-risk " + lg.risk, "罷工風險 " + RISK[lg.risk]));
       card.appendChild(head);
-      card.appendChild(el("div", "lc-plan", "<b>主方案</b>　" + rich(lg.plan)));
-      card.appendChild(el("div", "lc-fb", "<b>備案</b>　" + rich(lg.fallback)));
+      var planEl = el("div", "lc-plan");
+      card.appendChild(planEl);
+      E.bind(planEl, "lg." + lg.id + ".plan", lg.plan,
+        function (v) { return "<b>主方案</b>　" + rich(v); }, { label: "主方案" });
+
+      var fbEl = el("div", "lc-fb");
+      card.appendChild(fbEl);
+      E.bind(fbEl, "lg." + lg.id + ".fallback", lg.fallback,
+        function (v) { return "<b>備案</b>　" + rich(v); }, { label: "備案" });
       box.appendChild(card);
     });
   }
@@ -223,14 +259,20 @@
 
   // ---------- 進度 ----------
   function renderProgress() {
-    var bd = MUST_BOOK.filter(function (i) { return done[i.id]; }).length;
-    document.getElementById("book-progress").textContent = bd + " / " + MUST_BOOK.length;
+    var live = MUST_BOOK.filter(function (i) { return !E.isDeleted("t." + i.id); });
+    var bd = live.filter(function (i) { return done[i.id]; }).length;
+    document.getElementById("book-progress").textContent = bd + " / " + live.length;
     var stays = DAYS.filter(function (d) { return d.stay && d.stay.status !== "none"; });
     var sd = stays.filter(function (d) { return done["stay-" + d.day]; }).length;
     document.getElementById("stay-progress").textContent = sd + " / " + stays.length;
   }
 
   // ---------- boot ----------
+  var E = window.TripEdit;
+  E.mountBar(document.getElementById("countdown").parentNode, function () {
+    renderBook(); renderStay(); renderMove(); renderProgress();
+  });
+
   renderCountdown();
   renderBook();
   renderStay();

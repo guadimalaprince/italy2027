@@ -64,15 +64,17 @@
   }
 
   // ---------- 每日卡片 ----------
-  function mealRow(icon, name, m) {
-    if (!m) return "";
+  function mealRow(parent, icon, name, m, key, label) {
+    if (!m) return;
     var k = kindOf(m.k);
-    return '<div class="mrow">' +
-      '<span class="mrow-ic">' + icon + "</span>" +
-      '<span class="mrow-nm">' + esc(name) + "</span>" +
-      '<span class="mrow-tag ' + k.cls + '">' + esc(k.label) + "</span>" +
-      '<span class="mrow-tx">' + rich(m.t) + "</span>" +
-      "</div>";
+    var row = el("div", "mrow");
+    row.appendChild(el("span", "mrow-ic", icon));
+    row.appendChild(el("span", "mrow-nm", esc(name)));
+    row.appendChild(el("span", "mrow-tag " + k.cls, esc(k.label)));
+    var tx = el("span", "mrow-tx");
+    row.appendChild(tx);
+    parent.appendChild(row);
+    E.bind(tx, key, m.t || "", rich, { label: label });
   }
 
   function renderDays() {
@@ -87,23 +89,34 @@
       if (!d.booked) head += '<span class="mday-unbooked">住宿未訂</span>';
       head += "</div>";
 
-      var stayLine = '<div class="mday-stay">🏨 ' + esc(d.stay) + "</div>";
+      card.innerHTML = head;
+      var km = "m." + d.date;
 
-      var meals = '<div class="mday-meals">' +
-        mealRow("🌅", "早餐", d.bf) +
-        mealRow("☀️", "午餐", d.ln) +
-        mealRow("🌙", "晚餐", d.dn) +
-        "</div>";
+      var stayLine = el("div", "mday-stay");
+      card.appendChild(stayLine);
+      E.bind(stayLine, km + ".stay", d.stay,
+        function (v) { return "🏨 " + esc(v); }, { label: "住宿", oneline: true });
 
-      var extra = "";
+      var meals = el("div", "mday-meals");
+      card.appendChild(meals);
+      mealRow(meals, "🌅", "早餐", d.bf, km + ".bf", "早餐");
+      mealRow(meals, "☀️", "午餐", d.ln, km + ".ln", "午餐");
+      mealRow(meals, "🌙", "晚餐", d.dn, km + ".dn", "晚餐");
+
       if (d.shop && d.shop.t) {
-        extra += '<div class="mshop lvl-' + esc(d.shop.lvl) + '">' +
-          '<span class="mshop-h">' + (d.shop.lvl === "must" ? "🛒 一定要買" : "🛒 建議採買") + "</span>" +
-          '<span class="mshop-t">' + rich(d.shop.t) + "</span></div>";
+        var shop = el("div", "mshop lvl-" + esc(d.shop.lvl));
+        shop.appendChild(el("span", "mshop-h", d.shop.lvl === "must" ? "🛒 一定要買" : "🛒 建議採買"));
+        var shopT = el("span", "mshop-t");
+        shop.appendChild(shopT);
+        card.appendChild(shop);
+        E.bind(shopT, km + ".shop", d.shop.t, rich, { label: "採買說明" });
       }
-      if (d.note) extra += '<div class="mnote">' + rich(d.note) + "</div>";
 
-      card.innerHTML = head + stayLine + meals + extra;
+      // 原本沒有備註的日子也留一個空欄位，方便補記
+      var noteEl = el("div", "mnote");
+      card.appendChild(noteEl);
+      E.bind(noteEl, km + ".note", d.note || "", rich, { label: "當日備註" });
+
       wrap.appendChild(card);
     });
   }
@@ -114,14 +127,32 @@
     if (!wrap) return;
     SHOP_PLAN.forEach(function (s) {
       var row = el("div", "sp-row lvl-" + s.lvl);
-      row.innerHTML =
-        '<div class="sp-when">' + esc(s.when) +
-        (s.lvl === "must" ? '<span class="sp-must">必買</span>' : "") + "</div>" +
-        '<div class="sp-what">' + rich(s.what) + "</div>" +
-        '<div class="sp-where">' + rich(s.where) + "</div>";
+      row.innerHTML = '<div class="sp-when">' + esc(s.when) +
+        (s.lvl === "must" ? '<span class="sp-must">必買</span>' : "") + "</div>";
+      var ks = "sp." + (s.id || s.when);
+
+      var whatEl = el("div", "sp-what");
+      row.appendChild(whatEl);
+      E.bind(whatEl, ks + ".what", s.what, rich, { label: "買什麼" });
+
+      var whereEl = el("div", "sp-where");
+      row.appendChild(whereEl);
+      E.bind(whereEl, ks + ".where", s.where, rich, { label: "去哪買" });
+
       wrap.appendChild(row);
     });
   }
+
+  var E = window.TripEdit;
+  function redraw() {
+    document.getElementById("meal-days").innerHTML = "";
+    document.getElementById("shop-plan").innerHTML = "";
+    renderDays();
+    renderShopPlan();
+  }
+
+  var sumBox = document.getElementById("meal-summary");
+  if (sumBox) E.mountBar(sumBox.parentNode, redraw);
 
   renderSummary();
   renderDays();
