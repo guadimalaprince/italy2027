@@ -283,7 +283,7 @@ var DAYS = [
 { day: 17, date: "6/19 週六", phase: "🏔 西多洛米蒂", title: "移動日：順道 Val di Funes → 進駐 Ortisei", areas: ["Val di Funes", "Val Gardena"],
   transport: [
     { icon: "🚌", route: "Bressanone → 聖瑪達肋納（Val di Funes，330/331 號巴士）", time: "約 40 分", gm: ["Bressanone", "Santa Maddalena, Funes"], note: "<b>⭐ 改住 Bressanone 之後，今天一早就從這裡直接出發</b>——原本要先搭 1.5 小時火車從 Dobbiaco 過來，那段昨天傍晚已經走掉了。\n<b>大行李留在旅館，不必用車站寄物櫃。</b>\n南提洛巴士，<b>Guest Pass 可用</b>。" },
-    { icon: "🚌", route: "Bressanone → Ponte Gardena → Ortisei（350 號巴士）", time: "約 1.5 小時", gm: ["Bressanone", "Ortisei"], note: "下午回 Bressanone 取行李後搭這班進 Val Gardena。南提洛巴士，<b>Guest Pass 可用</b>。" }
+    { icon: "🚌", route: "Bressanone → Ortisei（<b>360 號直達</b>）", time: "59 分鐘", gm: ["Bressanone", "Ortisei"], note: "下午回 Bressanone 取行李後搭這班進 Val Gardena。\n<b>✅ 查過 2027 班表：360 是直達線，不必在 Ponte Gardena 轉車——比原本寫的 1.5 小時快了半小時。</b>\n<b>Bressanone 車站每小時 56 分發車</b>（7:56／8:56／9:56／10:56…），約 55–59 分到 Ortisei。南提洛巴士，<b>Guest Pass 可用</b>。" }
   ],
   plan: ["<b>⭐ 今天的優勢：人已經在 Bressanone、行李也放在旅館，不必跑火車、也不必用寄物櫃。</b>",
     "早上退房、行李寄旅館 → 搭 330/331 進 Val di Funes",
@@ -326,10 +326,10 @@ var DAYS = [
 
 { day: 21, date: "6/23 週三", phase: "🇩🇪 慕尼黑", title: "Ortisei → 慕尼黑", areas: ["慕尼黑"],
   transport: [
-    { icon: "🚌", route: "Ortisei <b>09:01</b> →（350）→ Ponte Gardena <b>09:29</b> →（100 線區間車 09:48）→ <b>Bressanone 10:03</b>", time: "共約 1 小時，08:45 離開公寓", note: "<b>🎯 實際班表已出（南提洛 2027 版，效期 13.12.2026–11.12.2027）。這是唯一接得上的走法：</b>\n<b>08:45 離開公寓 → 09:01 Ortisei（Piazza S. Antonio）搭 350 → 09:29 Ponte Gardena 車站 → 09:48 區間車（100 線）→ 10:03 Bressanone → 11:04 上車</b>。<b>緩衝 61 分鐘。</b>\n\n<b>🔴 09:01 是最後一班來得及的巴士，而且差距很大。</b>下一班 10:01 到 Ponte Gardena 是 10:29，但北上火車 10:18 已經開走、下一班要等 11:18（11:33 才到 Bressanone）——<b>整整晚半小時，趕不上</b>。\n\n<b>✅ 但 09:01 這班本身有內建備援：</b>萬一巴士誤點、錯過 09:48 的火車，<b>還有 10:18 那班 → 10:33 到 Bressanone，仍有 31 分鐘</b>。所以 09:01 是安全的。\n\n<b>⚠️ 不要看到 8:24／9:24／10:24 這些班次就以為有</b>——那些標記「1」，是 <b>12/27–3/29 冬季限定</b>，六月不開。六月的 350 就是<b>每小時一班、整點過 01 分</b>（6:03 平日／6:26／7:01／8:01／9:01／10:01／11:01）。\n\n<b>💳 巴士與 Ponte Gardena→Bressanone 的區間車都在 Mobilcard／Guest Pass 範圍內</b>（Ortisei 公寓附的那張），只有 11:04 那班跨國車是另外買的票。", gm: ["Ortisei", "Bressanone"] },
+    { icon: "🚌", route: "Ortisei <b>09:31</b> →（<b>360 號直達</b>）→ <b>Bressanone 車站 10:32</b>", time: "61 分鐘，09:10 離開公寓", note: "<b>🎯 照 2027 官方班表（效期 13.12.2026–11.12.2027）。360 是 Val Gardena → Ponte Gardena → Bressanone 的直達線，不必轉車。</b>\n<b>09:10 離開公寓 → 09:31 Ortisei（Piazza S. Antonio）→ 10:01 Ponte Gardena → <b>10:32 Bressanone 車站</b> → 11:04 上車。緩衝 32 分鐘。</b>\n\n<b>360 去程每小時一班、整點過 31 分</b>：6:31（平日）／7:31／8:31／<b>9:31</b>／10:31…全程 61 分鐘。<b>🔴 10:31 那班 11:32 才到，趕不上。所以 9:31 是最後一班。</b>\n\n<b>✅ 這班有一個很好的退路：360 在 10:01 會停 Ponte Gardena 車站。</b>萬一巴士誤點，<b>在那裡改搭 10:18 的北上火車，10:33 到 Bressanone，仍有 31 分鐘</b>。也就是說只要巴士沒有晚超過 17 分鐘都還救得回來。\n\n<b>💡 想更保險就搭 8:31 那班</b>（9:32 到，緩衝 92 分鐘），代價是早一小時起床。\n\n<b>⚠️ 別跟 350 搞混</b>：350 是到波爾扎諾方向的，要在 Ponte Gardena 轉火車；而且它 8:24／9:24／10:24 那些班次標記「1」＝<b>12/27–3/29 冬季限定，六月不開</b>。\n\n<b>💳 360 在 Mobilcard／Guest Pass 範圍內</b>（Ortisei 公寓附的那張），只有 11:04 那班跨國車是另外買的票。", gm: ["Ortisei", "Bressanone"] },
     { icon: "🚄", route: "<b>Bressanone 11:04 → 慕尼黑中央車站 14:27</b>（經布倫納）", time: "3 小時 23 分", gm: ["Bressanone", "München Hbf"], note: "<b>ÖBB Sparschiene Komfort（SEMI-FLEX）€106.20 三人總額（每人 €35.40），含免費訂位。</b>\n<b>🔴 這種票綁定這一班車</b>——票面寫明「Valid Wed, 23 Jun. 11:04–14:27」。<b>沒趕上就是全額損失</b>，所以巴士那段一定要抓足緩衝。\n<b>🗓 免費取消至 2027/6/8；6/8–6/22 取消只退 €53.10</b>（約一半）；6/22 之後不退。\n<b>✅ 14:27 到其實比原訂的更好</b>：住宿離中央車站只有 250 公尺，下午還有完整的半天逛瑪麗恩廣場與英式花園。" }
   ],
-  plan: ["<b>⏰ 08:45 離開公寓 → 09:01 巴士 → 10:03 到 Bressanone → 11:04 發車 → 14:27 慕尼黑。</b>09:01 是最後一班來得及的巴士，詳見交通欄",
+  plan: ["<b>⏰ 09:10 離開公寓 → 09:31 搭 360 直達 → 10:32 到 Bressanone 車站 → 11:04 發車 → 14:27 慕尼黑。</b>09:31 是最後一班來得及的，詳見交通欄",
     "中午前後抵達：瑪麗恩廣場（看整點音樂鐘）、聖母教堂魔鬼腳印", "穀物市場吃白香腸配椒鹽捲餅",
     "傍晚英式花園：先到衝浪橋看 Eisbach 駐波（2026/5 才重新開放，限有經驗者）",
     "<b>想漂流的話往下游走</b>——這一段是慕尼黑人夏天的消暑方式。<b>🔴 但市規定河道禁止游泳、出事自負：水溫盛夏僅 14–17°C，水流強、有暗樁與橋墩，每年都有意外。要下水先在岸邊看二十分鐘別人從哪下、從哪上</b>",
