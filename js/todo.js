@@ -8,8 +8,8 @@ var TRIP_DEPART = "2027-06-02";
 
 /* ---------- 必訂項目 ---------- */
 var MUST_BOOK = [
-  { id: "bk-trains-de", cat: "火車", title: "Ortisei → 慕尼黑 EC 車票（6/23）", opens: "2026-12-23",
-    note: "ÖBB Sparschiene 早鳥票約出發前 180 天開賣，€29 起；晚訂會貴 3–4 倍。這是回程前最後一段，訂有座位的班次。",
+  { id: "bk-trains-de", cat: "火車", title: "🚄 6/23 Bressanone 11:04 → 慕尼黑 14:27（準備下訂）", opens: null, prio: 15,
+    note: "<b>已選定班次：Bressanone 11:04 → München Hbf 14:27，3 小時 23 分。</b>ÖBB Sparschiene Komfort（SEMI-FLEX）<b>€106.20</b>，含免費訂位。\n\n<b>🔴 下訂前要確認一件事：€106.20 是三人總額還是每人？</b>若是每人就是 €318.60。\n\n<b>⏰ 當天幾點離開 Ortisei：目標是 10:45 前站在 Bressanone 車站。</b>\n<b>⚠️ 350 號巴士是「Bolzano – Ponte Gardena – Val Gardena」線，不直接到 Bressanone</b>，要在 Ponte Gardena 轉北上區間車（約 20 分，經 Chiusa）；另有來源說有直達巴士約 59 分，<b>但班次大約兩小時一班</b>。\n<b>→ 出發時間由巴士班表決定，不是由火車倒推。</b>出發前用 suedtirolmobil.info 查當天「Ortisei → Bressanone」，挑能在 10:45 前到的那一班。<b>粗抓約 09:00 離開公寓。</b>\n<b>✅ 附帶好處：09:00 出門剛好在 Ortisei 的 09:30 退房時間內</b>，鑰匙可以正常交接——比原本「08:00 前就要走」好處理。\n\n<b>🔴 這種票綁定這一班車</b>（票面寫「Valid Wed, 23 Jun. 11:04–14:27」），<b>沒趕上就是全額損失</b>，所以巴士那段要抓足緩衝，寧可早一班。\n<b>🗓 免費取消至 2027/6/8；6/8–6/22 只退 €53.10；6/22 之後不退。</b>",
     url: "https://www.oebb.at/" },
 
   { id: "bk-huts-other", cat: "山屋", title: "確認 Fanes／Lagazuoi 尾款與抵達方式", opens: "2027-01-15",
