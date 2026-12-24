@@ -37,7 +37,7 @@ var MUST_BOOK = [
     url: "https://www.agoda.com/" },
 
   { id: "bk-hotels-city", cat: "住宿", title: "城市住宿：巴黎／佛羅倫斯／波爾扎諾", opens: null,
-    note: "<b>已訂：巴黎（Hôtel Le Clément，6 區，€266.75）、羅馬（Comfort Hotel Bolivar）、拿坡里（Dimora Neapolis Deluxe，官網直訂約 €108）、慕尼黑（Downtown Vi Vadi）。</b>\n<b>⚠️ 城市段現在只剩佛羅倫斯完全沒著落</b>（波爾扎諾 6/9 已選定 Stay Cooper 但還沒下訂）。\n<b>📊 全程 21 晚目前：16 晚已訂或已保留，剩 5 晚未訂</b>——佛羅倫斯 2 晚（6/7–6/8）、波爾扎諾 1 晚（6/9）、米蘇里納 2 晚（6/15–6/16）。\n\n<b>🎯 波爾扎諾（6/9）已選定：Stay Cooper，走官網直訂</b> → my.stay-cooper.com／search\n\n<b>✅ Ortisei（6/19–6/23，4 晚）已保留：Apartments Salares／Garni Rumanc</b>（St. Sneton 53，Family Moroder）。\n<b>總額確認 €856</b>（房費 €720 ＋ 城市稅 €36 ＋ 清潔費 €100），每人每晚約 €71。<b>要匯 €300 訂金</b>——見「Ortisei 公寓已保留」那一條。\n<b>同一條街的 Residence Villa Stella 同期要 €1,694，這間只要一半。</b>含廚房、洗碗機、洗衣機、免費泳池與博物館，以及 Mobilitycard／Guest Pass。走到 Seceda 纜車與鎮中心 3–5 分鐘。\n\n<b>佛羅倫斯（6/7–6/9，2 晚）還沒有口袋名單——現在是唯一完全沒著落的一段。</b>\n⚠️ <b>三人房稀少</b>——多數歐洲旅館最多雙人房，triple 房型數量少、很早被訂走。",
+    note: "<b>已訂：巴黎（Hôtel Le Clément，6 區，€266.75）、羅馬（Comfort Hotel Bolivar）、拿坡里（Dimora Neapolis Deluxe，官網直訂約 €108）、慕尼黑（Downtown Vi Vadi）。</b>\n<b>⚠️ 城市段現在只剩佛羅倫斯完全沒著落</b>（波爾扎諾 6/9 已選定 Stay Cooper 但還沒下訂）。\n<b>📊 全程 21 晚目前：16 晚已訂或已保留，剩 5 晚未訂</b>——<b>Chianti 酒莊 1 晚（6/7）</b>、佛羅倫斯 1 晚（6/8）、波爾扎諾 1 晚（6/9）、米蘇里納 2 晚（6/15–6/16）。\n\n<b>🎯 波爾扎諾（6/9）已選定：Stay Cooper，走官網直訂</b> → my.stay-cooper.com／search\n\n<b>✅ Ortisei（6/19–6/23，4 晚）已保留：Apartments Salares／Garni Rumanc</b>（St. Sneton 53，Family Moroder）。\n<b>總額確認 €856</b>（房費 €720 ＋ 城市稅 €36 ＋ 清潔費 €100），每人每晚約 €71。<b>要匯 €300 訂金</b>——見「Ortisei 公寓已保留」那一條。\n<b>同一條街的 Residence Villa Stella 同期要 €1,694，這間只要一半。</b>含廚房、洗碗機、洗衣機、免費泳池與博物館，以及 Mobilitycard／Guest Pass。走到 Seceda 纜車與鎮中心 3–5 分鐘。\n\n<b>🍷 6/7 改住 Chianti 酒莊（agriturismo），佛羅倫斯只剩 6/8 一晚。</b>\n酒莊建議 <b>Panzano／Castellina／Radda in Chianti</b> 一帶，<b>要挑有供晚餐的</b>。佛羅倫斯那晚住 <b>SMN 車站與主教座堂之間</b>——下午在 SMN 附近還車，走路就到；6/9 一早去學院美術館、再回 SMN 搭車也最省時間。\n\n<b>佛羅倫斯與酒莊都還沒有口袋名單——這兩晚是城市段唯一完全沒著落的。</b>\n⚠️ <b>三人房稀少</b>——多數歐洲旅館最多雙人房，triple 房型數量少、很早被訂走。",
     url: "https://my.stay-cooper.com/search" },
 
   { id: "bk-notredame", cat: "門票", title: "聖母院免費時段預約（改為 6/3 中午 11:50 場）", opens: "2027-05-31", prio: 20,
@@ -68,6 +68,9 @@ var MUST_BOOK = [
     note: "<b>✅ Marco 已答應可以提前寄 Südtirol Guest Pass</b>（「We can send you the guest pass in advance」）。\n<b>⚠️ 但他說「還早，之後再聯絡安排」——所以這件事要你自己記得追，不要等他。</b>\n\n<b>拿得到的價值：Guest Pass 的效期就是住宿期間，Savoia 是 6/10–6/11，所以涵蓋 6/10 整天</b>——<b>早上的 Ritten 纜車 ＋ 窄軌電車 ＋ 下午 Bolzano→Dobbiaco 的火車全免費</b>，三個人省下一筆；6/11 去布萊耶斯湖的 442 巴士也在範圍內。<b>三個人要三張。</b>\n<b>🔴 備援沒了：已確認 Stay Cooper 不附 Guest Card。</b>所以 6/10 的票券只剩 Savoia 這一張，<b>這條追蹤變成唯一的免費路徑</b>。\n<b>💡 但不會卡死：</b>沒寄到就買 Mobilcard（<b>3 日 €32／成人，能一次包掉 6/9–6/11</b>，詳見「各城市交通票」那條）。<b>→ 追到了省錢，追不到就花錢，不影響行程。</b>\n\n<b>同一封信順便解決 6/11 清晨那兩件事（這兩件比 Guest Pass 更關鍵）：</b>\n① <b>退房時間是 07:00–10:00，但 6/11 要搭 06:00 的 442 首班車</b>——要安排前一晚結清、鑰匙怎麼還、能不能提早出門\n② <b>早餐外帶包</b>——早餐已含在房費裡，而且當天要走 5 小時、爬升 1,000 公尺，不能空腹\n③ 順便確認房間「2 beds」三個大人怎麼睡\n\n談不成 ① 的話就改搭 07:00 那班（之後每半小時一班），約 07:20 到湖邊，仍比日歸遊客早。",
     url: "" },
 
+  { id: "bk-car-tuscany", cat: "交通", title: "托斯卡尼租車（6/7 15:15 取 → 6/8 15:15 還，24 小時）", opens: null, prio: 33,
+    note: "<b>🚗 佛羅倫斯 SMN 車站附近取還車，租期剛好 24 小時。</b>6/7 15:15 取、6/8 15:15 前還，中間跑 Chianti 酒莊一晚＋比薩。\n\n<b>🔴 訂車要指定的三件事：</b>\n① <b>自排</b>——義大利租車預設手排，自排要特別選、也比較貴\n② <b>裝得下三人行李</b>——三個大行李箱要中型旅行車或小休旅，緊湊型掀背裝不下\n③ <b>取還都在 SMN 一帶</b>——還完車走路就到當晚住處\n\n<b>🪪 國際駕照（IDP）＋ 台灣駕照正本</b>，兩張都要帶，租車行會看。\n<b>⏱ 超時計費通常以小時起跳，超過一定時數就當第二天算</b>——所以 6/8 目標 14:45 還車，留 30 分鐘緩衝。\n<b>💡 車上不留任何東西。</b>Chianti 的觀景點停車場都是路邊無人看管。" },
+
   { id: "tk-rental-car", cat: "交通", title: "多洛米蒂要不要租車？結論：不租，但 6/19 之後可考慮", opens: null, prio: 35,
     note: "<b>❌ 結論：不租。</b>三個理由就夠了——\n① <b>租車救不了 Cadini 夕陽</b>：Tre Cime 收費道路多數來源寫 06:00–20:00，六月日落約 21:00，有車也進不去。所以才要住山屋（已訂）\n② <b>AV1 是 6/11–14 徒步點對點</b>：車停 Dobbiaco，四天後人在 40 公里外的 Falzarego／Cortina\n③ <b>Guest Pass 與 Mobilcard 會整個作廢</b>，而這兩張是住宿免費給的\n<b>💰 量級：全程租車約 €1,050–1,500，目前的大眾運輸方案三人合計約 €150–250。</b>（未實際詢價）\n\n<b>✅ 唯一還值得考慮的是 6/19–6/22 這段（約 €350–500）</b>：6/19 是全程最碎的移動日（火車＋三趟巴士）。<b>但 Alpe di Siusi 09:00–17:00 禁止自用車，Seceda 也是搭纜車</b>，加值沒有想像中大。\n<b>要租就要：國際駕照（IDP ＋ 台灣駕照）、自排車、裝得下三人行李的車型，並避開 ZTL 限行區。</b>",
     url: "https://auronzo.info/en/parking-tre-cime-di-lavaredo/" },
@@ -87,7 +90,7 @@ var MUST_BOOK = [
     url: "https://www.suedtirol.info/en/en/information/mobility/mobilcard" },
 
   { id: "bk-trains-it", cat: "火車", title: "義大利高鐵三段（6/5 拿坡里→羅馬、6/7 羅馬→佛羅倫斯、6/9 佛羅倫斯→波爾扎諾）", opens: "2027-02-05",
-    note: "Trenitalia／Italo 約出發前 4 個月開賣，Super Economy 早鳥票便宜非常多。兩家是不同公司，罷工時互為備案，可以刻意分開訂。",
+    note: "Trenitalia／Italo 約出發前 4 個月開賣，Super Economy 早鳥票便宜非常多。兩家是不同公司，罷工時互為備案，可以刻意分開訂。\n\n<b>⚠️ 6/7 那段改訂中午：13:00–13:30 之間發車</b>（原本寫 15:00／16:00）。下午要租車進 Chianti，15:15 取車、15:45 上路，才有 5 小時日照玩葡萄酒之路。羅馬→佛羅倫斯十幾到三十分鐘一班，不必非 13:28 那班。",
     url: "https://www.trenitalia.com/" },
 
   { id: "bk-uffizi", cat: "門票", title: "學院美術館 08:15 第一場（6/9，大衛像）", opens: "2027-03-09",
@@ -111,8 +114,8 @@ var MUST_BOOK = [
     note: "<b>6/6 是每月第一個週日（Domenica al Museo），競技場＋古羅馬廣場＋帕拉提諾山三點全部免費。</b>省下 3 × €18 = <b>€54</b>，萬神廟那天也免費（省約 €15–21）。\n\n<b>✅ 免費票開放的範圍＝標準票的範圍：一樓與二樓看台</b>＋古羅馬廣場＋帕拉提諾山。<b>二樓看台（標準參觀的最高處）有開</b>，可以從上面俯瞰整個競技場。\n<b>❌ 進不去：競技場地板、地下層（Hypogeum）、Belvedere 頂層。</b>這三個平日要另外買 Full Experience 票，<b>免費日一律關閉，而且當天不販售任何付費票</b>——沒有花錢換進場的選項。\n\n<b>⚠️ 現場排隊領票，先到先給、額滿為止，不是取號制。戰術：07:45 前到場。</b>\n<b>💡 古羅馬廣場在 Via dei Fori Imperiali 的售票口也發免費票</b>，通常比競技場正門短很多。<b>但領了票別拖到下午才進競技場</b>——它有人數上限，晚進可能已滿。\n<b>出發前幾天上 ticketing.colosseo.it 查一次有沒有開放免費時段預約</b>（各來源說法相反），有的話就不用排隊了。\n\n<b>━━ 如果只搶到 6/5 或 6/7 的票 ━━</b>\n<b>六月開放時間 08:30–19:15，最後入場 18:15</b>（古羅馬廣場與帕拉提諾山 09:00 開，同時間關）。\n<b>⭐ 真的要付錢的話，就買 Full Experience（約 €24）而不是標準票（€18）</b>——標準票的內容 6/6 本來就免費，多花 €54 等於沒換到東西；加 €6 才拿得到<b>地下層與競技場地板</b>，那正是免費日給不了的，網站裡那 6 個地下層解說點也才用得上。\n\n<b>方案 A：搶到 6/5（推薦）</b>——龐貝 08:30 進場、<b>13:00 前離開</b> → 高鐵約 15:00（不要訂 14:30，留 Circumvesuviana 誤點的緩衝）→ Termini 約 16:10 → 放行李 → <b>競技場 17:00 場次</b>。17:00 人潮已散、光線最好，6/7 梵蒂岡那天也不必動。代價只有龐貝少逛約 1 小時。\n\n<b>方案 B：搶到 6/7</b>——梵蒂岡 08:00–11:30 → <b>競技場 13:00 場次</b> → 15:30 出來 → Termini。<b>⚠️ 高鐵必須直接訂 17:00 以後</b>（佛羅倫斯約 18:40 到）。同一天連兩個大景點很累。\n\n<b>兩案共通：6/6 變成輕鬆的一天</b>——古羅馬廣場＋帕拉提諾山＋萬神廟當天照樣免費，納沃納、花田廣場、越台伯河區，晚上特拉維噴泉。",
     url: "https://colosseo.it/" },
 
-  { id: "bk-pisa", cat: "門票", title: "比薩斜塔登塔時段票（6/8）", opens: "2027-05-19",
-    note: "opapisa.it 約 20 天前開賣。不登塔就不用訂，現場買主教座堂＋洗禮堂聯票即可。",
+  { id: "bk-pisa", cat: "門票", title: "比薩斜塔：已確定不登塔，不用訂票（6/8）", opens: null,
+    note: "<b>✅ 已決定：6/8 比薩只看外觀，不登塔、不進教堂。</b>12:45–13:30 在奇蹟廣場 45 分鐘，拍完照就上路——<b>當天 15:15 前要回佛羅倫斯還車</b>，排登塔時段票守不住 24 小時租期。\n登塔要在 opapisa.it 訂時段票（約 20 天前開賣），<b>這次不需要</b>。",
     url: "https://www.opapisa.it/" },
 
   { id: "bk-pompeii", cat: "門票", title: "龐貝古城門票（6/5 週六）", opens: null,
@@ -148,9 +151,9 @@ var LEGS = [
     plan: "Frecciarossa／Italo，1 小時 10 分。",
     fallback: "Trenitalia 與 Italo 是不同公司，罷工常只影響一家——另一家照跑。\n義大利鐵路罷工有「保障班次」（treni garantiti）：平日 06:00–09:00 與 18:00–21:00 一定有車，把票改到這兩個時段。\n最後手段：Flixbus 拿坡里→羅馬約 3 小時。" },
 
-  { id: "lg-florence", date: "6/7 下午", leg: "羅馬 → 佛羅倫斯（高鐵）", mode: "🚄", risk: "med",
-    plan: "Termini → SMN，1 小時 32 分，建議訂 15:00 或 16:00。",
-    fallback: "同上：Italo ↔ Trenitalia 互為備案，或改到保障班次時段。Flixbus 約 3.5 小時。\n真的卡住就當晚住羅馬、隔天一早北上，把比薩那半天讓出來。" },
+  { id: "lg-florence", date: "6/7 中午", leg: "羅馬 → 佛羅倫斯（高鐵）→ 取車進 Chianti", mode: "🚄", risk: "med",
+    plan: "Termini → SMN，1 小時 32 分，<b>訂 13:00–13:30 之間</b>。15:00 到站、15:15 取車、15:45 上 SR222。",
+    fallback: "Italo ↔ Trenitalia 互為備案，或改到保障班次時段。Flixbus 約 3.5 小時。\n<b>⚠️ 這天誤點會直接吃掉 Chianti 的遊玩時間，不是吃掉睡眠。</b>晚 1 小時就砍掉 Greve 或 Montefioralle 其中一個，直接開去 Panzano 看日落。\n<b>取車時間跟著往後挪，隔天的 24 小時期限也跟著往後——這點反而有利。</b>" },
 
   { id: "lg-bolzano", date: "6/9 上午", leg: "佛羅倫斯 → 波爾扎諾", mode: "🚄", risk: "med",
     plan: "<b>10:30 前後出發</b>，直達或經 Bologna 轉 EC／RV，約 3.5 小時。<b>⚠️ Bologna→波爾扎諾那段班次稀疏，訂票時先確認接得上。</b>",

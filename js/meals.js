@@ -56,16 +56,16 @@ var MEALS = [
   shop: { lvl: "none" },
   note: "免費日競技場是走路行程，<b>水壺帶著</b>——羅馬街頭有很多免費飲水口（nasoni）。" },
 
-{ date: "6/7", dow: "一", city: "羅馬 → 佛羅倫斯", stay: "佛羅倫斯（尚未訂）", kitchen: false, booked: false,
+{ date: "6/7", dow: "一", city: "羅馬 → 托斯卡尼", stay: "Chianti 酒莊（尚未訂）", kitchen: false, booked: false,
   bf: { k: "incl", t: "✅ 住宿含早餐，<b>但梵蒂岡 08:00 早場要很早出門</b>——先確認早餐幾點開始，太晚就請旅館準備外帶" },
-  ln: { k: "out", t: "梵蒂岡周邊，或高鐵上" },
-  dn: { k: "out", t: "佛羅倫斯" },
+  ln: { k: "out", t: "<b>13:28 的高鐵上</b>——Termini 月台邊買 panini 帶上車。這天中午沒有坐下來吃飯的時間" },
+  dn: { k: "out", t: "🍷 <b>酒莊晚餐</b>——訂房時就要確認這家供不供晚餐。Chianti 村子之間都是山路，喝了酒不能開車出去吃" },
   shop: { lvl: "none" } },
 
-{ date: "6/8", dow: "二", city: "佛羅倫斯 ／ 比薩", stay: "佛羅倫斯（尚未訂）", kitchen: false, booked: false,
-  bf: { k: "out", t: "住宿未訂，<b>含早與否未定</b>" },
-  ln: { k: "out", t: "比薩" },
-  dn: { k: "out", t: "佛羅倫斯" },
+{ date: "6/8", dow: "二", city: "托斯卡尼 → 比薩 → 佛羅倫斯", stay: "佛羅倫斯（1 晚，尚未訂）", kitchen: false, booked: false,
+  bf: { k: "incl", t: "🍷 <b>酒莊早餐，這天最從容的一餐</b>——08:00 吃到 10:15 都還來得及，10:30 才要上路" },
+  ln: { k: "out", t: "<b>比薩奇蹟廣場周邊</b>，12:45–13:30 之間。只有 45 分鐘，買了邊走邊吃也行" },
+  dn: { k: "out", t: "🥩 <b>佛羅倫斯丁骨牛排（Bistecca alla Fiorentina）19:00</b>——上菜要 30–40 分鐘，<b>一定要訂位</b>，吃完 20:15 上米開朗基羅廣場看 20:54 的日落" },
   shop: { lvl: "none" },
   note: "訂佛羅倫斯住宿時<b>順便看含不含早餐</b>——市中心外食早餐不便宜。" },
 

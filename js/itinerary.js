@@ -87,25 +87,42 @@ var DAYS = [
   warn: ["<b>6/6 是每月第一個週日：競技場＋古羅馬廣場＋帕拉提諾山全部免費</b>（省 3 × €18 = €54），萬神廟也免費。但<b>不能預約、只能現場排隊</b>，排超過 2 小時是常態——<b>07:45 前到場</b>。另有來源說古羅馬廣場 Via dei Fori Imperiali 的售票口也發免費票、通常短很多，到現場先比哪邊人少",
     "<b>免費日關閉地下層、競技場地板與頂層</b>，而且<b>當天不販售 Full Experience 票</b>——沒有付錢換進場的辦法"] },
 
-{ day: 5, date: "6/7 週一", phase: "🇮🇹 羅馬 → 佛羅倫斯", title: "梵蒂岡早場 → 高鐵北上佛羅倫斯", areas: ["梵蒂岡", "羅馬", "佛羅倫斯"],
+{ day: 5, date: "6/7 週一", phase: "🇮🇹 羅馬 → 托斯卡尼", title: "梵蒂岡早場 → 中午北上 → 開進 Chianti 住酒莊", areas: ["梵蒂岡", "羅馬", "托斯卡尼"],
   transport: [
-    { icon: "🚌", route: "飯店（威尼斯廣場）→ 梵蒂岡（40 或 64 號公車）", time: "約 20 分", gm: ["Piazza Venezia, Rome", "Vatican Museums"], note: "行李先寄放飯店，中午回程領取再去 Termini 搭高鐵" },
-    { icon: "🚄", route: "羅馬 Termini → 佛羅倫斯 SMN（Frecciarossa／Italo 高鐵）", time: "1 小時 32 分", gm: ["Roma Termini", "Firenze Santa Maria Novella"], note: "建議訂 15:00 或 16:00 班次較穩" }
+    { icon: "🚌", route: "飯店（威尼斯廣場）→ 梵蒂岡（40 或 64 號公車）", time: "約 20 分", gm: ["Piazza Venezia, Rome", "Vatican Museums"], note: "行李先寄放飯店，<b>11:30 回程領取直接去 Termini</b>。" },
+    { icon: "🚄", route: "羅馬 Termini → 佛羅倫斯 SMN（Frecciarossa／Italo）", time: "1 小時 32 分，13:28 前後發車", gm: ["Roma Termini", "Firenze Santa Maria Novella"], note: "<b>⚠️ 班次改成中午</b>——下午要留給開車。羅馬→佛羅倫斯十幾到三十分鐘就一班，訂 13:00–13:30 之間的都行。" },
+    { icon: "🚗", route: "佛羅倫斯取車 → <b>SR222 Chiantigiana</b> → Chianti 酒莊", time: "15:15 取車，約 1 小時車程", gm: ["Firenze Santa Maria Novella", "Panzano in Chianti"], note: "<b>⏱ 15:15 取車＝租期開始，6/8 15:15 前還車就在 24 小時內。</b>\n<b>SR222 本身就是景點</b>：佛羅倫斯通往 Siena 的葡萄酒之路，葡萄園、橄欖樹、絲柏。沿途停就是重點，不必趕。" }
   ],
-  plan: ["08:00 梵蒂岡博物館入場（地圖廊 → 拉斐爾房間 → 西斯汀禮拜堂，約 3–4 小時）", "有時間再快閃聖彼得大教堂看聖殤像，回程順路聖天使堡外觀", "下午高鐵到佛羅倫斯，check-in", "傍晚老橋（Ponte Vecchio）散步、天主聖三橋看夕陽"],
-  stay: { city: "佛羅倫斯", status: "suggested", name: "Hotel Croce di Malta 或 B&B Hotel Firenze City Center",
-    note: "建議住 SMN 車站與主教座堂之間，拖行李 10 分鐘內，去比薩、去美術館都方便" },
+  plan: ["<b>08:00 梵蒂岡博物館入場</b>（地圖廊 → 拉斐爾房間 → 西斯汀禮拜堂，約 3.5 小時）",
+    "<b>11:30 出館</b> → 回飯店拿行李 → 12:50 到 Termini。<b>⚠️ 這天梵蒂岡要抓時間，拖到 12:00 才出來，Chianti 就少半小時日照</b>",
+    "<b>13:28 高鐵 → 15:00 佛羅倫斯 SMN → 15:15 取車 → 15:45 上路</b>",
+    "<b>16:40 Greve in Chianti</b>——三角形的 Piazza Matteotti，三面拱廊；Falorni 肉舖從 1729 年開到現在",
+    "<b>17:15 Montefioralle</b>——Greve 上方的山村，整個聚落是橢圓形的城牆環，常住約 100 人，幾乎沒有遊客",
+    "<b>18:00 Panzano 的 Conca d'Oro「金色盆地」觀景點</b>——一整片葡萄園盆地展開",
+    "<b>18:30–19:00 進酒莊</b>，<b>20:53 在葡萄園裡看日落</b>"],
+  stay: { city: "托斯卡尼酒莊", status: "suggested", name: "Chianti 的 agriturismo（尚未訂）",
+    note: "<b>🍷 這一晚本身就是行程</b>，不是過夜而已——住進葡萄園裡，傍晚在露台看日落。\n\n<b>📍 建議區域：</b>\n・<b>Panzano in Chianti</b>——Conca d'Oro 葡萄園盆地，視野最好\n・<b>Castellina in Chianti</b>——位置居中，6/8 往西走最順\n・<b>Radda in Chianti</b>——更深、更安靜，車程多 15 分\n\n<b>🔴 挑有供餐的 agriturismo。</b>當晚喝了酒就不能開車，而 Chianti 村子之間都是山路。\n<b>💡 品酒可有可無</b>——多數酒莊的品酒 17:00–18:00 就收，16:40 才進 Chianti 不一定趕得上。真想品，約隔天早上在住的那家做。" },
   warn: ["梵蒂岡務必提前預約 08:00 入場票（museivaticani.va），週一開館",
-    "<b>64 號公車是羅馬扒手最惡名昭彰的一條線</b>（Termini ↔ 梵蒂岡，整車觀光客）。<b>背包背前面，或改搭 40 號快線</b>——同樣擁擠但停站少"] },
+    "<b>64 號公車是羅馬扒手最惡名昭彰的一條線</b>（Termini ↔ 梵蒂岡，整車觀光客）。<b>背包背前面，或改搭 40 號快線</b>——同樣擁擠但停站少",
+    "<b>Chianti 日落 20:53。</b>15:45 上路到日落有 5 小時，沿途三個點加進酒莊綽綽有餘"] },
 
-{ day: 6, date: "6/8 週二", phase: "🇮🇹 佛羅倫斯", title: "比薩半日遊 → 佛羅倫斯老城", areas: ["比薩", "佛羅倫斯"],
+{ day: 6, date: "6/8 週二", phase: "🇮🇹 托斯卡尼 → 佛羅倫斯", title: "酒莊早晨 → 田野風光 → 比薩看塔 → 佛羅倫斯", areas: ["托斯卡尼", "比薩", "佛羅倫斯"],
   transport: [
-    { icon: "🚆", route: "佛羅倫斯 SMN → 比薩中央（區間車）", time: "約 1 小時，每 30 分一班", gm: ["Firenze Santa Maria Novella", "Pisa Centrale"], note: "免預約，上車前記得打票" },
-    { icon: "🚶", route: "比薩車站 → 奇蹟廣場", time: "步行 25 分或 LAM Rossa 公車 10 分", gm: ["Pisa Centrale", "Piazza dei Miracoli, Pisa"] }
+    { icon: "🚗", route: "酒莊 → <b>Val d'Elsa 田野路線</b> → 比薩", time: "約 2 小時 15 分，10:30 出發", gm: ["Panzano in Chianti", "Pisa"], note: "<b>🛣 走 Castellina → San Gimignano（路過不停）→ Gambassi Terme → Montaione → 往 Volterra 的路 → 比薩。</b>\n這一段是 Val d'Elsa 的<b>開闊農田</b>，比 Chianti 視野開，也比走 FI-PI-LI 高速多約 40 分鐘——<b>那 40 分鐘就是這天的重點</b>。\n趕時間就改走高速（約 1 小時 35 分）。" },
+    { icon: "🚗", route: "比薩 → 佛羅倫斯還車（FI-PI-LI）", time: "約 1 小時 15 分", gm: ["Pisa", "Firenze Santa Maria Novella"], note: "<b>⏱ 目標 14:45 還車，24 小時期限是 15:15</b>——留 30 分鐘緩衝。" }
   ],
-  plan: ["上午：斜塔、主教座堂、洗禮堂（聽回音示範！）、奇蹟廣場", "中午前後回佛羅倫斯", "下午：中央市場吃牛肚包 → 主教座堂圓頂外觀 → 領主廣場", "傍晚：可上米開朗基羅廣場看夕陽"],
-  stay: { city: "佛羅倫斯", status: "suggested", name: "同前晚", note: "" },
-  warn: [] },
+  plan: ["<b>⏱ 今天的目標：準時在 24 小時內還車（6/8 15:15 前），所以排成「早上慢、下午準」。</b>",
+    "<b>08:00–10:15 酒莊早晨</b>——早餐、葡萄園散步，想品酒就約這個時段。<b>這是整段托斯卡尼最從容的一塊，不要趕</b>",
+    "<b>10:30 離開酒莊</b>，走 Val d'Elsa 田野路線",
+    "<b>12:45–13:30 比薩</b>——奇蹟廣場看斜塔、拍照。<b>不登塔</b>，45 分鐘夠",
+    "<b>14:45 回佛羅倫斯還車</b>（期限 15:15）→ 15:15 check in",
+    "<b>15:30–18:30 佛羅倫斯老城</b>：中央市場吃牛肚包 → 主教座堂圓頂外觀 → 領主廣場 → 老橋",
+    "<b>19:00–20:15 牛排</b>（Bistecca 上菜要 30–40 分，<b>一定要訂位</b>）",
+    "<b>20:15 上米開朗基羅廣場 → 20:54 日落</b>。先吃再上山比較順，反過來牛排會拖到 21:30"],
+  stay: { city: "佛羅倫斯", status: "suggested", name: "佛羅倫斯市中心（1 晚，尚未訂）",
+    note: "<b>✅ 改成托斯卡尼之後，佛羅倫斯只要訂 1 晚</b>（原本是 6/7、6/8 兩晚）。\n建議住 <b>SMN 車站與主教座堂之間</b>——6/9 一早要去學院美術館、再拖行李回 SMN 搭 10:30 的車。\n<b>⚠️ 還車點也在 SMN 一帶，下午還完車走路就能到住處。</b>" },
+  warn: ["<b>比薩不登塔。</b>登塔要在 opapisa.it 訂時段票，而且排進去就守不住 24 小時——這天只看外觀",
+    "<b>日落 20:54（佛羅倫斯）。</b>米開朗基羅廣場走路上去約 25 分鐘（上坡），或搭 12／13 號公車，20:15 到位剛好"] },
 
 { day: 7, date: "6/9 週三", phase: "🇮🇹 佛羅倫斯 → 波爾扎諾", title: "大衛像 → 北上波爾扎諾 → 傍晚卡雷扎湖", areas: ["佛羅倫斯", "波爾扎諾", "卡雷扎湖"],
   transport: [

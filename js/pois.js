@@ -298,11 +298,23 @@ var POIS = [
 { id: "flo-smn-station", name: "新聖母瑪利亞車站", en: "Firenze Santa Maria Novella", lat: 43.7764, lng: 11.2481, day: 5, area: "佛羅倫斯", wiki: "Firenze Santa Maria Novella railway station",
   text: "歡迎來到佛羅倫斯！這裡是新聖母瑪利亞車站，文藝復興之都的大門。這座車站建於一九三〇年代，是義大利理性主義建築的代表作。從這裡步行十分鐘就能抵達老城區，準備好開始你的文藝復興之旅吧！" },
 
-{ id: "flo-ponte-vecchio", name: "老橋", en: "Ponte Vecchio", lat: 43.7680, lng: 11.2531, day: 5, area: "佛羅倫斯", wiki: "Ponte Vecchio",
+{ id: "flo-ponte-vecchio", name: "老橋", en: "Ponte Vecchio", lat: 43.7680, lng: 11.2531, day: 6, area: "佛羅倫斯", wiki: "Ponte Vecchio",
   text: "老橋是佛羅倫斯最經典的畫面！這座橋建於一三四五年，是全城唯一躲過二戰轟炸的橋樑，據說連希特勒都不忍心炸毀它。橋上兩側原本是肉舖，因為太臭，斐迪南一世下令全部改成金飾店，這個傳統延續到今天。橋上方那條封閉的走廊是瓦薩里走廊，梅迪奇家族的私人空中通道。" },
 
-{ id: "flo-ponte-santa-trinita", name: "天主聖三橋", en: "Ponte Santa Trinita", lat: 43.7679, lng: 11.2503, day: 5, area: "佛羅倫斯", wiki: "Ponte Santa Trinita",
+{ id: "flo-ponte-santa-trinita", name: "天主聖三橋", en: "Ponte Santa Trinita", lat: 43.7679, lng: 11.2503, day: 6, area: "佛羅倫斯", wiki: "Ponte Santa Trinita",
   text: "這座優雅的橢圓拱橋是拍攝老橋最好的位置！天主聖三橋由米開朗基羅提供構想、阿曼納提建造，橋拱的曲線據說取自米開朗基羅雕塑上的線條。二戰時被炸毀後，佛羅倫斯人打撈起河底的每一塊原石，一塊塊重新拼回去，連橋頭的四季女神雕像都找回來了。" },
+
+{ id: "chianti-sr222", name: "Chianti 葡萄酒之路（SR222）", en: "Via Chiantigiana SR222", lat: 43.6262, lng: 11.3113, day: 5, area: "Chianti", wiki: "Chianti",
+  text: "你現在開在 SR222，義大利人叫它 Chiantigiana——葡萄酒之路。這條路從佛羅倫斯一路蜿蜒到西恩納，兩側就是全世界最有名的葡萄酒產區。注意看山坡上一排排的葡萄藤，中間夾雜著銀灰色的橄欖樹，還有一柱柱筆直的絲柏。絲柏在托斯卡尼不只是風景，古羅馬人把它種在墓地與路口當作指引，所以你看到一列絲柏，往往就代表前方有一座莊園。這條路不趕時間才有意思，看到喜歡的彎道就停下來。" },
+
+{ id: "chianti-greve", name: "格雷韋馬泰奧蒂廣場", en: "Piazza Matteotti, Greve in Chianti", lat: 43.5846, lng: 11.3159, day: 5, area: "Chianti", wiki: "Greve in Chianti",
+  text: "歡迎來到格雷韋，Chianti 地區的門戶小鎮。你站的這座馬泰奧蒂廣場很特別——它是三角形的，三面都是拱廊。這個形狀不是為了好看，中世紀時這裡是市集，三角形能讓每個攤位都面向中央。廣場邊的 Falorni 肉舖從一七二九年開到現在，將近三百年沒換過地方，賣的是野豬火腿和 finocchiona 茴香香腸。廣場盡頭那尊雕像是喬凡尼・達・維拉札諾，第一個航進紐約港的歐洲人，就是這個小鎮出去的。" },
+
+{ id: "chianti-montefioralle", name: "蒙特菲奧拉萊", en: "Montefioralle", lat: 43.5886, lng: 11.3045, day: 5, area: "Chianti", wiki: "Montefioralle",
+  text: "蒙特菲奧拉萊是格雷韋上方山頂的小村，整個聚落就是一圈橢圓形的城牆，走一圈不用十分鐘。這裡常住人口大約一百人，沒有紀念品店，沒有遊覽車，石牆上爬滿葡萄藤和天竺葵。中世紀時它才是這一帶的中心，格雷韋只是山下的市集；後來商路改走谷地，格雷韋興起，這座山村就被時間留在原地了。據說亞美利哥・維斯普奇的家族也出自這裡——美洲的名字就是從他來的。" },
+
+{ id: "chianti-panzano", name: "潘札諾金色盆地觀景點", en: "Conca d'Oro, Panzano in Chianti", lat: 43.5401, lng: 11.3176, day: 5, area: "Chianti", wiki: "Panzano in Chianti",
+  text: "停下來看看眼前這一片——當地人叫它 Conca d'Oro，金色盆地。整座山谷像一只碗，從你腳下一路鋪到對面山稜，全部是葡萄園。這裡是 Chianti Classico 的核心產區，六月的葡萄藤正綠得發亮，要到九月採收前才會轉金黃，這個名字就是從採收季的顏色來的。黃昏時太陽從右手邊落下，整片盆地會先變橘、再轉紫——今天日落是晚上八點五十三分，不用急。" },
 
 { id: "flo-smn-church", name: "新聖母大殿", en: "Basilica di Santa Maria Novella", lat: 43.7745, lng: 11.2494, day: 6, area: "佛羅倫斯", wiki: "Santa Maria Novella",
   text: "眼前這座黑白大理石立面的教堂，就是新聖母大殿。它是佛羅倫斯第一座宗座聖殿，立面由建築大師阿伯提設計，完美展現文藝復興的幾何美學。教堂內收藏著馬薩喬的『三位一體』，是史上第一幅運用精確透視法的濕壁畫，改變了整個西洋繪畫史。" },
@@ -378,6 +390,15 @@ var POIS = [
 // ============================================================
 // Day 6 比薩 Pisa
 // ============================================================
+
+{ id: "chianti-castellina", name: "卡斯泰利納", en: "Castellina in Chianti", lat: 43.4692, lng: 11.2866, day: 6, area: "Chianti", wiki: "Castellina in Chianti",
+  text: "卡斯泰利納在佛羅倫斯與西恩納兩大勢力的正中間，所以它整座鎮就是一座要塞。鎮上有一條很特別的街叫 Via delle Volte——一條完全在城牆裡面的拱頂隧道，原本是守軍的巡邏道，現在開了窗，一邊走一邊能看出去整片葡萄園。往西走就要離開 Chianti 的丘陵，進入埃爾莎河谷比較開闊的農田了。" },
+
+{ id: "tus-san-gimignano", name: "聖吉米尼亞諾塔樓群", en: "San Gimignano", lat: 43.4677, lng: 11.0431, day: 6, area: "托斯卡尼", wiki: "San Gimignano",
+  text: "看看遠方山頭那一叢塔——那是聖吉米尼亞諾，中世紀的曼哈頓。十三世紀時這裡有七十幾座塔樓，不是防禦用，是富商之間比闊：你蓋五十公尺，我就蓋五十一公尺。後來黑死病讓全鎮人口掉了一半，競賽戛然而止，十四座塔就這樣凝固到今天。我們今天不進城——城裡要走上坡、停車場離得遠，而且下午要趕回佛羅倫斯還車。從路上看這一排塔的剪影，其實是最經典的角度。" },
+
+{ id: "tus-val-delsa", name: "埃爾莎河谷農田", en: "Val d'Elsa", lat: 43.5518, lng: 10.9120, day: 6, area: "托斯卡尼", wiki: "Val d'Elsa",
+  text: "這一段路就是你想像中的托斯卡尼——起伏的麥田與牧草地，一道道絲柏沿著產業道路往山丘上爬，盡頭通常是一棟赭紅色的農莊。這裡的土是黏土質的，古代是海底，所以顏色偏灰白，當地人叫它 crete。要提醒一件事：六月的托斯卡尼麥田已經在轉色，不是明信片上四五月那種翠綠，而是綠中帶金；向日葵要再晚兩三個星期才開。但這條路的好處是車少、視野開，走高速公路只會快四十分鐘，卻什麼都看不到。" },
 
 { id: "pisa-station", name: "比薩中央車站", en: "Pisa Centrale", lat: 43.7085, lng: 10.3983, day: 6, area: "比薩", wiki: "Pisa Centrale railway station",
   text: "歡迎來到比薩！從車站到斜塔步行約二十五分鐘，會穿過整個老城區；也可以搭 LAM Rossa 紅線公車直達奇蹟廣場。建議去程散步、回程搭車，順路看看亞諾河畔的風景。" },
